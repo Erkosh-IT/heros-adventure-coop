@@ -1,0 +1,164 @@
+﻿RVA 3C5400 nearest=System.Int32 WuLin.GameCharacterInstance::get_CurHp()
+3C5400 mov [rsp+10h],rsi
+3C5405 push rdi
+3C5406 sub rsp,30h
+3C540A cmp byte ptr [36A0B39h],0
+3C5411 mov rdi,rcx
+3C5414 jne short 00000000003C544Dh
+3C5416 lea rcx,[35FD9B0h]
+3C541D call 00000000003108F0h
+3C5422 lea rcx,[3661708h] ; literal "\u751F\u547D"
+3C5429 call 00000000003108F0h
+3C542E lea rcx,[365E0D0h] ; literal "\u6FD2\u6B7B\u6548\u679C"
+3C5435 call 00000000003108F0h
+3C543A lea rcx,[36618F8h] ; literal "\u751F\u547D\u6218\u5916\u6539\u53D8"
+3C5441 call 00000000003108F0h
+3C5446 mov byte ptr [36A0B39h],1
+3C544D mov rdx,[3661708h] ; literal "\u751F\u547D"
+3C5454 mov r9b,1
+3C5457 mov r8d,0FEh
+3C545D mov [rsp+40h],rbx
+3C5462 mov rcx,rdi
+3C5465 mov qword ptr [rsp+20h],0
+3C546E call 00000000003B4320h ; System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+3C5473 mov rdx,[365E0D0h] ; literal "\u6FD2\u6B7B\u6548\u679C"
+3C547A mov r9b,1
+3C547D mov r8d,0FEh
+3C5483 mov qword ptr [rsp+20h],0
+3C548C mov rcx,rdi
+3C548F mov esi,eax
+3C5491 call 00000000003B4320h ; System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+3C5496 test eax,eax
+3C5498 jg short 00000000003C5515h
+3C549A mov rcx,[35FD9B0h]
+3C54A1 test byte ptr [rcx+133h],2
+3C54A8 je short 00000000003C54B8h
+3C54AA cmp dword ptr [rcx+0E0h],0
+3C54B1 jne short 00000000003C54B8h
+3C54B3 call 0000000000290F80h
+3C54B8 xor ecx,ecx
+3C54BA call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3C54BF test al,al
+3C54C1 jne short 00000000003C54D4h
+3C54C3 mov rbx,[rdi+130h]
+3C54CA test rbx,rbx
+3C54CD je short 00000000003C54D4h
+3C54CF mov ebx,[rbx+14h]
+3C54D2 jmp short 00000000003C551Ah
+3C54D4 mov rcx,[35FD9B0h]
+3C54DB test byte ptr [rcx+133h],2
+3C54E2 je short 00000000003C54F2h
+3C54E4 cmp dword ptr [rcx+0E0h],0
+3C54EB jne short 00000000003C54F2h
+3C54ED call 0000000000290F80h
+3C54F2 xor ecx,ecx
+3C54F4 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3C54F9 test al,al
+3C54FB jne short 00000000003C5501h
+3C54FD mov ebx,esi
+3C54FF jmp short 00000000003C551Ah
+3C5501 xor edx,edx
+3C5503 mov rcx,rdi
+3C5506 call 00000000003C6930h ; WuLin.SlgModeState WuLin.GameCharacterInstance::get_SlgModeState() aliases=1
+3C550B test rax,rax
+3C550E je short 00000000003C5559h
+3C5510 mov ebx,[rax+14h]
+3C5513 jmp short 00000000003C551Ah
+3C5515 mov ebx,1
+3C551A mov rdx,[36618F8h] ; literal "\u751F\u547D\u6218\u5916\u6539\u53D8"
+3C5521 mov r9d,0FEh
+3C5527 mov r8d,esi
+3C552A mov qword ptr [rsp+20h],0
+3C5533 mov rcx,rdi
+3C5536 call 00000000003BE350h ; System.Int32 WuLin.GameCharacterInstance::ModifyValueByPropAsBuff(System.String, System.Int32, WuLin.GameCharacterInstance+FinalPropSource) aliases=1
+3C553B xor r8d,r8d
+3C553E mov edx,esi
+3C5540 lea ecx,[rax+rbx]
+3C5543 sub ecx,esi
+3C5545 mov rbx,[rsp+40h]
+RVA 3C52C0 nearest=System.Int32 WuLin.GameCharacterInstance::get_CurEp()
+3C52C0 push rdi
+3C52C2 sub rsp,30h
+3C52C6 cmp byte ptr [36A0B3Ah],0
+3C52CD mov rdi,rcx
+3C52D0 jne short 00000000003C52F1h
+3C52D2 lea rcx,[35FD9B0h]
+3C52D9 call 00000000003108F0h
+3C52DE lea rcx,[362C548h] ; literal "\u5185\u529B"
+3C52E5 call 00000000003108F0h
+3C52EA mov byte ptr [36A0B3Ah],1
+3C52F1 mov rcx,[35FD9B0h]
+3C52F8 test byte ptr [rcx+133h],2
+3C52FF je short 00000000003C530Fh
+3C5301 cmp dword ptr [rcx+0E0h],0
+3C5308 jne short 00000000003C530Fh
+3C530A call 0000000000290F80h
+3C530F xor ecx,ecx
+3C5311 mov [rsp+40h],rbx
+3C5316 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3C531B test al,al
+3C531D jne short 00000000003C5365h
+3C531F mov rbx,[rdi+130h]
+3C5326 test rbx,rbx
+3C5329 je short 00000000003C5365h
+3C532B mov rdx,[362C548h] ; literal "\u5185\u529B"
+3C5332 mov r9b,1
+3C5335 mov ebx,[rbx+18h]
+3C5338 mov r8d,0FEh
+3C533E mov rcx,rdi
+3C5341 mov qword ptr [rsp+20h],0
+3C534A call 00000000003B4320h ; System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+3C534F xor r8d,r8d
+3C5352 mov edx,eax
+3C5354 mov ecx,ebx
+3C5356 mov rbx,[rsp+40h]
+3C535B add rsp,30h
+3C535F pop rdi
+3C5360 jmp near ptr 000000000191EB30h ; System.Int32 UnityEngine.Mathf::Min(System.Int32, System.Int32) aliases=1
+3C5365 mov rcx,[35FD9B0h]
+3C536C test byte ptr [rcx+133h],2
+3C5373 je short 00000000003C5383h
+3C5375 cmp dword ptr [rcx+0E0h],0
+3C537C jne short 00000000003C5383h
+3C537E call 0000000000290F80h
+3C5383 xor ecx,ecx
+3C5385 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3C538A mov rcx,rdi
+3C538D test al,al
+3C538F jne short 00000000003C53BAh
+3C5391 mov rdx,[362C548h] ; literal "\u5185\u529B"
+3C5398 mov r9b,1
+3C539B mov r8d,0FEh
+3C53A1 mov qword ptr [rsp+20h],0
+3C53AA call 00000000003B4320h ; System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+3C53AF mov rbx,[rsp+40h]
+3C53B4 add rsp,30h
+3C53B8 pop rdi
+3C53B9 ret
+3C53BA xor edx,edx
+3C53BC call 00000000003C6930h ; WuLin.SlgModeState WuLin.GameCharacterInstance::get_SlgModeState() aliases=1
+3C53C1 test rax,rax
+3C53C4 je short 00000000003C53EFh
+3C53C6 mov ebx,[rax+18h]
+3C53C9 xor edx,edx
+3C53CB mov rcx,rdi
+3C53CE call 00000000003C6930h ; WuLin.SlgModeState WuLin.GameCharacterInstance::get_SlgModeState() aliases=1
+3C53D3 test rax,rax
+3C53D6 je short 00000000003C53EFh
+3C53D8 mov edx,[rax+18h]
+3C53DB xor r8d,r8d
+3C53DE mov ecx,ebx
+3C53E0 mov rbx,[rsp+40h]
+3C53E5 add rsp,30h
+3C53E9 pop rdi
+3C53EA jmp near ptr 000000000191EB30h ; System.Int32 UnityEngine.Mathf::Min(System.Int32, System.Int32) aliases=1
+3C53EF call 0000000000310A60h
+3C53F4 int 3
+3C53F5 int 3
+3C53F6 int 3
+3C53F7 int 3
+3C53F8 int 3
+3C53F9 int 3
+3C53FA int 3
+3C53FB int 3
+3C53FC int 3

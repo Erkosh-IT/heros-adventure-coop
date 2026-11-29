@@ -1,0 +1,1 @@
+namespace HerosAdventureCoop { internal static class PilotBuild { internal const string CoreHash = "247FE3FFF355B6D2FBB21FAEF1DBA4E133B84D4AA141144D5B103E5182506E79"; } }

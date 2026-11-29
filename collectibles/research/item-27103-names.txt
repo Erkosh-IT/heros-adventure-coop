@@ -1,0 +1,5 @@
+﻿ItemDataScriptObject pathID=701803223943738121 uidOffset=1210944 Uid=27103 UName=蜈蚣
+LocDataScriptObject pathID=-6606289925377486671
+113034837 | ItemName_蜈蚣 | 蜈蚣 | Centipede
+93124208 | MapName_1400 | 迷踪林 | Lost Forest
+93324288 | WMapName_1400 | 迷踪林 | Lost Forest

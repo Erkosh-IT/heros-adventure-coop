@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>HerosAdventure.DevTools</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Nullable>disable</Nullable>
+    <OutputPath>..\build\dev-tools\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="..\..\test-install\BepInEx\core\BepInEx.Core.dll"><Private>false</Private></Reference>
+    <Reference Include="..\..\test-install\BepInEx\core\BepInEx.Unity.IL2CPP.dll"><Private>false</Private></Reference>
+    <Reference Include="..\..\test-install\BepInEx\core\Il2CppInterop.Runtime.dll"><Private>false</Private></Reference>
+    <Reference Include="..\..\test-install\BepInEx\core\Il2CppInterop.Common.dll"><Private>false</Private></Reference>
+    <Reference Include="..\..\offline-inspector\interop\UnityEngine.CoreModule.dll"><Private>false</Private></Reference>
+    <Reference Include="..\..\offline-inspector\interop\UnityEngine.IMGUIModule.dll"><Private>false</Private></Reference>
+    <Reference Include="..\..\offline-inspector\interop\UnityEngine.InputLegacyModule.dll"><Private>false</Private></Reference>
+    <Reference Include="..\..\offline-inspector\interop\UnityEngine.TextRenderingModule.dll"><Private>false</Private></Reference>
+    <Reference Include="..\..\offline-inspector\interop\GamePlugins.InspectorEnhance.Runtime.dll"><Private>false</Private></Reference>
+    <Reference Include="..\..\offline-inspector\interop\Assembly-CSharp.dll"><Private>false</Private></Reference>
+    <Reference Include="..\..\offline-inspector\interop\ModShare.Runtime.dll"><Private>false</Private></Reference>
+    <Reference Include="..\..\offline-inspector\interop\Il2Cppmscorlib.dll"><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

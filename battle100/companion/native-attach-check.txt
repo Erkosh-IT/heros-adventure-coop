@@ -1,0 +1,11 @@
+﻿METHOD A70850 System.Boolean WuLin.BattleActor::get_IsInBattle()
+A70850 mov rax,[rcx+18h]
+A70854 test rax,rax
+A70857 je short 0000000000A7085Eh
+A70859 movzx eax,byte ptr [rax+10h]
+A7085D ret
+A7085E ret
+METHOD A16660 WuLin.BattleActor WuLin.BattleManager::CreateBattleActor(WuLin.BattleActorCreateInfo, System.Boolean)
+A16660 mov [rsp+10h],rbx
+A16862 -> System.Void WuLin.BattleTeam::LeaveActor(WuLin.BattleActor, WuLin.BattleTeam+TeamState) [63FEF0; 1 symbol(s)]
+METHOD 63FD50 System.Void WuLin.BattleTeam::JoinActor(WuLin.BattleActor)

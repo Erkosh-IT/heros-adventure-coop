@@ -1,0 +1,46 @@
+﻿[
+    {
+        "uid":  "18",
+        "uName":  "团队体力效果_6",
+        "tickType":  "Infinite",
+        "continousEffect":  [
+                                "额外伤害系数|-0.2",
+                                "防御%|-0.2",
+                                "轻功%|-0.2"
+                            ],
+        "instantEffect":  [
+
+                          ],
+        "endRemoveEffect":  [
+
+                            ],
+        "dynamicModifier":  [
+
+                            ],
+        "battleAruas":  [
+
+                        ],
+        "teammateBuff":  null
+    },
+    {
+        "uid":  "23",
+        "uName":  "团队心情效果_3",
+        "tickType":  "Infinite",
+        "continousEffect":  [
+
+                            ],
+        "instantEffect":  [
+
+                          ],
+        "endRemoveEffect":  [
+
+                            ],
+        "dynamicModifier":  [
+
+                            ],
+        "battleAruas":  [
+
+                        ],
+        "teammateBuff":  null
+    }
+]

@@ -1,0 +1,18 @@
+﻿RVA 5AED60 nearest=System.Collections.Generic.List`1<System.String> WuLin.GameManager+CustomDiffDataSettings::GetBuffsForNpc()
+5AED6B call 00000000005AF3D0h ; System.Void WuLin.GameManager+CustomDiffDataSettings::RefreshCache() aliases=1
+RVA 3A14E0 nearest=System.Void WuLin.GameCharacterInstance::ApplyNpcBuff()
+3A1593 lea rcx,[368CC30h] ; literal "SLG\u96BE\u5EA6{0}"
+3A15D4 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3A1620 call 00000000008E3F20h ; System.Boolean WuLin.PlayerTeamManager::HasCharacterAsMember(WuLin.GameCharacterInstance, System.Boolean) aliases=1
+3A16D0 call 00000000003A0AD0h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(GameData.BuffData, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1
+3A1777 call 00000000003A0E50h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(System.String, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1
+3A177E call 000000000040DDA0h ; System.Int32 WuLin.GameManager::GetGameDiff() aliases=1
+3A17AC call 0000000000417740h ; WuLin.GameManager+CustomDiffDataSettings WuLin.GameManager::get_customDiffData() aliases=1
+3A17BF call 00000000005AED60h ; System.Collections.Generic.List`1<System.String> WuLin.GameManager+CustomDiffDataSettings::GetBuffsForNpc() aliases=1
+3A1830 call 00000000003A0E50h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(System.String, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1
+3A18AC call 0000000000B63E40h ; System.Int32 WuLin.Dlc1SlgManager::get_Diffcult() aliases=1
+3A18F1 call 0000000000B63E40h ; System.Int32 WuLin.Dlc1SlgManager::get_Diffcult() aliases=1
+3A1917 mov rcx,[368CC30h] ; literal "SLG\u96BE\u5EA6{0}"
+3A193E call 00000000003A0E50h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(System.String, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1
+RVA DDA8D0 nearest=System.Boolean WuLin.BuffLib::TryRemoveBuff(WuLin.BuffInstance, System.Boolean)
+DDA94A call 0000000000DD9260h ; System.Void WuLin.BuffLib::RemoveBuffEffect(WuLin.BuffInstance) aliases=1

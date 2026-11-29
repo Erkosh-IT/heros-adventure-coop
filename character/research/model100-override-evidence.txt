@@ -1,0 +1,35 @@
+﻿Source: test-install/Wulin_Data/StreamingAssets/aa/StandaloneWindows64/chara_assets_all.bundle
+Offsets are bytes within model 100 AnimatorOverrideController, entries have two serialized local PPtr references.
+2020.3.13f1c1 trees=True objects=58174
+221 100 2781304687474809644 8184
+91 Character 6992378189543777678 101700
+360 BBattleIdle => B100_stand2
+384 BBattleIdle1 => B100_stand2
+456 BBattleIdle2 => B100_bstand2
+2304 BIdle => B100_stand1
+2544 BLiving1 => B100_spe1
+2568 BLiving1b => B100_spe1b
+2592 BLiving1c => B100_spe1c
+2616 BLiving2 => B100_spe2
+2640 BLiving2b => B100_stand1
+2664 BLiving2c => B100_spe2c
+2688 BLiving3 => B100_spe3
+2712 BLiving3b => B100_stand1
+2736 BLiving3c => B100_spe3c
+3360 BStealthIdle => B100_stand3
+3720 BWalk => B100_walk
+4440 ZBattleIdle => Z100_stand2
+4464 ZBattleIdle1 => Z100_stand2
+4536 ZBattleIdle2 => Z100_bstand2
+6384 ZIdle => Z100_stand1
+6624 ZLiving1 => Z100_spe1
+6648 ZLiving1b => Z100_spe1b
+6672 ZLiving1c => Z100_spe1c
+6696 ZLiving2 => Z100_spe2
+6720 ZLiving2b => Z100_stand1
+6744 ZLiving2c => Z100_spe2c
+6768 ZLiving3 => Z100_spe3
+6792 ZLiving3b => Z100_stand1
+6816 ZLiving3c => Z100_spe3c
+7440 ZStealthIdle => Z100_stand3
+7800 ZWalk => Z100_walk

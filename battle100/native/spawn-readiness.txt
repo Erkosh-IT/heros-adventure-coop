@@ -1,0 +1,136 @@
+﻿RVA A6D9B0 nearest=WuLin.BattleActorPropModifiedEvent WuLin.BattleActor::OnBattleStart(System.Boolean)
+A6DA12 lea rcx,[362F3A0h] ; literal "\u521D\u59CB\u6012\u6C14"
+A6DA1E lea rcx,[362F0C0h] ; literal "\u521D\u59CB\u5185\u4F24"
+A6DA2A lea rcx,[362F688h] ; literal "\u521D\u59CB\u81F4\u76F2"
+A6DA36 lea rcx,[362EFC8h] ; literal "\u521D\u59CB\u4E2D\u6BD2"
+A6DA42 lea rcx,[362F498h] ; literal "\u521D\u59CB\u6218\u610F"
+A6DA4E lea rcx,[362F590h] ; literal "\u521D\u59CB\u6D41\u8840"
+A6DA5A lea rcx,[362F2A8h] ; literal "\u521D\u59CB\u5C01\u7A74"
+A6DA89 mov rdx,[362F2A8h] ; literal "\u521D\u59CB\u5C01\u7A74"
+A6DA93 call 000000000092C400h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetInstanceProp(System.String) aliases=1
+A6DABB lea rcx,[367A980h] ; literal "4"
+A6DAC7 lea rcx,[360CFF8h] ; literal ""
+A6DAD3 lea rcx,[3644220h] ; literal "\u6012\u6C14\u7206\u53D1"
+A6DB11 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+A6DB16 mov rbx,[360CFF8h] ; literal ""
+A6DB32 call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6DB59 call 000000000092C860h ; System.Void WuLin.BattleActor+BattleActorProp::ModifyProp(WuLin.BattleActor+BattleActorPropTypes, System.Int32, WuLin.BattleActor, System.Boolean) aliases=1
+A6DB73 call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6DB7D call 000000000128C280h ; System.Boolean System.String::IsNullOrEmpty(System.String) | System.Boolean System.Net.ValidationHelper::IsBlankString(System.String) aliases=2
+A6DB9D call 0000000002645770h ; System.Void System.Collections.Generic.List`1::Add(!0) aliases=1
+A6DBAF mov rdx,[362EFC8h] ; literal "\u521D\u59CB\u4E2D\u6BD2"
+A6DBB9 call 000000000092C400h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetInstanceProp(System.String) aliases=1
+A6DBE1 lea rcx,[367A980h] ; literal "4"
+A6DBED lea rcx,[360CFF8h] ; literal ""
+A6DBF9 lea rcx,[3644220h] ; literal "\u6012\u6C14\u7206\u53D1"
+A6DC34 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+A6DC39 mov rbx,[360CFF8h] ; literal ""
+A6DC55 call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6DC7C call 000000000092C860h ; System.Void WuLin.BattleActor+BattleActorProp::ModifyProp(WuLin.BattleActor+BattleActorPropTypes, System.Int32, WuLin.BattleActor, System.Boolean) aliases=1
+A6DC96 call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6DCA0 call 000000000128C280h ; System.Boolean System.String::IsNullOrEmpty(System.String) | System.Boolean System.Net.ValidationHelper::IsBlankString(System.String) aliases=2
+A6DCC0 call 0000000002645770h ; System.Void System.Collections.Generic.List`1::Add(!0) aliases=1
+A6DCD2 mov rdx,[362F0C0h] ; literal "\u521D\u59CB\u5185\u4F24"
+A6DCDC call 000000000092C400h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetInstanceProp(System.String) aliases=1
+A6DD04 lea rcx,[367A980h] ; literal "4"
+A6DD10 lea rcx,[360CFF8h] ; literal ""
+A6DD1C lea rcx,[3644220h] ; literal "\u6012\u6C14\u7206\u53D1"
+A6DD57 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+A6DD5C mov rbx,[360CFF8h] ; literal ""
+A6DD78 call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6DD9F call 000000000092C860h ; System.Void WuLin.BattleActor+BattleActorProp::ModifyProp(WuLin.BattleActor+BattleActorPropTypes, System.Int32, WuLin.BattleActor, System.Boolean) aliases=1
+A6DDB9 call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6DDC3 call 000000000128C280h ; System.Boolean System.String::IsNullOrEmpty(System.String) | System.Boolean System.Net.ValidationHelper::IsBlankString(System.String) aliases=2
+A6DDE3 call 0000000002645770h ; System.Void System.Collections.Generic.List`1::Add(!0) aliases=1
+A6DDF5 mov rdx,[362F590h] ; literal "\u521D\u59CB\u6D41\u8840"
+A6DDFF call 000000000092C400h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetInstanceProp(System.String) aliases=1
+A6DE27 lea rcx,[367A980h] ; literal "4"
+A6DE33 lea rcx,[360CFF8h] ; literal ""
+A6DE3F lea rcx,[3644220h] ; literal "\u6012\u6C14\u7206\u53D1"
+A6DE7A call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+A6DE7F mov rbx,[360CFF8h] ; literal ""
+A6DE9B call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6DEC2 call 000000000092C860h ; System.Void WuLin.BattleActor+BattleActorProp::ModifyProp(WuLin.BattleActor+BattleActorPropTypes, System.Int32, WuLin.BattleActor, System.Boolean) aliases=1
+A6DEDC call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6DEE6 call 000000000128C280h ; System.Boolean System.String::IsNullOrEmpty(System.String) | System.Boolean System.Net.ValidationHelper::IsBlankString(System.String) aliases=2
+A6DF06 call 0000000002645770h ; System.Void System.Collections.Generic.List`1::Add(!0) aliases=1
+A6DF18 mov rdx,[362F688h] ; literal "\u521D\u59CB\u81F4\u76F2"
+A6DF22 call 000000000092C400h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetInstanceProp(System.String) aliases=1
+A6DF4A lea rcx,[367A980h] ; literal "4"
+A6DF56 lea rcx,[360CFF8h] ; literal ""
+A6DF62 lea rcx,[3644220h] ; literal "\u6012\u6C14\u7206\u53D1"
+A6DF9D call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+A6DFA2 mov rbx,[360CFF8h] ; literal ""
+A6DFBE call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6DFE5 call 000000000092C860h ; System.Void WuLin.BattleActor+BattleActorProp::ModifyProp(WuLin.BattleActor+BattleActorPropTypes, System.Int32, WuLin.BattleActor, System.Boolean) aliases=1
+A6DFFF call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6E009 call 000000000128C280h ; System.Boolean System.String::IsNullOrEmpty(System.String) | System.Boolean System.Net.ValidationHelper::IsBlankString(System.String) aliases=2
+A6E029 call 0000000002645770h ; System.Void System.Collections.Generic.List`1::Add(!0) aliases=1
+A6E03B mov rdx,[362F498h] ; literal "\u521D\u59CB\u6218\u610F"
+A6E045 call 000000000092C400h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetInstanceProp(System.String) aliases=1
+A6E06D lea rcx,[367A980h] ; literal "4"
+A6E079 lea rcx,[360CFF8h] ; literal ""
+A6E085 lea rcx,[3644220h] ; literal "\u6012\u6C14\u7206\u53D1"
+A6E0C0 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+A6E0CD mov rbx,[360CFF8h] ; literal ""
+A6E0E9 call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6E110 call 000000000092C860h ; System.Void WuLin.BattleActor+BattleActorProp::ModifyProp(WuLin.BattleActor+BattleActorPropTypes, System.Int32, WuLin.BattleActor, System.Boolean) aliases=1
+A6E12A call 000000000092C430h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetProp(WuLin.BattleActor+BattleActorPropTypes) aliases=1
+A6E134 call 000000000128C280h ; System.Boolean System.String::IsNullOrEmpty(System.String) | System.Boolean System.Net.ValidationHelper::IsBlankString(System.String) aliases=2
+A6E154 call 0000000002645770h ; System.Void System.Collections.Generic.List`1::Add(!0) aliases=1
+A6E166 mov rdx,[362F3A0h] ; literal "\u521D\u59CB\u6012\u6C14"
+A6E170 call 000000000092C400h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetInstanceProp(System.String) aliases=1
+A6E192 call 0000000000A6D570h ; System.Void WuLin.BattleActor::ModifyProp(WuLin.BattleActor+BattleActorPropTypes, System.Int32, System.Boolean, WuLin.BattleActor, System.Boolean) aliases=1
+A6E1E7 call 0000000001663CA0h ; System.Void System.Collections.Generic.List`1::.ctor() | System.Void Spine.ExposedList`1::.ctor() aliases=2
+A6E1F5 call 0000000000A07980h ; System.Void WuLin.BattleFieldEvent::.ctor() aliases=1
+A6E210 call 000000000092BE30h ; System.Collections.Generic.List`1<WuLin.BattleActor+BattleActorPropModify> WuLin.BattleActor+BattleActorProp::FetchPropModifies(System.Boolean) aliases=1
+A6E221 call 0000000000A65A00h ; System.Void WuLin.BattleActorPropModifiedEvent::MergePropChange(System.Collections.Generic.List`1<WuLin.BattleActor+BattleActorPropModify>, System.Collections.Generic.List`1<System.Int32>) aliases=1
+A6E22B call 0000000000A690D0h ; WuLin.EffectOnActorEvent WuLin.BattleActor::CreatEffectEventFromCachedEffectList() aliases=1
+A6E23D call 0000000000A075A0h ; WuLin.BattleFieldEvent WuLin.BattleFieldEvent::FindLast() aliases=1
+A6E254 call 0000000000A07650h ; System.Void WuLin.BattleFieldEvent::LinkWith(WuLin.BattleFieldEvent) aliases=1
+A6E26F call 00000000009E8C70h ; System.Void System.Collections.ObjectModel.KeyedCollection`2::.ctor() | System.Void System.Collections.Generic.Dictionary`2::.ctor() aliases=3
+A6E2A6 call 0000000000DD6CE0h ; System.Void WuLin.BuffLib::CheckDynamicModifier(WuLin.DynamicModifier+DynamicModifierActiveStage, WuLin.GameCharacterInstance) aliases=1
+A6E2B6 call 0000000000A692D0h ; WuLin.InternalKungfuEffectEvent WuLin.BattleActor::CreateInternalKungfuEffectEvents(WuLin.DynamicModifier+DynamicModifierActiveStage) aliases=1
+A6E2C8 call 0000000000A075A0h ; WuLin.BattleFieldEvent WuLin.BattleFieldEvent::FindLast() aliases=1
+A6E2DF call 0000000000A07650h ; System.Void WuLin.BattleFieldEvent::LinkWith(WuLin.BattleFieldEvent) aliases=1
+A6E30E call 0000000001583BA0h ; !0 MonoSingleton`1::get_Instance() aliases=1
+A6E340 call 00000000006F8820h ; System.Void WuLin.GameEventManager::FireEvent(System.Object, System.Object) aliases=1
+RVA A16660 nearest=WuLin.BattleActor WuLin.BattleManager::CreateBattleActor(WuLin.BattleActorCreateInfo, System.Boolean)
+A166C9 lea rcx,[3661708h] ; literal "\u751F\u547D"
+A166D5 lea rcx,[362C548h] ; literal "\u5185\u529B"
+A166E1 lea rcx,[3670160h] ; literal "\u89D2\u8272\u56E0\u4E3A\u6B7B\u4EA1\u800C\u4E0D\u80FD\u52A0\u5165\u6218\u6597:"
+A1673D call 0000000000A1B810h ; WuLin.BattleActor WuLin.BattleManager::InitBattleActor(WuLin.BattleActorCreateInfo) aliases=1
+A1676D call 00000000003C57E0h ; System.String WuLin.GameCharacterInstance::get_FullName() aliases=1
+A16772 mov rcx,[3670160h] ; literal "\u89D2\u8272\u56E0\u4E3A\u6B7B\u4EA1\u800C\u4E0D\u80FD\u52A0\u5165\u6218\u6597:"
+A1677F call 0000000002306210h ; System.String System.String::Concat(System.String, System.String) aliases=1
+A167AA call 00000000013D1550h ; System.Void UnityEngine.Debug::LogWarning(System.Object) aliases=1
+A16862 call 000000000063FEF0h ; System.Void WuLin.BattleTeam::LeaveActor(WuLin.BattleActor, WuLin.BattleTeam+TeamState) aliases=1
+A16881 call 0000000002645770h ; System.Void System.Collections.Generic.List`1::Add(!0) aliases=1
+A168F7 call 0000000000649A10h ; WuLin.ActorViewElemenetAdapator WuLin.BattleView::CreateActorView(WuLin.GameCharacterInstance, UnityEngine.Vector3Int, WuLin.TileDirection) aliases=1
+A16920 call 0000000001023F20h ; System.Void WuLin.ViewElemenetAdapator::Show(System.Boolean) aliases=1
+A16938 call 00000000003C5400h ; System.Int32 WuLin.GameCharacterInstance::get_CurHp() aliases=1
+A1694D mov rdx,[3661708h] ; literal "\u751F\u547D"
+A16966 call 00000000003B4320h ; System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+A16992 call 0000000001023070h ; System.Void WuLin.ViewElemenetAdapator::HpBarValueChange(System.Single, System.Boolean) aliases=1
+A169A6 call 00000000003C52C0h ; System.Int32 WuLin.GameCharacterInstance::get_CurEp() aliases=1
+A169BB mov rdx,[362C548h] ; literal "\u5185\u529B"
+A169D4 call 00000000003B4320h ; System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+A16A00 call 0000000001022C80h ; System.Void WuLin.ViewElemenetAdapator::EpBarValueChange(System.Single, System.Boolean) aliases=1
+A16A1B call 0000000001021B80h ; System.Void WuLin.ViewElemenetAdapator::AccuAtkBarValueChange(System.Single, System.Boolean) aliases=1
+A16A3D call 0000000000822290h ; System.Void WuLin.ActorViewElemenetAdapator::SetInBattle(System.Boolean) aliases=1
+A16A75 call 00000000008206F0h ; System.Void WuLin.ActorViewElemenetAdapator::JumpInEffect() aliases=1
+A16AAC call 0000000000A70C80h ; System.Void WuLin.BattleActor::set_IsInBattle(System.Boolean) aliases=1
+A16B21 call 0000000000A6FA30h ; System.Void WuLin.BattleActor::TryApplyFriendBuff() aliases=1
+RVA CE363B nearest=System.Void WuLin.DynamicModifierExt::GenerateActorSummonEvent(WuLin.DynamicModifierSummonActorAction+DynamicModifierSummonActorActionData, WuLin.BattleActor)
+CE364B call 000000000123D940h ; System.Void WuLin.KungfuAtomicEffectExt+BaseKungfuAtomicEffect_Logic`1::AddBattleFieldEventIntoList(WuLin.BattleFieldEvent, WuLin.BattleFieldEvent&, WuLin.BattleFieldEvent&) aliases=1
+CE3650 xor r8d,r8d
+CE3653 xor edx,edx
+CE3655 mov rcx,rbx
+CE3658 call 0000000000A6D9B0h ; WuLin.BattleActorPropModifiedEvent WuLin.BattleActor::OnBattleStart(System.Boolean) aliases=1
+CE365D mov rbx,rax
+RVA 7F639D nearest=System.Void WuLin.KungfuAtomicEffectExt+SummonHelper_Logic::InvokeEffectAfterExclude(WuLin.SummonHelper, WuLin.BattleActor, System.Collections.Generic.Dictionary`2<WuLin.BattleActor, System.Single>, WuLin.BattleFieldEvent&)
+7F63C2 xor r8d,r8d
+7F63C5 xor edx,edx
+7F63C7 mov rcx,rdi
+7F63CA call 0000000000A6D9B0h ; WuLin.BattleActorPropModifiedEvent WuLin.BattleActor::OnBattleStart(System.Boolean) aliases=1
+7F63CF mov rsi,rax

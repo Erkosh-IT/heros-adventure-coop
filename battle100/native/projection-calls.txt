@@ -1,0 +1,56 @@
+﻿RVA 3C5400 nearest=System.Int32 WuLin.GameCharacterInstance::get_CurHp()
+3C5422 lea rcx,[3661708h] ; literal "\u751F\u547D"
+3C542E lea rcx,[365E0D0h] ; literal "\u6FD2\u6B7B\u6548\u679C"
+3C543A lea rcx,[36618F8h] ; literal "\u751F\u547D\u6218\u5916\u6539\u53D8"
+3C544D mov rdx,[3661708h] ; literal "\u751F\u547D"
+3C546E call 00000000003B4320h ; System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+3C5473 mov rdx,[365E0D0h] ; literal "\u6FD2\u6B7B\u6548\u679C"
+3C5491 call 00000000003B4320h ; System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+3C54BA call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3C54F4 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3C551A mov rdx,[36618F8h] ; literal "\u751F\u547D\u6218\u5916\u6539\u53D8"
+3C5536 call 00000000003BE350h ; System.Int32 WuLin.GameCharacterInstance::ModifyValueByPropAsBuff(System.String, System.Int32, WuLin.GameCharacterInstance+FinalPropSource) aliases=1
+RVA 3C52C0 nearest=System.Int32 WuLin.GameCharacterInstance::get_CurEp()
+3C52DE lea rcx,[362C548h] ; literal "\u5185\u529B"
+3C5316 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3C532B mov rdx,[362C548h] ; literal "\u5185\u529B"
+3C534A call 00000000003B4320h ; System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+3C5385 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3C5391 mov rdx,[362C548h] ; literal "\u5185\u529B"
+3C53AA call 00000000003B4320h ; System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+RVA 3C09F0 nearest=System.Void WuLin.GameCharacterInstance::SetAvatar(System.String)
+3C0A62 call 0000000000426BD0h ; System.String WuLin.GameUtil::GetRandom(System.String[]) aliases=1
+RVA 3C04C0 nearest=System.Void WuLin.GameCharacterInstance::SetAdditionProp(System.String, System.Decimal)
+3C05D3 call 00000000003B24C0h ; System.Decimal WuLin.GameCharacterInstance::GetClampedAdditionValue(System.String, System.Decimal) aliases=1
+3C0605 call 00000000003A7680h ; System.Void WuLin.GameCharacterInstance::CheckPropRelateBuff(System.String) aliases=1
+3C060F call 00000000003C2840h ; System.Void WuLin.GameCharacterInstance::SetTemporyaryPropDirty() aliases=1
+RVA 3A60A0 nearest=System.Void WuLin.GameCharacterInstance::ChangeOriginProp(System.String, System.Decimal)
+3A61E1 jmp near ptr 00000000003C2840h ; System.Void WuLin.GameCharacterInstance::SetTemporyaryPropDirty() aliases=1
+RVA 3AE100 nearest=System.Boolean WuLin.GameCharacterInstance::EquipItem(WuLin.GameItemInstance, System.Boolean, System.Boolean, WuLin.GameItemPack)
+3AE218 lea rcx,[36568E0h] ; literal "\u6B66\u529F\u5373\u5B66\u5373\u4F1A"
+3AE248 call 00000000006FBDA0h ; System.Boolean WuLin.GameItemInstance::get_IsValid() aliases=1
+3AE25A call 00000000006FBD10h ; System.Boolean WuLin.GameItemInstance::get_CouldEquiping() aliases=1
+3AE272 call 00000000006FB660h ; System.Boolean WuLin.GameItemInstance::IsType(WuLin.ItemType) aliases=1
+3AE335 call 00000000003C4080h ; System.Boolean WuLin.GameCharacterInstance::UnEquipItem(WuLin.ItemType, System.Boolean, System.Boolean, WuLin.GameItemPack) aliases=1
+3AE39C call 00000000003C4080h ; System.Boolean WuLin.GameCharacterInstance::UnEquipItem(WuLin.ItemType, System.Boolean, System.Boolean, WuLin.GameItemPack) aliases=1
+3AE3CC call 00000000006FB700h ; System.Void WuLin.GameItemInstance::SetEquipingCharacter(WuLin.GameCharacterInstance) aliases=1
+3AE3F7 call 00000000003A13E0h ; System.Void WuLin.GameCharacterInstance::ApplyKungfuBuff(System.String) aliases=1
+3AE43B call 00000000008E3F20h ; System.Boolean WuLin.PlayerTeamManager::HasCharacterAsMember(WuLin.GameCharacterInstance, System.Boolean) aliases=1
+3AE49E call 00000000008EA190h ; System.Void WuLin.PlayerTeamManager::RefreshAllMemberEquipBuff() aliases=1
+3AE4B3 call 00000000003A8490h ; System.Void WuLin.GameCharacterInstance::ComputeEquipProp(System.Boolean, System.Boolean) aliases=1
+3AE4C2 call 0000000000701750h ; System.Collections.Generic.List`1<WuLin.GameItemInstance> WuLin.GameItemPack::get_Contents() aliases=1
+3AE4EB call 0000000000701750h ; System.Collections.Generic.List`1<WuLin.GameItemInstance> WuLin.GameItemPack::get_Contents() aliases=1
+3AE516 call 00000000006FB660h ; System.Boolean WuLin.GameItemInstance::IsType(WuLin.ItemType) aliases=1
+3AE5B1 mov rdx,[36568E0h] ; literal "\u6B66\u529F\u5373\u5B66\u5373\u4F1A"
+3AE5BB call 00000000003B4320h ; System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+3AE79C call 0000000000448A40h ; System.Void WuLin.StoryManager::CheckCondition(System.Type, System.Object[]) aliases=1
+RVA DF74E0 nearest=System.Void WuLin.KungfuInstance::InitKungFu(WuLin.GameCharacterInstance)
+DF7565 lea rcx,[3620188h] ; literal "_"
+DF769D call 0000000000417500h ; System.Boolean WuLin.GameManager::get_IsUnityThread() aliases=1
+DF7709 call 00000000008E3F20h ; System.Boolean WuLin.PlayerTeamManager::HasCharacterAsMember(WuLin.GameCharacterInstance, System.Boolean) aliases=1
+DF7720 call 00000000003C6520h ; System.String WuLin.GameCharacterInstance::get_RedDotName_Kungfu() aliases=1
+DF772D call 0000000000DF8880h ; System.String WuLin.KungfuInstance::get_RedDotName() aliases=1
+DF773E call 00000000004FCF60h ; System.Void WuLin.RedDotHelper::AddRedDotNode(System.String, System.String, System.Boolean) aliases=1
+DF77D8 mov rdx,[3620188h] ; literal "_"
+DF786E mov rdx,[3620188h] ; literal "_"
+DF78AC call 0000000000DF45F0h ; System.Void WuLin.KungfuInstance::CheckShowKungfuRedDot() aliases=1

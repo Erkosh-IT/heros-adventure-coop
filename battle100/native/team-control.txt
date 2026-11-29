@@ -1,0 +1,36 @@
+﻿
+> RVA A1B810 nearest=WuLin.BattleActor WuLin.BattleManager::InitBattleActor(WuLin.BattleActorCreateInfo)
+  A1B810 push rbp
+  A1B812 push rbx
+  A1B813 push rdi
+  A1B814 push r15
+  A1BE07 ret
+  A1BE08 call 0000000000310A60h
+  A1BE0D int 3
+  A1BE0E call 0000000000310A60h
+> RVA A1BE20 nearest=WuLin.BattleActor WuLin.BattleManager::InitBattleActor(WuLin.BattleTeamEnum, WuLin.GameCharacterInstance, UnityEngine.Vector3Int)
+  A1BE20 sub rsp,88h
+  A1BE27 mov eax,[r9+8]
+  A1BE2B xorps xmm0,xmm0
+  A1BE2E movsd xmm2,qword ptr [r9]
+  A1BE71 movaps [rsp+50h],xmm0
+  A1BE76 call 0000000000A1B810h ; WuLin.BattleActor WuLin.BattleManager::InitBattleActor(WuLin.BattleActorCreateInfo) aliases=1
+  A1BE7B add rsp,88h
+  A1BE82 ret
+> RVA A16660 nearest=WuLin.BattleActor WuLin.BattleManager::CreateBattleActor(WuLin.BattleActorCreateInfo, System.Boolean)
+  A16660 mov [rsp+10h],rbx
+  A16665 mov [rsp+18h],rsi
+  A1666A mov [rsp+20h],r14
+  A1666F push rbp
+  A16B4E ret
+  A16B4F xor eax,eax
+  A16B51 jmp short 0000000000A16B36h
+  A16B53 call 0000000000310A60h
+> RVA A700D0 nearest=System.Void WuLin.BattleActor::.ctor(WuLin.BattleActorCreateInfo)
+  A700D0 mov [rsp+10h],rbx
+  A700D5 mov [rsp+18h],rsi
+  A700DA push rdi
+  A700DB push r14
+
+
+

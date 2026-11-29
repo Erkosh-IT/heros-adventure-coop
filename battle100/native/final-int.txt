@@ -1,0 +1,46 @@
+﻿RVA 3B4320 nearest=System.Int32 WuLin.GameCharacterInstance::GetFinalProp(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean)
+3B4320 mov [rsp+8],rbx
+3B4325 mov [rsp+10h],rbp
+3B432A mov [rsp+18h],rsi
+3B432F push rdi
+3B4330 sub rsp,50h
+3B4334 cmp byte ptr [36A0B75h],0
+3B433B movzx ebx,r9b
+3B433F movaps [rsp+40h],xmm6
+3B4344 mov edi,r8d
+3B4347 mov rsi,rdx
+3B434A mov rbp,rcx
+3B434D jne short 00000000003B4362h
+3B434F lea rcx,[366F860h]
+3B4356 call 00000000003108F0h
+3B435B mov byte ptr [36A0B75h],1
+3B4362 mov qword ptr [rsp+28h],0
+3B436B lea rcx,[rsp+30h]
+3B4370 mov r9d,edi
+3B4373 mov [rsp+20h],bl
+3B4377 mov r8,rsi
+3B437A mov rdx,rbp
+3B437D call 00000000003B34D0h ; System.Decimal WuLin.GameCharacterInstance::GetFinalPropAsDecimal(System.String, WuLin.GameCharacterInstance+FinalPropSource, System.Boolean) aliases=1
+3B4382 mov rcx,[366F860h]
+3B4389 movups xmm6,[rax]
+3B438C test byte ptr [rcx+133h],2
+3B4393 je short 00000000003B43A3h
+3B4395 cmp dword ptr [rcx+0E0h],0
+3B439C jne short 00000000003B43A3h
+3B439E call 0000000000290F80h
+3B43A3 xor edx,edx
+3B43A5 movdqa [rsp+30h],xmm6
+3B43AB lea rcx,[rsp+30h]
+3B43B0 call 0000000002121DF0h ; System.Int32 System.Decimal::ToInt32(System.Decimal) aliases=1
+3B43B5 mov rbx,[rsp+60h]
+3B43BA mov rbp,[rsp+68h]
+3B43BF mov rsi,[rsp+70h]
+3B43C4 movaps xmm6,[rsp+40h]
+3B43C9 add rsp,50h
+3B43CD pop rdi
+3B43CE ret
+3B43CF int 3
+3B43D0 push rsi
+3B43D2 sub rsp,20h
+3B43D6 cmp byte ptr [36A0BD6h],0
+3B43DD mov rsi,rcx

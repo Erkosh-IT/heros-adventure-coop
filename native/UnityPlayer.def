@@ -1,0 +1,3 @@
+LIBRARY UnityPlayer
+EXPORTS
+    UnityMain

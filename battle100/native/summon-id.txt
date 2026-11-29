@@ -1,0 +1,20 @@
+﻿RVA 3C5BB0 nearest=System.Int32 Doozy.Engine.Nody.Models.Graph::get_Version()
+3C5BB0 mov eax,[rcx+94h]
+3C5BB6 ret
+RVA 3B97E0 nearest=System.Void WuLin.GameCharacterInstance::InitCharacter(GameData.CharacterPoolData, System.Int32, GameData.FactionJobData, System.Int32)
+3B97E5 mov [rsp+18h],r8d
+3B97F8 mov ebx,r8d
+3B98FE mov [rsi+94h],ebx
+3BA337 cmp dword ptr [rsp+90h],0
+RVA 3B97E0 nearest=System.Void WuLin.GameCharacterInstance::InitCharacter(GameData.CharacterPoolData, System.Int32, GameData.FactionJobData, System.Int32)
+3B97E0 mov [rsp+20h],r9
+3B97E5 mov [rsp+18h],r8d
+3B97EA push rbx
+3B97EB push rsi
+3B97EC push rdi
+3B97ED sub rsp,60h
+3B97F1 cmp byte ptr [36A0B4Ch],0
+3B97F8 mov ebx,r8d
+3B97FB mov rdi,rdx
+3B97FE mov rsi,rcx
+3B9801 jne near ptr 00000000003B98FEh

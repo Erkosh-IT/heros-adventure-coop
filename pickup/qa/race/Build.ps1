@@ -1,0 +1,18 @@
+$ErrorActionPreference='Stop'
+$project=(Resolve-Path "$PSScriptRoot/../../../..").Path
+$stage="$project/test-install"
+if((Get-FileHash "$stage/Wulin_Data/Plugins/x86_64/steam_api64.dll").Hash -ne '42B8D7211866D060F342E382168F7A7BF660C9E8A294BC5028B15372A3161431'){throw 'Expected TheLastGame/GSE'}
+$refs=@(foreach($file in Get-ChildItem "$stage/dotnet" -Filter '*.dll'){
+    try{[void][Reflection.AssemblyName]::GetAssemblyName($file.FullName);$file.FullName}catch [BadImageFormatException]{}
+})
+foreach($lib in 'BepInEx.Core','BepInEx.Unity.IL2CPP','Il2CppInterop.Runtime','0Harmony'){
+    $refs+=(Resolve-Path "$stage/BepInEx/core/$lib.dll").Path
+}
+$bin=[IO.Directory]::CreateDirectory("$PSScriptRoot/bin").FullName
+$dll="$bin/HerosAdventureCoop.QA.ShrineRace.dll"
+$argsList=@('/nologo','/target:library','/nostdlib+','/langversion:latest','/deterministic+',"/out:$dll")
+$argsList+=@($refs|ForEach-Object {"/reference:$_"})
+$runtime="$env:ProgramFiles/dotnet"
+& "$runtime/dotnet.exe" "$runtime/sdk/10.0.404/Roslyn/bincore/csc.dll" @argsList "$PSScriptRoot/ShrineRace.cs"
+if($LASTEXITCODE){throw "Race QA compilation failed ($LASTEXITCODE)"}
+Get-FileHash -LiteralPath $dll

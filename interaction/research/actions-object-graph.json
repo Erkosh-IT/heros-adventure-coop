@@ -1,0 +1,1872 @@
+﻿[
+    {
+        "index":  0,
+        "id":  "-416374795514991606",
+        "name":  "Hello",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "0",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "conditions",
+                                "target":  "8269923909866564618",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "463787285694458890",
+                                "field":  "next"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "-4841204821555729398",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "-1322590160005813238",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "-7631303846657250294",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "-8605634616094872566",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "5338690164850371594",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "-8100568739695154166",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "5632366941078039562",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "-4204358602783708150",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "-477917413267919862",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "164940170619399178",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "3125811469769649162",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "421777932935834634",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "-266745809343861750",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "-6690193575122883574",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "1643194214383954954",
+                                "field":  "enter"
+                            },
+                            {
+                                "port":  "next",
+                                "target":  "-5722734385411380214",
+                                "field":  "enter"
+                            }
+                        ]
+    },
+    {
+        "index":  1,
+        "id":  "463787285694458890",
+        "name":  "Enter",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "0",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "0",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "next",
+                                "target":  "-416374795514991606",
+                                "field":  "enter"
+                            }
+                        ]
+    },
+    {
+        "index":  2,
+        "id":  "8269923909866564618",
+        "name":  "Has Data Condition",
+        "type":  "HasDataConditionNode",
+        "parameters":  {
+
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-416374795514991606",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  3,
+        "id":  "-4841204821555729398",
+        "name":  "Interactive Option State",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "0",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "-8091861276551205878",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "953320526579117066",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "9032743553100491786",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "1776909636465667082",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "1780621203585707018",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  4,
+        "id":  "-1322590160005813238",
+        "name":  "Interactive Option State",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "0",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "-8091861276551205878",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "8533346962016185354",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "-6347131559049090038",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-2606694088897057782",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "4652865728018590730",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  5,
+        "id":  "8533346962016185354",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "1",
+                           "/isChest":  "0",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-1322590160005813238",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  6,
+        "id":  "953320526579117066",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "0",
+                           "/isChest":  "1",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-4841204821555729398",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  7,
+        "id":  "1776909636465667082",
+        "name":  "Start Interactive With Object",
+        "type":  "StartInteractiveWithObject",
+        "parameters":  {
+                           "/interactiveType":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-4841204821555729398",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  8,
+        "id":  "-2606694088897057782",
+        "name":  "Start Interactive With Object",
+        "type":  "StartInteractiveWithObject",
+        "parameters":  {
+                           "/interactiveType":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-1322590160005813238",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  9,
+        "id":  "4652865728018590730",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-1322590160005813238",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  10,
+        "id":  "1780621203585707018",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-4841204821555729398",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  11,
+        "id":  "9032743553100491786",
+        "name":  "Open Cost Condition",
+        "type":  "OpenCostConditionNode",
+        "parameters":  {
+                           "/targetCondition":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-4841204821555729398",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  12,
+        "id":  "-6347131559049090038",
+        "name":  "Open Cost Condition",
+        "type":  "OpenCostConditionNode",
+        "parameters":  {
+                           "/targetCondition":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-1322590160005813238",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  13,
+        "id":  "-7631303846657250294",
+        "name":  "Interactive Option State",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "999",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "-5301454961723167734",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "4961934321028770826",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-9054317197768709110",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  14,
+        "id":  "-9054317197768709110",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-7631303846657250294",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  15,
+        "id":  "4961934321028770826",
+        "name":  "No Interactive Value Condition",
+        "type":  "NoInteractiveValueConditionNode",
+        "parameters":  {
+
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-7631303846657250294",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  16,
+        "id":  "-8605634616094872566",
+        "name":  "破解",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "30",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "0",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "5339836630569069578",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "displayConditions",
+                                "target":  "2379136064521579530",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-5613893810559833078",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  17,
+        "id":  "5338690164850371594",
+        "name":  "破解",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "30",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "0",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "-4993084708150301686",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "displayConditions",
+                                "target":  "3790219481448000522",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-1091964882608706550",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  18,
+        "id":  "-4993084708150301686",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "1",
+                           "/isChest":  "0",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "5338690164850371594",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  19,
+        "id":  "5339836630569069578",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "0",
+                           "/isChest":  "1",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-8605634616094872566",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  20,
+        "id":  "2379136064521579530",
+        "name":  "Open Cost Condition",
+        "type":  "OpenCostConditionNode",
+        "parameters":  {
+                           "/targetCondition":  "2"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-8605634616094872566",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  21,
+        "id":  "3790219481448000522",
+        "name":  "Open Cost Condition",
+        "type":  "OpenCostConditionNode",
+        "parameters":  {
+                           "/targetCondition":  "2"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "5338690164850371594",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  22,
+        "id":  "-8100568739695154166",
+        "name":  "开启",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "20",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "0",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "2666569159300623370",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "displayConditions",
+                                "target":  "3684143342675045386",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-2130039215150060534",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  23,
+        "id":  "5632366941078039562",
+        "name":  "开启",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "20",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "0",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "-3561666498555859958",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "displayConditions",
+                                "target":  "4929936295957441546",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "1756264522193644554",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  24,
+        "id":  "-3561666498555859958",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "1",
+                           "/isChest":  "0",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "5632366941078039562",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  25,
+        "id":  "3684143342675045386",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "0",
+                           "/isChest":  "1",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-8100568739695154166",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  26,
+        "id":  "2666569159300623370",
+        "name":  "Open Cost Condition",
+        "type":  "OpenCostConditionNode",
+        "parameters":  {
+                           "/targetCondition":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-8100568739695154166",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  27,
+        "id":  "4929936295957441546",
+        "name":  "Open Cost Condition",
+        "type":  "OpenCostConditionNode",
+        "parameters":  {
+                           "/targetCondition":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "5632366941078039562",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  28,
+        "id":  "-8091861276551205878",
+        "name":  "Pre Define Condition",
+        "type":  "PreDefineConditionNode",
+        "parameters":  {
+                           "/rtn":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-4841204821555729398",
+                                "field":  "displayConditions"
+                            },
+                            {
+                                "port":  "state",
+                                "target":  "-1322590160005813238",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  29,
+        "id":  "-5301454961723167734",
+        "name":  "Pre Define Condition",
+        "type":  "PreDefineConditionNode",
+        "parameters":  {
+                           "/rtn":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-7631303846657250294",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  30,
+        "id":  "1756264522193644554",
+        "name":  "Start Interactive With Object With Cost Action",
+        "type":  "StartInteractiveWithObjectWithCostActionNode",
+        "parameters":  {
+                           "/interactiveType":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "5632366941078039562",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  31,
+        "id":  "-2130039215150060534",
+        "name":  "Start Interactive With Object With Cost Action",
+        "type":  "StartInteractiveWithObjectWithCostActionNode",
+        "parameters":  {
+                           "/interactiveType":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-8100568739695154166",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  32,
+        "id":  "-4204358602783708150",
+        "name":  "Interactive Option State",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "5",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "2810988240325192714",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "-2122361175929574390",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "7562566499572198410",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "1611690109645630474",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  33,
+        "id":  "7562566499572198410",
+        "name":  "Start Interactive With Object",
+        "type":  "StartInteractiveWithObject",
+        "parameters":  {
+                           "/interactiveType":  "2"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-4204358602783708150",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  34,
+        "id":  "1611690109645630474",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-4204358602783708150",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  35,
+        "id":  "-2122361175929574390",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "1",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "0",
+                           "/isChest":  "0",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-4204358602783708150",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  36,
+        "id":  "2810988240325192714",
+        "name":  "Pre Define Condition",
+        "type":  "PreDefineConditionNode",
+        "parameters":  {
+                           "/rtn":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-4204358602783708150",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  37,
+        "id":  "-477917413267919862",
+        "name":  "Interactive Option State",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "-1",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "-6042731314035414006",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "-4592072783069697014",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "2943562889096145930",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-4854276520501761014",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  38,
+        "id":  "-4592072783069697014",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "1",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "0",
+                           "/isChest":  "0",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-477917413267919862",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  39,
+        "id":  "2943562889096145930",
+        "name":  "Start Interactive With Object",
+        "type":  "StartInteractiveWithObject",
+        "parameters":  {
+                           "/interactiveType":  "3"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-477917413267919862",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  40,
+        "id":  "-4854276520501761014",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-477917413267919862",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  41,
+        "id":  "-559819671424914422",
+        "name":  "Open Cost Condition",
+        "type":  "OpenCostConditionNode",
+        "parameters":  {
+                           "/targetCondition":  "0"
+                       },
+        "connections":  [
+
+                        ]
+    },
+    {
+        "index":  42,
+        "id":  "-6042731314035414006",
+        "name":  "Pre Define Condition",
+        "type":  "PreDefineConditionNode",
+        "parameters":  {
+                           "/rtn":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-477917413267919862",
+                                "field":  "displayConditions"
+                            },
+                            {
+                                "port":  "state",
+                                "target":  "3125811469769649162",
+                                "field":  "displayConditions"
+                            },
+                            {
+                                "port":  "state",
+                                "target":  "421777932935834634",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  43,
+        "id":  "164940170619399178",
+        "name":  "Interactive Option State",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "5",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "-53686042120344566",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "-6714433901533058038",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-4347872889401037814",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-3457083974895522806",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  44,
+        "id":  "-4347872889401037814",
+        "name":  "Start Interactive With Object",
+        "type":  "StartInteractiveWithObject",
+        "parameters":  {
+                           "/interactiveType":  "4"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "164940170619399178",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  45,
+        "id":  "-3457083974895522806",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "164940170619399178",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  46,
+        "id":  "-6714433901533058038",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "1",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "0",
+                           "/isChest":  "0",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "164940170619399178",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  47,
+        "id":  "-53686042120344566",
+        "name":  "Pre Define Condition",
+        "type":  "PreDefineConditionNode",
+        "parameters":  {
+                           "/rtn":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "164940170619399178",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  48,
+        "id":  "3125811469769649162",
+        "name":  "Interactive Option State",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "-1",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "-6042731314035414006",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "8737156939467992074",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-1132052471140111350",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-8564791988199281654",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  49,
+        "id":  "8737156939467992074",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "0",
+                           "/isChest":  "0",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "3125811469769649162",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  50,
+        "id":  "-1132052471140111350",
+        "name":  "Start Interactive With Object",
+        "type":  "StartInteractiveWithObject",
+        "parameters":  {
+                           "/interactiveType":  "5"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "3125811469769649162",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  51,
+        "id":  "-8564791988199281654",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "3125811469769649162",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  52,
+        "id":  "-6206280988738311158",
+        "name":  "Jumpto State",
+        "type":  "JumptoStateNode",
+        "parameters":  {
+                           "/targetNode":  "Hello"
+                       },
+        "connections":  [
+
+                        ]
+    },
+    {
+        "index":  53,
+        "id":  "-5115784861321253878",
+        "name":  "Jumpto State",
+        "type":  "JumptoStateNode",
+        "parameters":  {
+                           "/targetNode":  "Hello"
+                       },
+        "connections":  [
+
+                        ]
+    },
+    {
+        "index":  54,
+        "id":  "-5613893810559833078",
+        "name":  "Start Interactive With Object With Prop Action",
+        "type":  "StartInteractiveWithObjectWithPropActionNode",
+        "parameters":  {
+                           "/interactiveType":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-8605634616094872566",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  55,
+        "id":  "-1091964882608706550",
+        "name":  "Start Interactive With Object With Prop Action",
+        "type":  "StartInteractiveWithObjectWithPropActionNode",
+        "parameters":  {
+                           "/interactiveType":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "5338690164850371594",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  56,
+        "id":  "421777932935834634",
+        "name":  "Interactive Option State",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "-1",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "-6042731314035414006",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "-4325492190998352886",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "633269378111712266",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "2894455091520351242",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  57,
+        "id":  "-4325492190998352886",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "0",
+                           "/isChest":  "0",
+                           "/isBulletin":  "1",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "421777932935834634",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  58,
+        "id":  "633269378111712266",
+        "name":  "Start Interactive With Object",
+        "type":  "StartInteractiveWithObject",
+        "parameters":  {
+                           "/interactiveType":  "6"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "421777932935834634",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  59,
+        "id":  "2894455091520351242",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "421777932935834634",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  60,
+        "id":  "-266745809343861750",
+        "name":  "Interactive Option State",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "-1",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "4820682518001560586",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "6252749067151944714",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-3030644758447444982",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "7103594199282822154",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  61,
+        "id":  "6252749067151944714",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "1",
+                           "/isDoor":  "0",
+                           "/isChest":  "0",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-266745809343861750",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  62,
+        "id":  "-3030644758447444982",
+        "name":  "Start Interactive With Object",
+        "type":  "StartInteractiveWithObject",
+        "parameters":  {
+                           "/interactiveType":  "7"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-266745809343861750",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  63,
+        "id":  "7103594199282822154",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-266745809343861750",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  64,
+        "id":  "-6690193575122883574",
+        "name":  "Interactive Option State",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "-1",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "4820682518001560586",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "-897737893714121718",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-8619547088060339190",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "5717014816872344586",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  65,
+        "id":  "-897737893714121718",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "0",
+                           "/isChest":  "0",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "1",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-6690193575122883574",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  66,
+        "id":  "-8619547088060339190",
+        "name":  "Start Interactive With Object",
+        "type":  "StartInteractiveWithObject",
+        "parameters":  {
+                           "/interactiveType":  "8"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-6690193575122883574",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  67,
+        "id":  "5717014816872344586",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-6690193575122883574",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  68,
+        "id":  "4820682518001560586",
+        "name":  "Pre Define Condition",
+        "type":  "PreDefineConditionNode",
+        "parameters":  {
+                           "/rtn":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-6690193575122883574",
+                                "field":  "displayConditions"
+                            },
+                            {
+                                "port":  "state",
+                                "target":  "-266745809343861750",
+                                "field":  "displayConditions"
+                            },
+                            {
+                                "port":  "state",
+                                "target":  "1643194214383954954",
+                                "field":  "displayConditions"
+                            }
+                        ]
+    },
+    {
+        "index":  69,
+        "id":  "1643194214383954954",
+        "name":  "参悟",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "-1",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "displayConditions",
+                                "target":  "4820682518001560586",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "conditions",
+                                "target":  "2262099778086185994",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "4775334184027761674",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "-2914313987621835766",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  70,
+        "id":  "2262099778086185994",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "1",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "0",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "0",
+                           "/isChest":  "0",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "1643194214383954954",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  71,
+        "id":  "4775334184027761674",
+        "name":  "Start Interactive With Object",
+        "type":  "StartInteractiveWithObject",
+        "parameters":  {
+                           "/interactiveType":  "9"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "1643194214383954954",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  72,
+        "id":  "-2914313987621835766",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "1643194214383954954",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  73,
+        "id":  "-5722734385411380214",
+        "name":  "结拜",
+        "type":  "InteractiveOptionStateNode",
+        "parameters":  {
+                           "/piror":  "-1",
+                           "/ShowPiror":  "1",
+                           "/couldEnterWithoutPlayerInput":  "1",
+                           "/showUiWithNoOptions":  "0",
+                           "/specialInteractiveType":  "0",
+                           "/couldExit":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "conditions",
+                                "target":  "513881249556802570",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "6619301753234074634",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "actionsOnEnter",
+                                "target":  "8821836210138131466",
+                                "field":  "state"
+                            },
+                            {
+                                "port":  "enter",
+                                "target":  "-416374795514991606",
+                                "field":  "next"
+                            }
+                        ]
+    },
+    {
+        "index":  74,
+        "id":  "513881249556802570",
+        "name":  "Is Type Of Object Condition",
+        "type":  "IsTypeOfObjectConditionNode",
+        "parameters":  {
+                           "/IsFiefDevelop":  "0",
+                           "/isTeleport":  "0",
+                           "/isLight":  "0",
+                           "/IsSwornTable":  "1",
+                           "/isResPit":  "0",
+                           "/isFiefStele":  "0",
+                           "/isDoor":  "0",
+                           "/isChest":  "0",
+                           "/isBulletin":  "0",
+                           "/isFiefTable":  "0",
+                           "/isCookTable":  "0"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-5722734385411380214",
+                                "field":  "conditions"
+                            }
+                        ]
+    },
+    {
+        "index":  75,
+        "id":  "6619301753234074634",
+        "name":  "Start Interactive With Object",
+        "type":  "StartInteractiveWithObject",
+        "parameters":  {
+                           "/interactiveType":  "10"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-5722734385411380214",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    },
+    {
+        "index":  76,
+        "id":  "8821836210138131466",
+        "name":  "Leave Interactive Action",
+        "type":  "LeaveInteractiveActionNode",
+        "parameters":  {
+                           "/isInstant":  "1"
+                       },
+        "connections":  [
+                            {
+                                "port":  "state",
+                                "target":  "-5722734385411380214",
+                                "field":  "actionsOnEnter"
+                            }
+                        ]
+    }
+]

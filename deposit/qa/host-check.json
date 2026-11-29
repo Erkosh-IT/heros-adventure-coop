@@ -1,0 +1,36 @@
+﻿{
+    "Events":  [
+                   {
+                       "UTC":  "2026-11-22T11:41:28.7728027Z",
+                       "ID":  12,
+                       "Provider":  "Microsoft-Windows-Kernel-General"
+                   },
+                   {
+                       "UTC":  "2026-11-22T11:41:31.4635435Z",
+                       "ID":  41,
+                       "Provider":  "Microsoft-Windows-Kernel-Power"
+                   },
+                   {
+                       "UTC":  "2026-11-22T11:41:41.6142184Z",
+                       "ID":  6008,
+                       "Provider":  "EventLog"
+                   },
+                   {
+                       "UTC":  "2026-11-22T11:47:09.7719559Z",
+                       "ID":  12,
+                       "Provider":  "Microsoft-Windows-Kernel-General"
+                   },
+                   {
+                       "UTC":  "2026-11-22T11:47:12.3915631Z",
+                       "ID":  41,
+                       "Provider":  "Microsoft-Windows-Kernel-Power"
+                   },
+                   {
+                       "UTC":  "2026-11-22T11:47:24.5830230Z",
+                       "ID":  6008,
+                       "Provider":  "EventLog"
+                   }
+               ],
+    "CheckedAtUTC":  "2026-11-22T12:17:15.0742278Z",
+    "WindowStartUTC":  "2026-11-22T11:00:00.0000000Z"
+}

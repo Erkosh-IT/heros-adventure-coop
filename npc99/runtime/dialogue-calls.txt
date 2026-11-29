@@ -1,0 +1,7 @@
+﻿RVA 770920 nearest=System.Void WuLin.NpcBigTalk::Show(System.Int32, System.Boolean, System.String, System.Single, System.Action, System.String, System.String, System.Boolean, System.Boolean, System.Boolean)
+RVA 7709F0 nearest=System.Void WuLin.NpcBigTalk::Show(WuLin.NpcBigTalk+ShowData)
+771217 call 0000000002155700h ; System.Single UnityEngine.Time::get_unscaledTime() aliases=1
+RVA 770850 nearest=ET.ETTask`1<System.Int32> WuLin.NpcBigTalk::ShowSelections(System.Collections.Generic.List`1<System.String>, WuLin.NpcTalkingContent, System.String)
+RVA 520710 nearest=System.Void WuLin.RoamingManager::OnNpcTalking(System.Object[])
+RVA 529360 nearest=System.Void WuLin.RoamingManager::SetRoamingMode(System.Boolean)
+529651 call 0000000002B187D0h ; System.Void WuLin.InGameUI::SetControllerIconTipsGroupPos(WuLin.ViewElemenetAdapator, System.Boolean) aliases=1

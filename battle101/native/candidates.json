@@ -1,0 +1,1332 @@
+﻿[
+    {
+        "uid":  "10016",
+        "uName":  "【10016】",
+        "level":  "92",
+        "chaCon":  "10",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "10026",
+        "uName":  "秦会之-演出用",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "20002",
+        "uName":  "无名小村樵夫",
+        "level":  "9",
+        "chaCon":  "2",
+        "hpR":  [
+                    "180"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Coward",
+        "genWithWorld":  "FALSE",
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "20405",
+        "uName":  "梅花村居民3",
+        "level":  "64",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "20740",
+        "uName":  "凌雪庄庄主",
+        "level":  "60",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Coward",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "20741",
+        "uName":  "凌雪庄仆人",
+        "level":  "60",
+        "chaCon":  "5",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "30033",
+        "uName":  "传说中的研发人员",
+        "level":  "50",
+        "chaCon":  "5",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  "FALSE",
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "34557",
+        "uName":  "XS1200-4_官员",
+        "level":  "10",
+        "chaCon":  "2",
+        "hpR":  [
+                    "600"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Coward",
+        "genWithWorld":  "FALSE",
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "34619",
+        "uName":  "XS2040-3中年人",
+        "level":  "10",
+        "chaCon":  "4",
+        "hpR":  [
+                    "200"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Coward",
+        "genWithWorld":  "FALSE",
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "34626",
+        "uName":  "XS2040-4妇女",
+        "level":  "10",
+        "chaCon":  "4",
+        "hpR":  [
+                    "200"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Coward",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "34633",
+        "uName":  "XS2040-5商人",
+        "level":  "8",
+        "chaCon":  "4",
+        "hpR":  [
+                    "300"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Coward",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "40113",
+        "uName":  "金兵",
+        "level":  "40",
+        "chaCon":  "0",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41176",
+        "uName":  "M20300-32老爷爷",
+        "level":  "40",
+        "chaCon":  "5",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41193",
+        "uName":  "M5009-1-1行人",
+        "level":  "88",
+        "chaCon":  "8",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41410",
+        "uName":  "Fame-4-1夜摩坊主持人",
+        "level":  "50",
+        "chaCon":  "2",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Coward",
+        "genWithWorld":  "FALSE",
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41570",
+        "uName":  "A15015-1演员1",
+        "level":  "70",
+        "chaCon":  "5",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41571",
+        "uName":  "A15015-1演员2",
+        "level":  "68",
+        "chaCon":  "3",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41572",
+        "uName":  "A15015-1演员3",
+        "level":  "66",
+        "chaCon":  "3",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41573",
+        "uName":  "A15015-1演员4",
+        "level":  "65",
+        "chaCon":  "3",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Coward",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41574",
+        "uName":  "A15015-1演员5",
+        "level":  "64",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41575",
+        "uName":  "A15015-1演员6",
+        "level":  "61",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41576",
+        "uName":  "A15015-1演员7",
+        "level":  "59",
+        "chaCon":  "3",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41577",
+        "uName":  "A15015-1演员8",
+        "level":  "57",
+        "chaCon":  "5",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41586",
+        "uName":  "M2190-4病人8",
+        "level":  "36",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41929",
+        "uName":  "DNYJJ-9妙剪阁掌柜",
+        "level":  "60",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  "FALSE",
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41930",
+        "uName":  "DNYJJ-9凰木港铁匠",
+        "level":  "60",
+        "chaCon":  "7",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  "FALSE",
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "41945",
+        "uName":  "R20814-2虞姬",
+        "level":  "45",
+        "chaCon":  "5",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "42054",
+        "uName":  "Fame-16红官员1",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "42055",
+        "uName":  "Fame-16红官员2",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "42056",
+        "uName":  "Fame-16红官员3",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "42057",
+        "uName":  "Fame-16红官员4",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "42058",
+        "uName":  "Fame-16紫官员1",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "42059",
+        "uName":  "Fame-16紫官员2",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "42060",
+        "uName":  "Fame-16紫官员3",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "42061",
+        "uName":  "Fame-16紫官员4",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "42062",
+        "uName":  "Fame-16蓝官员1",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "42063",
+        "uName":  "Fame-16蓝官员2",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "42064",
+        "uName":  "Fame-16蓝官员3",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "42065",
+        "uName":  "Fame-16蓝官员4",
+        "level":  "86",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+                       "伙伴特征天煞孤星",
+                       "伙伴特征催心夺魄",
+                       "伙伴特征罡气护体",
+                       "伙伴特征追命阎罗",
+                       "伙伴特征移花接木"
+                   ]
+    },
+    {
+        "uid":  "70452",
+        "uName":  "铁匠铺游客2",
+        "level":  "38",
+        "chaCon":  "2",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  "FALSE",
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70604",
+        "uName":  "聚财轩游客4",
+        "level":  "45",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70610",
+        "uName":  "聚财轩游客10",
+        "level":  "37",
+        "chaCon":  "2",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70614",
+        "uName":  "聚财轩游客14",
+        "level":  "45",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70624",
+        "uName":  "长乐柜坊游客4",
+        "level":  "45",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70630",
+        "uName":  "长乐柜坊游客10",
+        "level":  "37",
+        "chaCon":  "2",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70634",
+        "uName":  "长乐柜坊游客14",
+        "level":  "45",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70644",
+        "uName":  "长乐柜坊游客24",
+        "level":  "45",
+        "chaCon":  "6",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70650",
+        "uName":  "长乐柜坊游客30",
+        "level":  "38",
+        "chaCon":  "2",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70703",
+        "uName":  "珠光宝气楼2楼游客3",
+        "level":  "42",
+        "chaCon":  "7",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70704",
+        "uName":  "珠光宝气楼2楼游客4",
+        "level":  "39",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70709",
+        "uName":  "珠光宝气楼2楼游客9",
+        "level":  "48",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70803",
+        "uName":  "角斗场游客3",
+        "level":  "36",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70804",
+        "uName":  "角斗场游客4",
+        "level":  "42",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70805",
+        "uName":  "角斗场游客5",
+        "level":  "39",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70809",
+        "uName":  "角斗场游客9",
+        "level":  "42",
+        "chaCon":  "7",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70812",
+        "uName":  "角斗场游客12",
+        "level":  "41",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70814",
+        "uName":  "角斗场游客14",
+        "level":  "36",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70853",
+        "uName":  "夜摩坊游客3",
+        "level":  "36",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70854",
+        "uName":  "夜摩坊游客4",
+        "level":  "42",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70855",
+        "uName":  "夜摩坊游客5",
+        "level":  "39",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70859",
+        "uName":  "夜摩坊游客9",
+        "level":  "42",
+        "chaCon":  "7",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70862",
+        "uName":  "夜摩坊游客12",
+        "level":  "41",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "70864",
+        "uName":  "夜摩坊游客14",
+        "level":  "36",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "71103",
+        "uName":  "比武大会观众3",
+        "level":  "36",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "71104",
+        "uName":  "比武大会观众4",
+        "level":  "42",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "71105",
+        "uName":  "比武大会观众5",
+        "level":  "39",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "71109",
+        "uName":  "比武大会观众9",
+        "level":  "42",
+        "chaCon":  "7",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "71112",
+        "uName":  "比武大会观众12",
+        "level":  "41",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "71114",
+        "uName":  "比武大会观众14",
+        "level":  "36",
+        "chaCon":  "4",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "71120",
+        "uName":  "雪山居民",
+        "level":  "36",
+        "chaCon":  "5",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Coward",
+        "genWithWorld":  false,
+        "traits":  [
+
+                   ]
+    },
+    {
+        "uid":  "72302",
+        "uName":  "凰木港铁匠铺游客2",
+        "level":  "38",
+        "chaCon":  "2",
+        "hpR":  [
+                    "100"
+                ],
+        "epR":  [
+                    "0"
+                ],
+        "homeLocation":  "",
+        "battleTactics":  "Aggressive",
+        "genWithWorld":  "FALSE",
+        "traits":  [
+
+                   ]
+    }
+]

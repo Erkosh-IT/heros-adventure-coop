@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../team-stash/protocol-tests/Program.cs" />
+    <Compile Include="../WithdrawalLedger.cs" />
+    <Compile Include="../../deposit/StashLink.cs" />
+    <Compile Include="../../net/UdpWire.cs" />
+  </ItemGroup>
+</Project>

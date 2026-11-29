@@ -1,0 +1,159 @@
+﻿RVA 52C3A0 nearest=System.Void WuLin.RoamingManager::Update()
+52C3A0 loopne 000000000052C3A2h
+52C3A2 add [rax],al
+52C3A4 add [rbp+5],dh
+52C3A7 call 0000000000290F80h
+52C3AC mov rcx,[367B6A8h]
+52C3B3 call 0000000001583BA0h ; !0 MonoSingleton`1::get_Instance() aliases=1
+52C3B8 test rax,rax
+52C3BB je near ptr 000000000052CE1Dh
+52C3C1 movsd xmm6,qword ptr [rax+78h]
+52C3C6 mov ebx,[rax+80h]
+52C3CC mov rcx,[3693AE0h]
+52C3D3 test byte ptr [rcx+133h],2
+52C3DA je short 000000000052C3EAh
+52C3DC cmp dword ptr [rcx+0E0h],0
+52C3E3 jne short 000000000052C3EAh
+52C3E5 call 0000000000290F80h
+52C3EA mov rcx,[361A410h]
+52C3F1 call 0000000000B20A00h ; !0 WuLin.GameFrameworks.GTSingleton`1::get_Instance() aliases=1
+52C3F6 test rax,rax
+52C3F9 je near ptr 000000000052CE1Dh
+52C3FF xor edx,edx
+52C401 mov rcx,rax
+52C404 call 0000000000C5F160h ; System.Boolean WuLin.SettingManager::get_PressMouseRun() aliases=1
+52C409 movsd qword ptr [rsp+30h],xmm6
+52C40F mov [rsp+38h],ebx
+52C413 xor r9d,r9d
+52C416 movzx r8d,al
+52C41A lea rdx,[rsp+30h]
+52C41F mov rcx,rsi
+52C422 call 0000000000523FD0h ; System.Void WuLin.RoamingManager::PlayerMoveTo(UnityEngine.Vector3Int, System.Boolean) aliases=1
+52C427 jmp near ptr 000000000052C514h
+52C42C mov rcx,[3659D68h]
+52C433 test byte ptr [rcx+133h],2
+52C43A je short 000000000052C44Ah
+52C43C cmp dword ptr [rcx+0E0h],0
+52C443 jne short 000000000052C44Ah
+52C445 call 0000000000290F80h
+52C44A mov rcx,[367B6A8h]
+52C451 call 0000000001583BA0h ; !0 MonoSingleton`1::get_Instance() aliases=1
+52C456 test rax,rax
+52C459 je near ptr 000000000052CE1Dh
+52C45F mov ebx,[rax+10Ch]
+52C465 mov rcx,[361F3C8h]
+52C46C test byte ptr [rcx+133h],2
+52C473 je short 000000000052C483h
+52C475 cmp dword ptr [rcx+0E0h],0
+52C47C jne short 000000000052C483h
+52C47E call 0000000000290F80h
+52C483 xor ecx,ecx
+52C485 call 00000000008A3780h ; UnityEngine.TouchPhase WuLin.InputManager::get_ConfirmPhaseByPlatform() | WuLin.ViewElemenetAdapator+SpecialType WuLin.MiscViewElemenetAdapator::GetSpecialType() aliases=22
+52C48A cmp ebx,eax
+52C48C jne near ptr 000000000052C514h
+52C492 mov rbx,[rsi+70h]
+52C496 mov rcx,[3649438h]
+52C49D test byte ptr [rcx+133h],2
+52C4A4 je short 000000000052C4B4h
+52C4A6 cmp dword ptr [rcx+0E0h],0
+52C4AD jne short 000000000052C4B4h
+52C4AF call 0000000000290F80h
+52C4B4 xor r8d,r8d
+52C4B7 mov rdx,rbx
+52C4BA mov rcx,r14
+52C4BD call 0000000001929580h ; System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object, UnityEngine.Object) aliases=1
+52C4C2 test al,al
+52C4C4 jne short 000000000052C506h
+52C4C6 xor ecx,ecx
+52C4C8 call 0000000002155700h ; System.Single UnityEngine.Time::get_unscaledTime() aliases=1
+52C4CD movaps xmm6,xmm0
+52C4D0 mov rax,[3667608h]
+52C4D7 test byte ptr [rax+133h],2
+52C4DE je short 000000000052C4F8h
+52C4E0 cmp dword ptr [rax+0E0h],0
+52C4E7 jne short 000000000052C4F8h
+52C4E9 mov rcx,rax
+52C4EC call 0000000000290F80h
+52C4F1 mov rax,[3667608h]
+52C4F8 mov rax,[rax+0B8h]
+52C4FF movss dword ptr [rax+18h],xmm6
+52C504 jmp short 000000000052C514h
+52C506 xor r8d,r8d
+52C509 mov rdx,r14
+52C50C mov rcx,rsi
+52C50F call 0000000000527330h ; System.Void WuLin.RoamingManager::SetInteractiveTarget(WuLin.ViewElemenetAdapator) aliases=1
+52C514 mov [rsi+0F0h],r14
+52C51B mov rcx,[3649438h]
+52C522 test byte ptr [rcx+133h],2
+52C529 je short 000000000052C539h
+52C52B cmp dword ptr [rcx+0E0h],0
+52C532 jne short 000000000052C539h
+52C534 call 0000000000290F80h
+52C539 xor r8d,r8d
+52C53C xor edx,edx
+52C53E mov rcx,r14
+52C541 call 0000000001929580h ; System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object, UnityEngine.Object) aliases=1
+52C546 test al,al
+52C548 je short 000000000052C5B0h
+52C54A xor edx,edx
+RVA 51DCC0 nearest=System.Void WuLin.RoamingManager::InteractiveWithCachedTarget()
+51DCC0 cmovne r14,[36132A0h] ; literal "StealPerson"
+51DCC8 mov rcx,[3692DC0h]
+51DCCF test byte ptr [rcx+133h],2
+51DCD6 je short 000000000051DCE6h
+51DCD8 cmp dword ptr [rcx+0E0h],0
+51DCDF jne short 000000000051DCE6h
+51DCE1 call 0000000000290F80h
+51DCE6 mov rcx,[3618620h]
+51DCED call 0000000000B20A00h ; !0 WuLin.GameFrameworks.GTSingleton`1::get_Instance() aliases=1
+51DCF2 mov rdx,[3613D40h] ; literal "StealWarning_Faction"
+51DCF9 cmp byte ptr [rsi+10h],0
+51DCFD cmovne rdx,[3613E30h] ; literal "StealWarning_Person"
+51DD05 test rax,rax
+51DD08 je near ptr 000000000051E246h
+51DD0E xor r9d,r9d
+51DD11 mov r8b,1
+51DD14 mov rcx,rax
+51DD17 call 0000000000405780h ; System.String WuLin.GameLoc::GetLocString(System.String, System.Boolean) aliases=1
+51DD1C mov rdi,rax
+51DD1F mov rcx,[3635410h]
+51DD26 call 0000000000310A20h
+51DD2B mov r8,[3636070h]
+51DD32 xor r9d,r9d
+51DD35 mov rbx,rax
+51DD38 mov rdx,r13
+51DD3B mov rcx,rax
+51DD3E call 000000000049CD00h ; System.Void XLua.ObjectCheck::.ctor(System.Object, System.IntPtr) | System.Void XLua.ObjectCast::.ctor(System.Object, System.IntPtr) aliases=659
+51DD43 mov [rsp+28h],r12
+51DD48 mov [rsp+20h],rdi
+51DD4D mov r9,r14
+51DD50 mov r8,rbx
+51DD53 mov rdx,rsi
+51DD56 mov rcx,r13
+51DD59 call 0000000000522D60h ; System.Void WuLin.RoamingManager::PlayerDealMoralActionWithConfirm(WuLin.AreaOwnerCell+AreaOwnerData, System.Action, System.String, System.String) aliases=1
+51DD5E jmp near ptr 000000000051D4ECh
+51DD63 xor edx,edx
+51DD65 mov rcx,r13
+51DD68 call 0000000000523740h ; System.Void WuLin.RoamingManager::PlayerInteractiveWithSceneObject() aliases=1
+51DD6D jmp near ptr 000000000051D4ECh
+51DD72 mov rdx,[363DEB8h]
+51DD79 movzx ecx,byte ptr [rdx+12Ch]
+51DD80 cmp [r8+12Ch],cl
+51DD87 jb near ptr 000000000051D4ECh
+51DD8D mov rax,[r8+0C8h]
+51DD94 cmp [rax+rcx*8-8],rdx
+51DD99 jne near ptr 000000000051D4ECh
+51DD9F mov rcx,[365A050h]
+51DDA6 test byte ptr [rcx+133h],2
+51DDAD je short 000000000051DDBDh
+51DDAF cmp dword ptr [rcx+0E0h],0
+51DDB6 jne short 000000000051DDBDh
+51DDB8 call 0000000000290F80h
+51DDBD mov rcx,[367BD70h]
+51DDC4 call 0000000001583BA0h ; !0 MonoSingleton`1::get_Instance() aliases=1
+51DDC9 mov rbx,rax
+51DDCC mov rcx,[r13+70h]
+51DDD0 test rcx,rcx
+51DDD3 je near ptr 000000000051E246h
+51DDD9 xor edx,edx
+51DDDB call 00000000013CCDD0h ; UnityEngine.Transform UnityEngine.Component::get_transform() aliases=1

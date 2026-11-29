@@ -1,0 +1,1193 @@
+﻿626D10 mov [rsp+8],rcx
+626D15 push rbx
+626D16 push rsi
+626D17 push rdi
+626D18 push r12
+626D1A push r13
+626D1C push r14
+626D1E push r15
+626D20 sub rsp,110h
+626D27 mov rbx,rcx
+626D2A cmp byte ptr [36A3CDEh],0
+626D31 jne near ptr 0000000000626EA6h
+626D37 lea rcx,[365F1C8h]
+626D3E call 00000000003108F0h
+626D43 lea rcx,[365F3B8h]
+626D4A call 00000000003108F0h
+626D4F lea rcx,[3642F80h]
+626D56 call 00000000003108F0h
+626D5B lea rcx,[3647EA0h]
+626D62 call 00000000003108F0h
+626D67 lea rcx,[3681F90h]
+626D6E call 00000000003108F0h
+626D73 lea rcx,[3684540h]
+626D7A call 00000000003108F0h
+626D7F lea rcx,[3689D58h]
+626D86 call 00000000003108F0h
+626D8B lea rcx,[3667988h]
+626D92 call 00000000003108F0h
+626D97 lea rcx,[366F398h]
+626D9E call 00000000003108F0h
+626DA3 lea rcx,[366F490h]
+626DAA call 00000000003108F0h
+626DAF lea rcx,[366F588h]
+626DB6 call 00000000003108F0h
+626DBB lea rcx,[36346F8h]
+626DC2 call 00000000003108F0h
+626DC7 lea rcx,[363A648h]
+626DCE call 00000000003108F0h
+626DD3 lea rcx,[3634508h]
+626DDA call 00000000003108F0h
+626DDF lea rcx,[363A740h]
+626DE6 call 00000000003108F0h
+626DEB lea rcx,[3651AE0h]
+626DF2 call 00000000003108F0h
+626DF7 lea rcx,[3651BD8h]
+626DFE call 00000000003108F0h
+626E03 lea rcx,[3648700h]
+626E0A call 00000000003108F0h
+626E0F lea rcx,[3637060h]
+626E16 call 00000000003108F0h
+626E1B lea rcx,[367BD70h]
+626E22 call 00000000003108F0h
+626E27 lea rcx,[365A050h]
+626E2E call 00000000003108F0h
+626E33 lea rcx,[3649438h]
+626E3A call 00000000003108F0h
+626E3F lea rcx,[363DE00h] literal=_UnBlock
+626E46 call 00000000003108F0h
+626E4B lea rcx,[3622D00h] literal=_Block
+626E52 call 00000000003108F0h
+626E57 lea rcx,[3632BA0h] literal=Building
+626E5E call 00000000003108F0h
+626E63 lea rcx,[3637F20h] literal=_ShaftWay
+626E6A call 00000000003108F0h
+626E6F lea rcx,[35FFEC0h] literal=Wall
+626E76 call 00000000003108F0h
+626E7B lea rcx,[363C0F0h] literal=_SwimLadder
+626E82 call 00000000003108F0h
+626E87 lea rcx,[364A010h] literal=Ground0
+626E8E call 00000000003108F0h
+626E93 lea rcx,[363BFF8h] literal=_SwimGrid
+626E9A call 00000000003108F0h
+626E9F mov byte ptr [36A3CDEh],1
+626EA6 xorps xmm0,xmm0
+626EA9 xor eax,eax
+626EAB movups [rsp+0C0h],xmm0
+626EB3 mov [rsp+0D0h],rax
+626EBB mov [rsp+50h],rax
+626EC0 mov [rsp+58h],eax
+626EC4 mov [rsp+30h],rax
+626EC9 mov [rsp+38h],eax
+626ECD movups [rsp+0D8h],xmm0
+626ED5 mov [rsp+0E8h],rax
+626EDD mov [rsp+60h],rax
+626EE2 mov rdi,[rbx+28h]
+626EE6 mov rcx,[3649438h]
+626EED test byte ptr [rcx+133h],2
+626EF4 je short 0000000000626F03h
+626EF6 cmp [rcx+0E0h],eax
+626EFC jne short 0000000000626F03h
+626EFE call 0000000000290F80h
+626F03 xor r8d,r8d
+626F06 xor edx,edx
+626F08 mov rcx,rdi
+626F0B call 0000000001929340h -> System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)
+626F10 test al,al
+626F12 jne near ptr 0000000000627E89h
+626F18 mov rcx,[rbx+28h]
+626F1C test rcx,rcx
+626F1F je near ptr 0000000000627EFEh
+626F25 xor edx,edx
+626F27 call 00000000013D5050h -> UnityEngine.Transform UnityEngine.GameObject::get_transform()
+626F2C test rax,rax
+626F2F je near ptr 0000000000627EFEh
+626F35 xor r8d,r8d
+626F38 mov rdx,[364A010h] literal=Ground0
+626F3F mov rcx,rax
+626F42 call 0000000002156690h -> UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+626F47 mov rdi,rax
+626F4A mov rcx,[3649438h]
+626F51 test byte ptr [rcx+133h],2
+626F58 je short 0000000000626F68h
+626F5A cmp dword ptr [rcx+0E0h],0
+626F61 jne short 0000000000626F68h
+626F63 call 0000000000290F80h
+626F68 xor r8d,r8d
+626F6B xor edx,edx
+626F6D mov rcx,rdi
+626F70 call 0000000001929340h -> System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)
+626F75 test al,al
+626F77 jne near ptr 0000000000627E89h
+626F7D test rdi,rdi
+626F80 je near ptr 0000000000627EFEh
+626F86 mov rdx,[3689D58h]
+626F8D mov rcx,rdi
+626F90 call 00000000004F1C00h -> T UnityEngine.Component::GetComponent()
+626F95 mov r12,rax
+626F98 test rax,rax
+626F9B je near ptr 0000000000627EFEh
+626FA1 xor r8d,r8d
+626FA4 mov rdx,rax
+626FA7 lea rcx,[rsp+0F0h]
+626FAF call 0000000002AEC5E0h -> UnityEngine.BoundsInt UnityEngine.Tilemaps.Tilemap::get_cellBounds()
+626FB4 movups xmm0,[rax]
+626FB7 movups [rsp+0C0h],xmm0
+626FBF movsd xmm1,qword ptr [rax+10h]
+626FC4 movsd qword ptr [rsp+0D0h],xmm1
+626FCD xor edx,edx
+626FCF lea rcx,[rsp+0C0h]
+626FD7 call 00000000013BDB00h
+626FDC mov [rbx+14h],eax
+626FDF xor r8d,r8d
+626FE2 mov rdx,r12
+626FE5 lea rcx,[rsp+0F0h]
+626FED call 0000000002AEC5E0h -> UnityEngine.BoundsInt UnityEngine.Tilemaps.Tilemap::get_cellBounds()
+626FF2 movups xmm0,[rax]
+626FF5 movups [rsp+0C0h],xmm0
+626FFD movsd xmm1,qword ptr [rax+10h]
+627002 movsd qword ptr [rsp+0D0h],xmm1
+62700B xor edx,edx
+62700D lea rcx,[rsp+0C0h]
+627015 call 00000000013BDC30h
+62701A mov [rbx+18h],eax
+62701D xor r8d,r8d
+627020 mov rdx,r12
+627023 lea rcx,[rsp+90h]
+62702B call 0000000002AECB00h -> UnityEngine.Vector3Int UnityEngine.Tilemaps.Tilemap::get_size()
+627030 movsd xmm0,qword ptr [rax]
+627034 movsd qword ptr [rsp+50h],xmm0
+62703A mov eax,[rax+8]
+62703D mov [rsp+58h],eax
+627041 xor edx,edx
+627043 lea rcx,[rsp+50h]
+627048 call 00000000013BEDC0h -> System.Int32 UnityEngine.RectInt::get_x()
+62704D mov [rbx+1Ch],eax
+627050 xor r8d,r8d
+627053 mov rdx,r12
+627056 lea rcx,[rsp+90h]
+62705E call 0000000002AECB00h -> UnityEngine.Vector3Int UnityEngine.Tilemaps.Tilemap::get_size()
+627063 movsd xmm0,qword ptr [rax]
+627067 movsd qword ptr [rsp+50h],xmm0
+62706D mov eax,[rax+8]
+627070 mov [rsp+58h],eax
+627074 xor edx,edx
+627076 lea rcx,[rsp+50h]
+62707B call 00000000013FA640h -> System.Int32 UnityEngine.RectInt::get_y()
+627080 mov r14d,eax
+627083 mov [rbx+20h],eax
+627086 mov edi,[rbx+1Ch]
+627089 mov rcx,[3647EA0h]
+627090 call 0000000000310A20h
+627095 mov rsi,rax
+627098 imul r14d,edi
+62709C xor r9d,r9d
+62709F mov r8d,1
+6270A5 mov edx,r14d
+6270A8 mov rcx,rax
+6270AB call 00000000006529E0h -> System.Void WuLin.BitData::.ctor(System.Int32,System.Int32)
+6270B0 mov [rbx+48h],rsi
+6270B4 mov edi,[rbx+1Ch]
+6270B7 mov esi,[rbx+20h]
+6270BA mov rcx,[3647EA0h]
+6270C1 call 0000000000310A20h
+6270C6 mov r14,rax
+6270C9 imul esi,edi
+6270CC xor r9d,r9d
+6270CF mov r8d,1
+6270D5 mov edx,esi
+6270D7 mov rcx,rax
+6270DA call 00000000006529E0h -> System.Void WuLin.BitData::.ctor(System.Int32,System.Int32)
+6270DF mov [rbx+50h],r14
+6270E3 mov edi,[rbx+1Ch]
+6270E6 mov esi,[rbx+20h]
+6270E9 mov rcx,[3647EA0h]
+6270F0 call 0000000000310A20h
+6270F5 mov r14,rax
+6270F8 imul esi,edi
+6270FB xor r9d,r9d
+6270FE mov r8d,1
+627104 mov edx,esi
+627106 mov rcx,rax
+627109 call 00000000006529E0h -> System.Void WuLin.BitData::.ctor(System.Int32,System.Int32)
+62710E mov [rbx+58h],r14
+627112 mov rcx,[3648700h]
+627119 call 0000000000310A20h
+62711E mov rdi,rax
+627121 mov rdx,[3634508h]
+627128 mov rcx,rax
+62712B call 0000000001663CA0h
+627130 mov [rbx+60h],rdi
+627134 mov r13d,[rbx+20h]
+627138 mov r14d,[rbx+18h]
+62713C add r13d,r14d
+62713F mov [rsp+6Ch],r13d
+627144 mov esi,[rbx+14h]
+627147 add esi,[rbx+1Ch]
+62714A mov [rsp+68h],esi
+62714E cmp r14d,r13d
+627151 jge near ptr 0000000000627210h
+627157 nop word ptr [rax+rax]
+627160 mov edi,[rbx+14h]
+627163 cmp edi,esi
+627165 jge near ptr 0000000000627204h
+62716B nop dword ptr [rax+rax]
+627170 mov [rsp+20h],edi
+627174 mov [rsp+24h],r14d
+627179 mov dword ptr [rsp+28h],0
+627181 xor r9d,r9d
+627184 lea r8,[rsp+20h]
+627189 mov rdx,r12
+62718C mov rcx,rbx
+62718F call 0000000000621210h -> System.Boolean WuLin.MapEntity::IsExistTile(UnityEngine.Tilemaps.Tilemap,UnityEngine.Vector3Int)
+627194 test al,al
+627196 je short 00000000006271D0h
+627198 mov r15d,[rbx+10h]
+62719C mov rax,[3637060h]
+6271A3 test byte ptr [rax+133h],2
+6271AA je short 00000000006271C4h
+6271AC cmp dword ptr [rax+0E0h],0
+6271B3 jne short 00000000006271C4h
+6271B5 mov rcx,rax
+6271B8 call 0000000000290F80h
+6271BD mov rax,[3637060h]
+6271C4 mov rax,[rax+0B8h]
+6271CB cmp r15d,[rax]
+6271CE jne short 00000000006271FAh
+6271D0 mov rcx,[rbx+48h]
+6271D4 test rcx,rcx
+6271D7 je near ptr 0000000000627EFEh
+6271DD mov edx,r14d
+6271E0 sub edx,[rbx+18h]
+6271E3 imul edx,[rbx+1Ch]
+6271E7 sub edx,[rbx+14h]
+6271EA add edx,edi
+6271EC xor r9d,r9d
+6271EF mov r8d,1
+6271F5 call 0000000000652730h -> System.Int32 WuLin.BitData::SetBitData(System.Int32,System.Int32)
+6271FA inc edi
+6271FC cmp edi,esi
+6271FE jl near ptr 0000000000627170h
+627204 inc r14d
+627207 cmp r14d,r13d
+62720A jl near ptr 0000000000627160h
+627210 mov rcx,[rbx+28h]
+627214 test rcx,rcx
+627217 je near ptr 0000000000627EFEh
+62721D xor edx,edx
+62721F call 00000000013D5050h -> UnityEngine.Transform UnityEngine.GameObject::get_transform()
+627224 test rax,rax
+627227 je near ptr 0000000000627EFEh
+62722D xor r8d,r8d
+627230 mov rdx,[363DE00h] literal=_UnBlock
+627237 mov rcx,rax
+62723A call 0000000002156690h -> UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+62723F mov rdi,rax
+627242 mov rcx,[3649438h]
+627249 test byte ptr [rcx+133h],2
+627250 je short 0000000000627260h
+627252 cmp dword ptr [rcx+0E0h],0
+627259 jne short 0000000000627260h
+62725B call 0000000000290F80h
+627260 xor r8d,r8d
+627263 xor edx,edx
+627265 mov rcx,rdi
+627268 call 0000000001929580h -> System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)
+62726D test al,al
+62726F je near ptr 0000000000627324h
+627275 test rdi,rdi
+627278 je near ptr 0000000000627EFEh
+62727E xor edx,edx
+627280 mov rcx,rdi
+627283 call 00000000013CCD20h -> UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+627288 test rax,rax
+62728B je near ptr 0000000000627EFEh
+627291 xor r8d,r8d
+627294 xor edx,edx
+627296 mov rcx,rax
+627299 call 00000000013D49F0h -> System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+62729E mov rdx,[3689D58h]
+6272A5 mov rcx,rdi
+6272A8 call 00000000004F1C00h -> T UnityEngine.Component::GetComponent()
+6272AD mov r15,rax
+6272B0 mov r14d,[rbx+18h]
+6272B4 cmp r14d,r13d
+6272B7 jge short 0000000000627324h
+6272B9 nop dword ptr [rax]
+6272C0 mov edi,[rbx+14h]
+6272C3 cmp edi,esi
+6272C5 jge short 000000000062731Ch
+6272C7 mov [rsp+20h],edi
+6272CB mov [rsp+24h],r14d
+6272D0 mov dword ptr [rsp+28h],0
+6272D8 xor r9d,r9d
+6272DB lea r8,[rsp+20h]
+6272E0 mov rdx,r15
+6272E3 mov rcx,rbx
+6272E6 call 0000000000621210h -> System.Boolean WuLin.MapEntity::IsExistTile(UnityEngine.Tilemaps.Tilemap,UnityEngine.Vector3Int)
+6272EB test al,al
+6272ED je short 0000000000627316h
+6272EF mov rcx,[rbx+48h]
+6272F3 test rcx,rcx
+6272F6 je near ptr 0000000000627EFEh
+6272FC mov edx,r14d
+6272FF sub edx,[rbx+18h]
+627302 imul edx,[rbx+1Ch]
+627306 sub edx,[rbx+14h]
+627309 add edx,edi
+62730B xor r9d,r9d
+62730E xor r8d,r8d
+627311 call 0000000000652730h -> System.Int32 WuLin.BitData::SetBitData(System.Int32,System.Int32)
+627316 inc edi
+627318 cmp edi,esi
+62731A jl short 00000000006272C7h
+62731C inc r14d
+62731F cmp r14d,r13d
+627322 jl short 00000000006272C0h
+627324 mov rcx,[rbx+28h]
+627328 test rcx,rcx
+62732B je near ptr 0000000000627EFEh
+627331 xor edx,edx
+627333 call 00000000013D5050h -> UnityEngine.Transform UnityEngine.GameObject::get_transform()
+627338 test rax,rax
+62733B je near ptr 0000000000627EFEh
+627341 xor r8d,r8d
+627344 mov rdx,[3622D00h] literal=_Block
+62734B mov rcx,rax
+62734E call 0000000002156690h -> UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+627353 mov rdi,rax
+627356 mov rcx,[3649438h]
+62735D test byte ptr [rcx+133h],2
+627364 je short 0000000000627374h
+627366 cmp dword ptr [rcx+0E0h],0
+62736D jne short 0000000000627374h
+62736F call 0000000000290F80h
+627374 xor r8d,r8d
+627377 xor edx,edx
+627379 mov rcx,rdi
+62737C call 0000000001929580h -> System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)
+627381 test al,al
+627383 je near ptr 0000000000627437h
+627389 test rdi,rdi
+62738C je near ptr 0000000000627EFEh
+627392 xor edx,edx
+627394 mov rcx,rdi
+627397 call 00000000013CCD20h -> UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+62739C test rax,rax
+62739F je near ptr 0000000000627EFEh
+6273A5 xor r8d,r8d
+6273A8 xor edx,edx
+6273AA mov rcx,rax
+6273AD call 00000000013D49F0h -> System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+6273B2 mov rdx,[3689D58h]
+6273B9 mov rcx,rdi
+6273BC call 00000000004F1C00h -> T UnityEngine.Component::GetComponent()
+6273C1 mov r15,rax
+6273C4 mov r14d,[rbx+18h]
+6273C8 cmp r14d,r13d
+6273CB jge short 0000000000627437h
+6273CD nop dword ptr [rax]
+6273D0 mov edi,[rbx+14h]
+6273D3 cmp edi,esi
+6273D5 jge short 000000000062742Fh
+6273D7 mov [rsp+20h],edi
+6273DB mov [rsp+24h],r14d
+6273E0 mov dword ptr [rsp+28h],0
+6273E8 xor r9d,r9d
+6273EB lea r8,[rsp+20h]
+6273F0 mov rdx,r15
+6273F3 mov rcx,rbx
+6273F6 call 0000000000621210h -> System.Boolean WuLin.MapEntity::IsExistTile(UnityEngine.Tilemaps.Tilemap,UnityEngine.Vector3Int)
+6273FB test al,al
+6273FD je short 0000000000627429h
+6273FF mov rcx,[rbx+48h]
+627403 test rcx,rcx
+627406 je near ptr 0000000000627EFEh
+62740C mov edx,r14d
+62740F sub edx,[rbx+18h]
+627412 imul edx,[rbx+1Ch]
+627416 sub edx,[rbx+14h]
+627419 add edx,edi
+62741B xor r9d,r9d
+62741E mov r8d,1
+627424 call 0000000000652730h -> System.Int32 WuLin.BitData::SetBitData(System.Int32,System.Int32)
+627429 inc edi
+62742B cmp edi,esi
+62742D jl short 00000000006273D7h
+62742F inc r14d
+627432 cmp r14d,r13d
+627435 jl short 00000000006273D0h
+627437 mov rcx,[rbx+28h]
+62743B test rcx,rcx
+62743E je near ptr 0000000000627EFEh
+627444 xor edx,edx
+627446 call 00000000013D5050h -> UnityEngine.Transform UnityEngine.GameObject::get_transform()
+62744B test rax,rax
+62744E je near ptr 0000000000627EFEh
+627454 xor r8d,r8d
+627457 mov rdx,[3637F20h] literal=_ShaftWay
+62745E mov rcx,rax
+627461 call 0000000002156690h -> UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+627466 mov rdi,rax
+627469 mov rcx,[3649438h]
+627470 test byte ptr [rcx+133h],2
+627477 je short 0000000000627487h
+627479 cmp dword ptr [rcx+0E0h],0
+627480 jne short 0000000000627487h
+627482 call 0000000000290F80h
+627487 xor r8d,r8d
+62748A xor edx,edx
+62748C mov rcx,rdi
+62748F call 0000000001929580h -> System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)
+627494 test al,al
+627496 je near ptr 0000000000627547h
+62749C test rdi,rdi
+62749F je near ptr 0000000000627EFEh
+6274A5 xor edx,edx
+6274A7 mov rcx,rdi
+6274AA call 00000000013CCD20h -> UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+6274AF test rax,rax
+6274B2 je near ptr 0000000000627EFEh
+6274B8 xor r8d,r8d
+6274BB xor edx,edx
+6274BD mov rcx,rax
+6274C0 call 00000000013D49F0h -> System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+6274C5 mov rdx,[3689D58h]
+6274CC mov rcx,rdi
+6274CF call 00000000004F1C00h -> T UnityEngine.Component::GetComponent()
+6274D4 mov r15,rax
+6274D7 mov r14d,[rbx+18h]
+6274DB cmp r14d,r13d
+6274DE jge short 0000000000627547h
+6274E0 mov edi,[rbx+14h]
+6274E3 cmp edi,esi
+6274E5 jge short 000000000062753Fh
+6274E7 mov [rsp+20h],edi
+6274EB mov [rsp+24h],r14d
+6274F0 mov dword ptr [rsp+28h],0
+6274F8 xor r9d,r9d
+6274FB lea r8,[rsp+20h]
+627500 mov rdx,r15
+627503 mov rcx,rbx
+627506 call 0000000000621210h -> System.Boolean WuLin.MapEntity::IsExistTile(UnityEngine.Tilemaps.Tilemap,UnityEngine.Vector3Int)
+62750B test al,al
+62750D je short 0000000000627539h
+62750F mov rcx,[rbx+50h]
+627513 test rcx,rcx
+627516 je near ptr 0000000000627EFEh
+62751C mov edx,r14d
+62751F sub edx,[rbx+18h]
+627522 imul edx,[rbx+1Ch]
+627526 sub edx,[rbx+14h]
+627529 add edx,edi
+62752B xor r9d,r9d
+62752E mov r8d,1
+627534 call 0000000000652730h -> System.Int32 WuLin.BitData::SetBitData(System.Int32,System.Int32)
+627539 inc edi
+62753B cmp edi,esi
+62753D jl short 00000000006274E7h
+62753F inc r14d
+627542 cmp r14d,r13d
+627545 jl short 00000000006274E0h
+627547 mov rcx,[rbx+28h]
+62754B test rcx,rcx
+62754E je near ptr 0000000000627EFEh
+627554 xor edx,edx
+627556 call 00000000013D5050h -> UnityEngine.Transform UnityEngine.GameObject::get_transform()
+62755B test rax,rax
+62755E je near ptr 0000000000627EFEh
+627564 xor r8d,r8d
+627567 mov rdx,[363BFF8h] literal=_SwimGrid
+62756E mov rcx,rax
+627571 call 0000000002156690h -> UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+627576 mov rdi,rax
+627579 mov rcx,[3649438h]
+627580 test byte ptr [rcx+133h],2
+627587 je short 0000000000627597h
+627589 cmp dword ptr [rcx+0E0h],0
+627590 jne short 0000000000627597h
+627592 call 0000000000290F80h
+627597 xor r8d,r8d
+62759A xor edx,edx
+62759C mov rcx,rdi
+62759F call 0000000001929580h -> System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)
+6275A4 test al,al
+6275A6 je near ptr 0000000000627657h
+6275AC test rdi,rdi
+6275AF je near ptr 0000000000627EFEh
+6275B5 xor edx,edx
+6275B7 mov rcx,rdi
+6275BA call 00000000013CCD20h -> UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+6275BF test rax,rax
+6275C2 je near ptr 0000000000627EFEh
+6275C8 xor r8d,r8d
+6275CB xor edx,edx
+6275CD mov rcx,rax
+6275D0 call 00000000013D49F0h -> System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+6275D5 mov rdx,[3689D58h]
+6275DC mov rcx,rdi
+6275DF call 00000000004F1C00h -> T UnityEngine.Component::GetComponent()
+6275E4 mov r15,rax
+6275E7 mov r14d,[rbx+18h]
+6275EB cmp r14d,r13d
+6275EE jge short 0000000000627657h
+6275F0 mov edi,[rbx+14h]
+6275F3 cmp edi,esi
+6275F5 jge short 000000000062764Fh
+6275F7 mov [rsp+20h],edi
+6275FB mov [rsp+24h],r14d
+627600 mov dword ptr [rsp+28h],0
+627608 xor r9d,r9d
+62760B lea r8,[rsp+20h]
+627610 mov rdx,r15
+627613 mov rcx,rbx
+627616 call 0000000000621210h -> System.Boolean WuLin.MapEntity::IsExistTile(UnityEngine.Tilemaps.Tilemap,UnityEngine.Vector3Int)
+62761B test al,al
+62761D je short 0000000000627649h
+62761F mov rcx,[rbx+58h]
+627623 test rcx,rcx
+627626 je near ptr 0000000000627EFEh
+62762C mov edx,r14d
+62762F sub edx,[rbx+18h]
+627632 imul edx,[rbx+1Ch]
+627636 sub edx,[rbx+14h]
+627639 add edx,edi
+62763B xor r9d,r9d
+62763E mov r8d,1
+627644 call 0000000000652730h -> System.Int32 WuLin.BitData::SetBitData(System.Int32,System.Int32)
+627649 inc edi
+62764B cmp edi,esi
+62764D jl short 00000000006275F7h
+62764F inc r14d
+627652 cmp r14d,r13d
+627655 jl short 00000000006275F0h
+627657 mov rcx,[rbx+28h]
+62765B test rcx,rcx
+62765E je near ptr 0000000000627EFEh
+627664 xor edx,edx
+627666 call 00000000013D5050h -> UnityEngine.Transform UnityEngine.GameObject::get_transform()
+62766B test rax,rax
+62766E je near ptr 0000000000627EFEh
+627674 xor r8d,r8d
+627677 mov rdx,[363C0F0h] literal=_SwimLadder
+62767E mov rcx,rax
+627681 call 0000000002156690h -> UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+627686 mov rdi,rax
+627689 mov rcx,[3649438h]
+627690 test byte ptr [rcx+133h],2
+627697 je short 00000000006276A7h
+627699 cmp dword ptr [rcx+0E0h],0
+6276A0 jne short 00000000006276A7h
+6276A2 call 0000000000290F80h
+6276A7 xor r8d,r8d
+6276AA xor edx,edx
+6276AC mov rcx,rdi
+6276AF call 0000000001929580h -> System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)
+6276B4 test al,al
+6276B6 je near ptr 0000000000627775h
+6276BC test rdi,rdi
+6276BF je near ptr 0000000000627EFEh
+6276C5 xor edx,edx
+6276C7 mov rcx,rdi
+6276CA call 00000000013CCD20h -> UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+6276CF test rax,rax
+6276D2 je near ptr 0000000000627EFEh
+6276D8 xor r8d,r8d
+6276DB xor edx,edx
+6276DD mov rcx,rax
+6276E0 call 00000000013D49F0h -> System.Void UnityEngine.GameObject::SetActive(System.Boolean)
+6276E5 mov rdx,[3689D58h]
+6276EC mov rcx,rdi
+6276EF call 00000000004F1C00h -> T UnityEngine.Component::GetComponent()
+6276F4 mov r15,rax
+6276F7 mov r14d,[rbx+18h]
+6276FB cmp r14d,r13d
+6276FE jge near ptr 0000000000627775h
+627704 mov edi,[rbx+14h]
+627707 cmp edi,esi
+627709 jge short 000000000062776Dh
+62770B nop dword ptr [rax+rax]
+627710 mov [rsp+20h],edi
+627714 mov [rsp+24h],r14d
+627719 mov dword ptr [rsp+28h],0
+627721 xor r9d,r9d
+627724 lea r8,[rsp+20h]
+627729 mov rdx,r15
+62772C mov rcx,rbx
+62772F call 0000000000621210h -> System.Boolean WuLin.MapEntity::IsExistTile(UnityEngine.Tilemaps.Tilemap,UnityEngine.Vector3Int)
+627734 test al,al
+627736 je short 0000000000627767h
+627738 mov rcx,[rbx+60h]
+62773C test rcx,rcx
+62773F je near ptr 0000000000627EFEh
+627745 mov [rsp+40h],edi
+627749 mov [rsp+44h],r14d
+62774E mov dword ptr [rsp+48h],0
+627756 mov r8,[36346F8h]
+62775D lea rdx,[rsp+40h]
+627762 call 00000000024EA650h
+627767 inc edi
+627769 cmp edi,esi
+62776B jl short 0000000000627710h
+62776D inc r14d
+627770 cmp r14d,r13d
+627773 jl short 0000000000627704h
+627775 mov rcx,[rbx+28h]
+627779 test rcx,rcx
+62777C je near ptr 0000000000627EFEh
+627782 xor edx,edx
+627784 call 00000000013D5050h -> UnityEngine.Transform UnityEngine.GameObject::get_transform()
+627789 test rax,rax
+62778C je near ptr 0000000000627EFEh
+627792 xor r8d,r8d
+627795 mov rdx,[35FFEC0h] literal=Wall
+62779C mov rcx,rax
+62779F call 0000000002156690h -> UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+6277A4 mov rdi,rax
+6277A7 mov rcx,[3649438h]
+6277AE test byte ptr [rcx+133h],2
+6277B5 je short 00000000006277C5h
+6277B7 cmp dword ptr [rcx+0E0h],0
+6277BE jne short 00000000006277C5h
+6277C0 call 0000000000290F80h
+6277C5 xor r8d,r8d
+6277C8 xor edx,edx
+6277CA mov rcx,rdi
+6277CD call 0000000001929580h -> System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)
+6277D2 test al,al
+6277D4 je near ptr 0000000000627867h
+6277DA test rdi,rdi
+6277DD je near ptr 0000000000627EFEh
+6277E3 mov rdx,[3689D58h]
+6277EA mov rcx,rdi
+6277ED call 00000000004F1C00h -> T UnityEngine.Component::GetComponent()
+6277F2 mov r15,rax
+6277F5 mov r14d,[rbx+18h]
+6277F9 cmp r14d,r13d
+6277FC jge short 0000000000627867h
+6277FE xchg ax,ax
+627800 mov edi,[rbx+14h]
+627803 cmp edi,esi
+627805 jge short 000000000062785Fh
+627807 mov [rsp+20h],edi
+62780B mov [rsp+24h],r14d
+627810 mov dword ptr [rsp+28h],0
+627818 xor r9d,r9d
+62781B lea r8,[rsp+20h]
+627820 mov rdx,r15
+627823 mov rcx,rbx
+627826 call 0000000000621210h -> System.Boolean WuLin.MapEntity::IsExistTile(UnityEngine.Tilemaps.Tilemap,UnityEngine.Vector3Int)
+62782B test al,al
+62782D je short 0000000000627859h
+62782F mov rcx,[rbx+48h]
+627833 test rcx,rcx
+627836 je near ptr 0000000000627EFEh
+62783C mov edx,r14d
+62783F sub edx,[rbx+18h]
+627842 imul edx,[rbx+1Ch]
+627846 sub edx,[rbx+14h]
+627849 add edx,edi
+62784B xor r9d,r9d
+62784E mov r8d,1
+627854 call 0000000000652730h -> System.Int32 WuLin.BitData::SetBitData(System.Int32,System.Int32)
+627859 inc edi
+62785B cmp edi,esi
+62785D jl short 0000000000627807h
+62785F inc r14d
+627862 cmp r14d,r13d
+627865 jl short 0000000000627800h
+627867 mov rcx,[rbx+28h]
+62786B test rcx,rcx
+62786E je near ptr 0000000000627EFEh
+627874 xor edx,edx
+627876 call 00000000013D5050h -> UnityEngine.Transform UnityEngine.GameObject::get_transform()
+62787B test rax,rax
+62787E je near ptr 0000000000627EFEh
+627884 xor r8d,r8d
+627887 mov rdx,[3632BA0h] literal=Building
+62788E mov rcx,rax
+627891 call 0000000002156690h -> UnityEngine.Transform UnityEngine.Transform::Find(System.String)
+627896 mov rdi,rax
+627899 mov rcx,[3649438h]
+6278A0 test byte ptr [rcx+133h],2
+6278A7 je short 00000000006278B7h
+6278A9 cmp dword ptr [rcx+0E0h],0
+6278B0 jne short 00000000006278B7h
+6278B2 call 0000000000290F80h
+6278B7 xor r8d,r8d
+6278BA xor edx,edx
+6278BC mov rcx,rdi
+6278BF call 0000000001929580h -> System.Boolean UnityEngine.Object::op_Inequality(UnityEngine.Object,UnityEngine.Object)
+6278C4 test al,al
+6278C6 je near ptr 0000000000627E89h
+6278CC mov edi,[rbx+18h]
+6278CF mov [rsp+168h],edi
+6278D6 cmp edi,r13d
+6278D9 jge near ptr 0000000000627E89h
+6278DF mov r15d,[rbx+14h]
+6278E3 mov [rsp+160h],r15d
+6278EB nop dword ptr [rax+rax]
+6278F0 cmp r15d,esi
+6278F3 jge near ptr 0000000000627E7Dh
+6278F9 mov [rsp+30h],r15d
+6278FE mov [rsp+34h],edi
+627902 mov dword ptr [rsp+38h],0
+62790A movsd xmm0,qword ptr [rsp+30h]
+627910 movsd qword ptr [rsp+90h],xmm0
+627919 mov dword ptr [rsp+98h],0
+627924 xor r9d,r9d
+627927 mov r8d,11h
+62792D lea rdx,[rsp+90h]
+627935 mov rcx,rbx
+627938 call 0000000000620240h -> System.Collections.Generic.List`1<WuLin.BaseBuildingKit> WuLin.MapEntity::GetBuilding(UnityEngine.Vector3Int,WuLin.MapConst/BUILDING_TYPE)
+62793D test rax,rax
+627940 je near ptr 0000000000627E75h
+627946 cmp dword ptr [rax+18h],0
+62794A jle near ptr 0000000000627E75h
+627950 mov r8,[363A648h]
+627957 mov rdx,rax
+62795A lea rcx,[rsp+0F0h]
+627962 call 0000000001659B30h
+627967 movups xmm0,[rsp+0F0h]
+62796F movups [rsp+0D8h],xmm0
+627977 movsd xmm1,qword ptr [rsp+100h]
+627980 movsd qword ptr [rsp+0E8h],xmm1
+627989 nop dword ptr [rax]
+627990 mov rdx,[366F490h]
+627997 lea rcx,[rsp+0D8h]
+62799F call 0000000000471970h
+6279A4 test al,al
+6279A6 je near ptr 0000000000627E1Dh
+6279AC mov rsi,[rsp+0E8h]
+6279B4 test rsi,rsi
+6279B7 je short 0000000000627990h
+6279B9 mov rax,[rsi]
+6279BC mov rdx,[3667988h]
+6279C3 movzx ecx,byte ptr [rdx+12Ch]
+6279CA cmp [rax+12Ch],cl
+6279D0 jb short 00000000006279E4h
+6279D2 mov rax,[rax+0C8h]
+6279D9 cmp [rax+rcx*8-8],rdx
+6279DE jne short 00000000006279E4h
+6279E0 mov al,1
+6279E2 jmp short 00000000006279E6h
+6279E4 xor al,al
+6279E6 xor edi,edi
+6279E8 test al,al
+6279EA cmovne rdi,rsi
+6279EE test rdi,rdi
+6279F1 je short 0000000000627990h
+6279F3 mov rcx,[rdi+20h]
+6279F7 test rcx,rcx
+6279FA je near ptr 0000000000627EEDh
+627A00 xor edx,edx
+627A02 call 00000000013CCD20h -> UnityEngine.GameObject UnityEngine.Component::get_gameObject()
+627A07 test rax,rax
+627A0A je near ptr 0000000000627EE8h
+627A10 xor edx,edx
+627A12 mov rcx,rax
+627A15 call 00000000013D4DE0h -> System.Boolean UnityEngine.GameObject::get_activeSelf()
+627A1A test al,al
+627A1C je near ptr 0000000000627990h
+627A22 cmp byte ptr [rdi+3Ch],0
+627A26 je near ptr 0000000000627990h
+627A2C mov rcx,[rsi+20h]
+627A30 test rcx,rcx
+627A33 je near ptr 0000000000627EE3h
+627A39 mov rdx,[3684540h]
+627A40 call 00000000004F1C00h -> T UnityEngine.Component::GetComponent()
+627A45 mov r14,rax
+627A48 cmp dword ptr [rdi+5Ch],0
+627A4C jle near ptr 0000000000627B51h
+627A52 mov rcx,[rsi+20h]
+627A56 test rcx,rcx
+627A59 je near ptr 0000000000627ECAh
+627A5F mov rdx,[3684540h]
+627A66 call 00000000004F1C00h -> T UnityEngine.Component::GetComponent()
+627A6B mov r15,rax
+627A6E xor r12d,r12d
+627A71 test rax,rax
+627A74 je near ptr 0000000000627EC5h
+627A7A xor edx,edx
+627A7C mov rcx,rax
+627A7F call 0000000000BC81A0h -> System.Boolean WuLin.InteractiveObject::get_IsMining()
+627A84 test al,al
+627A86 jne near ptr 0000000000627C87h
+627A8C xor edx,edx
+627A8E mov rcx,r15
+627A91 call 0000000000BC8190h -> System.Boolean WuLin.InteractiveObject::get_IsMiningBatch()
+627A96 test al,al
+627A98 je near ptr 0000000000627B30h
+627A9E mov rcx,[365A050h]
+627AA5 test byte ptr [rcx+133h],2
+627AAC je short 0000000000627ABCh
+627AAE cmp [rcx+0E0h],r12d
+627AB5 jne short 0000000000627ABCh
+627AB7 call 0000000000290F80h
+627ABC mov rcx,[367BD70h]
+627AC3 call 0000000001583BA0h
+627AC8 test rax,rax
+627ACB je near ptr 0000000000627EA7h
+627AD1 xor r8d,r8d
+627AD4 mov rdx,[r15+0D0h]
+627ADB mov rcx,rax
+627ADE call 0000000000D0C550h
+627AE3 mov r15d,eax
+627AE6 mov rcx,[3642F80h]
+627AED test byte ptr [rcx+133h],2
+627AF4 je short 0000000000627B04h
+627AF6 cmp [rcx+0E0h],r12d
+627AFD jne short 0000000000627B04h
+627AFF call 0000000000290F80h
+627B04 mov rcx,[365F1C8h]
+627B0B call 00000000004E8330h
+627B10 test rax,rax
+627B13 je near ptr 0000000000627EA2h
+627B19 xor r8d,r8d
+627B1C mov edx,r15d
+627B1F mov rcx,rax
+627B22 call 00000000012F3250h
+627B27 test rax,rax
+627B2A je short 0000000000627B30h
+627B2C mov r12d,[rax+6Ch]
+627B30 mov rcx,[rdi+60h]
+627B34 test rcx,rcx
+627B37 je near ptr 0000000000627EBBh
+627B3D xor edx,edx
+627B3F call 00000000006A2270h
+627B44 test eax,eax
+627B46 jg short 0000000000627B51h
+627B48 test r12d,r12d
+627B4B jg near ptr 0000000000627990h
+627B51 test byte ptr [rsi+18h],10h
+627B55 ja near ptr 0000000000627D28h
+627B5B test r14,r14
+627B5E je near ptr 0000000000627ECFh
+627B64 movsd xmm0,qword ptr [r14+30h]
+627B6A movsd qword ptr [rsp+80h],xmm0
+627B73 mov eax,[r14+38h]
+627B77 mov [rsp+88h],eax
+627B7E movsd xmm0,qword ptr [rsp+30h]
+627B84 movsd qword ptr [rsp+70h],xmm0
+627B8A mov eax,[rsp+38h]
+627B8E mov [rsp+78h],eax
+627B92 xor edx,edx
+627B94 lea rcx,[rsp+70h]
+627B99 call 00000000013BEDC0h -> System.Int32 UnityEngine.RectInt::get_x()
+627B9E mov r15d,eax
+627BA1 xor edx,edx
+627BA3 lea rcx,[rsp+80h]
+627BAB call 00000000013BEDC0h -> System.Int32 UnityEngine.RectInt::get_x()
+627BB0 mov r13d,eax
+627BB3 xor edx,edx
+627BB5 lea rcx,[rsp+70h]
+627BBA call 00000000013FA640h -> System.Int32 UnityEngine.RectInt::get_y()
+627BBF mov esi,eax
+627BC1 xor edx,edx
+627BC3 lea rcx,[rsp+80h]
+627BCB call 00000000013FA640h -> System.Int32 UnityEngine.RectInt::get_y()
+627BD0 mov r12d,eax
+627BD3 xor edx,edx
+627BD5 lea rcx,[rsp+70h]
+627BDA call 0000000001408480h -> System.Int32 UnityEngine.RectInt::get_width()
+627BDF mov edi,eax
+627BE1 xor edx,edx
+627BE3 lea rcx,[rsp+80h]
+627BEB call 0000000001408480h -> System.Int32 UnityEngine.RectInt::get_width()
+627BF0 sub r15d,r13d
+627BF3 mov [rsp+0A0h],r15d
+627BFB sub esi,r12d
+627BFE mov [rsp+0A4h],esi
+627C05 sub edi,eax
+627C07 mov [rsp+0A8h],edi
+627C0E xor r8d,r8d
+627C11 lea rdx,[rsp+0A0h]
+627C19 mov rcx,r14
+627C1C call 0000000000BC59F0h -> System.Boolean WuLin.InteractiveObject::IsBlock(UnityEngine.Vector3Int)
+627C21 test al,al
+627C23 je near ptr 0000000000627990h
+627C29 mov rdi,[rbx+48h]
+627C2D xor edx,edx
+627C2F lea rcx,[rsp+30h]
+627C34 call 00000000013BEDC0h -> System.Int32 UnityEngine.RectInt::get_x()
+627C39 mov esi,eax
+627C3B mov r14d,[rbx+14h]
+627C3F xor edx,edx
+627C41 lea rcx,[rsp+30h]
+627C46 call 00000000013FA640h -> System.Int32 UnityEngine.RectInt::get_y()
+627C4B test rdi,rdi
+627C4E je near ptr 0000000000627E9Ch
+627C54 sub eax,[rbx+18h]
+627C57 imul eax,[rbx+1Ch]
+627C5B sub eax,r14d
+627C5E lea edx,[rsi+rax]
+627C61 xor r9d,r9d
+627C64 mov r8d,1
+627C6A mov rcx,rdi
+627C6D call 0000000000652730h -> System.Int32 WuLin.BitData::SetBitData(System.Int32,System.Int32)
+627C72 nop
+627C73 mov r15d,[rsp+160h]
+627C7B mov edi,[rsp+168h]
+627C82 jmp near ptr 0000000000627E4Fh
+627C87 mov rax,[r15+0B8h]
+627C8E test rax,rax
+627C91 je near ptr 0000000000627EC0h
+627C97 cmp [rax+18h],r12d
+627C9B jle near ptr 0000000000627B30h
+627CA1 mov rcx,[3642F80h]
+627CA8 test byte ptr [rcx+133h],2
+627CAF je short 0000000000627CBFh
+627CB1 cmp [rcx+0E0h],r12d
+627CB8 jne short 0000000000627CBFh
+627CBA call 0000000000290F80h
+627CBF mov rcx,[365F3B8h]
+627CC6 call 00000000004E8330h
+627CCB mov r13,rax
+627CCE mov r15,[r15+0B8h]
+627CD5 test r15,r15
+627CD8 je near ptr 0000000000627EB6h
+627CDE cmp [r15+18h],r12d
+627CE2 ja short 0000000000627CEBh
+627CE4 xor ecx,ecx
+627CE6 call 0000000001CA82F0h
+627CEB mov rax,[r15+10h]
+627CEF mov rdx,[rax+20h]
+627CF3 test rdx,rdx
+627CF6 je near ptr 0000000000627EB1h
+627CFC test r13,r13
+627CFF je near ptr 0000000000627EACh
+627D05 xor r8d,r8d
+627D08 mov edx,[rdx+10h]
+627D0B mov rcx,r13
+627D0E call 00000000012F4A80h
+627D13 test rax,rax
+627D16 je near ptr 0000000000627B30h
+627D1C mov r12d,[rax+94h]
+627D23 jmp near ptr 0000000000627B30h
+627D28 mov rcx,[rsi+20h]
+627D2C test rcx,rcx
+627D2F je near ptr 0000000000627EDEh
+627D35 mov rdx,[3681F90h]
+627D3C call 00000000004F1C00h -> T UnityEngine.Component::GetComponent()
+627D41 mov rdi,rax
+627D44 test rax,rax
+627D47 je near ptr 0000000000627ED9h
+627D4D cmp byte ptr [rax+5Ch],0
+627D51 je near ptr 0000000000627C29h
+627D57 test r14,r14
+627D5A je near ptr 0000000000627ED4h
+627D60 movsd xmm0,qword ptr [r14+30h]
+627D66 movsd qword ptr [rsp+20h],xmm0
+627D6C mov eax,[r14+38h]
+627D70 mov [rsp+28h],eax
+627D74 movsd xmm0,qword ptr [rsp+30h]
+627D7A movsd qword ptr [rsp+40h],xmm0
+627D80 mov eax,[rsp+38h]
+627D84 mov [rsp+48h],eax
+627D88 xor edx,edx
+627D8A lea rcx,[rsp+40h]
+627D8F call 00000000013BEDC0h -> System.Int32 UnityEngine.RectInt::get_x()
+627D94 mov r15d,eax
+627D97 xor edx,edx
+627D99 lea rcx,[rsp+20h]
+627D9E call 00000000013BEDC0h -> System.Int32 UnityEngine.RectInt::get_x()
+627DA3 mov r13d,eax
+627DA6 xor edx,edx
+627DA8 lea rcx,[rsp+40h]
+627DAD call 00000000013FA640h -> System.Int32 UnityEngine.RectInt::get_y()
+627DB2 mov r14d,eax
+627DB5 xor edx,edx
+627DB7 lea rcx,[rsp+20h]
+627DBC call 00000000013FA640h -> System.Int32 UnityEngine.RectInt::get_y()
+627DC1 mov r12d,eax
+627DC4 xor edx,edx
+627DC6 lea rcx,[rsp+40h]
+627DCB call 0000000001408480h -> System.Int32 UnityEngine.RectInt::get_width()
+627DD0 mov esi,eax
+627DD2 xor edx,edx
+627DD4 lea rcx,[rsp+20h]
+627DD9 call 0000000001408480h -> System.Int32 UnityEngine.RectInt::get_width()
+627DDE sub r15d,r13d
+627DE1 mov [rsp+0B0h],r15d
+627DE9 sub r14d,r12d
+627DEC mov [rsp+0B4h],r14d
+627DF4 sub esi,eax
+627DF6 mov [rsp+0B8h],esi
+627DFD xor r8d,r8d
+627E00 lea rdx,[rsp+0B0h]
+627E08 mov rcx,rdi
+627E0B call 00000000009B42C0h
+627E10 test al,al
+627E12 jne near ptr 0000000000627C29h
+627E18 jmp near ptr 0000000000627990h
+627E1D mov r15d,[rsp+160h]
+627E25 mov edi,[rsp+168h]
+627E2C jmp short 0000000000627E4Fh
+627E2E mov rbx,[rsp+150h]
+627E36 mov edi,[rsp+168h]
+627E3D mov r15d,[rsp+160h]
+627E45 mov rax,[rsp+60h]
+627E4A mov [rsp+60h],rax
+627E4F mov rdx,[366F398h]
+627E56 lea rcx,[rsp+0D8h]
+627E5E call 000000000038D030h -> System.Void WuLin.InteractiveObject::OnDestroy()
+627E63 mov rax,[rsp+60h]
+627E68 test rax,rax
+627E6B jne near ptr 0000000000627EF3h
+627E71 mov esi,[rsp+68h]
+627E75 inc r15d
+627E78 jmp near ptr 00000000006278E3h
+627E7D inc edi
+627E7F mov r13d,[rsp+6Ch]
+627E84 jmp near ptr 00000000006278CFh
+627E89 add rsp,110h
+627E90 pop r15
+627E92 pop r14
+627E94 pop r13
+627E96 pop r12
+627E98 pop rdi
+627E99 pop rsi
+627E9A pop rbx
+627E9B ret
+627E9C call 0000000000310A60h
+627EA1 nop
+627EA2 call 0000000000310A60h
+627EA7 call 0000000000310A60h
+627EAC call 0000000000310A60h
+627EB1 call 0000000000310A60h
+627EB6 call 0000000000310A60h
+627EBB call 0000000000310A60h
+627EC0 call 0000000000310A60h
+627EC5 call 0000000000310A60h
+627ECA call 0000000000310A60h
+627ECF call 0000000000310A60h
+627ED4 call 0000000000310A60h
+627ED9 call 0000000000310A60h
+627EDE call 0000000000310A60h
+627EE3 call 0000000000310A60h
+627EE8 call 0000000000310A60h
+627EED call 0000000000310A60h
+627EF2 nop
+627EF3 xor edx,edx
+627EF5 mov rcx,rax
+627EF8 call 0000000000310A30h
+627EFD int 3
+627EFE call 0000000000310A60h
+627F03 int 3
+627F04 int 3
+627F05 int 3
+627F06 int 3
+627F07 int 3
+627F08 int 3
+627F09 int 3
+627F0A int 3
+627F0B int 3
+627F0C int 3
+627F0D int 3
+627F0E int 3
+627F0F int 3
+621080 mov [rsp+20h],rbx
+621085 push rdi
+621086 sub rsp,30h
+62108A cmp byte ptr [36A3CF7h],0
+621091 mov rdi,rdx
+621094 mov rbx,rcx
+621097 jne short 00000000006210B8h
+621099 lea rcx,[361CA20h]
+6210A0 call 00000000003108F0h
+6210A5 lea rcx,[3649438h]
+6210AC call 00000000003108F0h
+6210B1 mov byte ptr [36A3CF7h],1
+6210B8 xor edx,edx
+6210BA mov [rsp+48h],rsi
+6210BF mov rcx,rdi
+6210C2 call 00000000013BEDC0h -> System.Int32 UnityEngine.RectInt::get_x()
+6210C7 cmp eax,[rbx+14h]
+6210CA jl near ptr 00000000006211F8h
+6210D0 xor edx,edx
+6210D2 mov rcx,rdi
+6210D5 call 00000000013FA640h -> System.Int32 UnityEngine.RectInt::get_y()
+6210DA cmp eax,[rbx+18h]
+6210DD jl near ptr 00000000006211F8h
+6210E3 xor edx,edx
+6210E5 mov rcx,rdi
+6210E8 call 00000000013BEDC0h -> System.Int32 UnityEngine.RectInt::get_x()
+6210ED mov ecx,[rbx+14h]
+6210F0 add ecx,[rbx+1Ch]
+6210F3 cmp eax,ecx
+6210F5 jge near ptr 00000000006211F8h
+6210FB xor edx,edx
+6210FD mov rcx,rdi
+621100 call 00000000013FA640h -> System.Int32 UnityEngine.RectInt::get_y()
+621105 mov ecx,[rbx+20h]
+621108 add ecx,[rbx+18h]
+62110B cmp eax,ecx
+62110D jge near ptr 00000000006211F8h
+621113 cmp qword ptr [rbx+48h],0
+621118 je near ptr 00000000006211F8h
+62111E mov rcx,[3649438h]
+621125 mov rsi,[rbx+28h]
+621129 test byte ptr [rcx+133h],2
+621130 je short 0000000000621140h
+621132 cmp dword ptr [rcx+0E0h],0
+621139 jne short 0000000000621140h
+62113B call 0000000000290F80h
+621140 xor r8d,r8d
+621143 xor edx,edx
+621145 mov rcx,rsi
+621148 call 0000000001929340h -> System.Boolean UnityEngine.Object::op_Equality(UnityEngine.Object,UnityEngine.Object)
+62114D test al,al
+62114F jne near ptr 00000000006211F8h
+621155 mov [rsp+40h],rbp
+62115A mov [rsp+50h],r14
+62115F mov rsi,[rbx+48h]
+621163 xor edx,edx
+621165 mov rcx,rdi
+621168 call 00000000013BEDC0h -> System.Int32 UnityEngine.RectInt::get_x()
+62116D mov r14d,[rbx+14h]
+621171 xor edx,edx
+621173 mov rcx,rdi
+621176 mov ebp,eax
+621178 call 00000000013FA640h -> System.Int32 UnityEngine.RectInt::get_y()
+62117D test rsi,rsi
+621180 je near ptr 000000000062120Ah
+621186 sub eax,[rbx+18h]
+621189 xor r8d,r8d
+62118C imul eax,[rbx+1Ch]
+621190 mov rcx,rsi
+621193 sub eax,r14d
+621196 lea edx,[rax+rbp]
+621199 call 0000000000652690h -> System.Int32 WuLin.BitData::GetBitData(System.Int32)
+62119E mov esi,eax
+6211A0 test eax,eax
+6211A2 jne short 00000000006211D9h
+6211A4 mov rcx,[rbx+68h]
+6211A8 test rcx,rcx
+6211AB je short 000000000062120Ah
+6211AD mov edx,[rdi+8]
+6211B0 movsd xmm0,qword ptr [rdi]
+6211B4 mov r8,[361CA20h]
+6211BB mov [rsp+28h],edx
+6211BF lea rdx,[rsp+20h]
+6211C4 movsd qword ptr [rsp+20h],xmm0
+6211CA call 00000000024C36A0h
+6211CF test al,al
+6211D1 mov ecx,1
+6211D6 cmovne esi,ecx
+6211D9 mov rbp,[rsp+40h]
+6211DE test esi,esi
+6211E0 mov r14,[rsp+50h]
+6211E5 setne al
+6211E8 mov rsi,[rsp+48h]
+6211ED mov rbx,[rsp+58h]
+6211F2 add rsp,30h
+6211F6 pop rdi
+6211F7 ret
+6211F8 mov rsi,[rsp+48h]
+6211FD mov al,1
+6211FF mov rbx,[rsp+58h]
+621204 add rsp,30h
+621208 pop rdi
+621209 ret
+62120A call 0000000000310A60h
+62120F int 3

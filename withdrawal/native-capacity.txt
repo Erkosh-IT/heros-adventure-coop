@@ -1,0 +1,108 @@
+﻿RVA 6FFF00 nearest=System.Boolean WuLin.GameItemPack::HasSpace(GameData.ItemData, System.Int32)
+6FFF00 mov [rsp+18h],rbp
+6FFF05 mov [rsp+20h],rsi
+6FFF0A push rdi
+6FFF0B sub rsp,20h
+6FFF0F cmp byte ptr [36A41F5h],0
+6FFF16 mov edi,r8d
+6FFF19 mov rbp,rdx
+6FFF1C mov rsi,rcx
+6FFF1F jne short 00000000006FFF40h
+6FFF21 lea rcx,[3670418h]
+6FFF28 call 00000000003108F0h
+6FFF2D lea rcx,[3670510h]
+6FFF34 call 00000000003108F0h
+6FFF39 mov byte ptr [36A41F5h],1
+6FFF40 mov [rsp+30h],rbx
+6FFF45 mov [rsp+38h],r14
+6FFF4A test rbp,rbp
+6FFF4D je short 00000000006FFF77h
+6FFF4F xor edx,edx
+6FFF51 mov rcx,rsi
+6FFF54 cmp [rbp+30h],dl
+6FFF57 jne short 00000000006FFF93h
+6FFF59 mov ebx,[rsi+40h]
+6FFF5C call 0000000000701750h ; System.Collections.Generic.List`1<WuLin.GameItemInstance> WuLin.GameItemPack::get_Contents() aliases=1
+6FFF61 test rax,rax
+6FFF64 je near ptr 00000000007000AEh
+6FFF6A mov ecx,[rax+18h]
+6FFF6D add ecx,edi
+6FFF6F cmp ebx,ecx
+6FFF71 jge near ptr 00000000007000A7h
+6FFF77 xor al,al
+6FFF79 mov r14,[rsp+38h]
+6FFF7E mov rbx,[rsp+30h]
+6FFF83 mov rbp,[rsp+40h]
+6FFF88 mov rsi,[rsp+48h]
+6FFF8D add rsp,20h
+6FFF91 pop rdi
+6FFF92 ret
+6FFF93 call 0000000000701750h ; System.Collections.Generic.List`1<WuLin.GameItemInstance> WuLin.GameItemPack::get_Contents() aliases=1
+6FFF98 test rax,rax
+6FFF9B je near ptr 00000000007000AEh
+6FFFA1 mov ecx,[rsi+40h]
+6FFFA4 cmp [rax+18h],ecx
+6FFFA7 jl near ptr 00000000007000A7h
+6FFFAD xor edi,edi
+6FFFAF mov r14d,20h
+6FFFB5 movzx eax,byte ptr [36A41EDh]
+6FFFBC test al,al
+6FFFBE jne short 00000000006FFFE0h
+6FFFC0 lea rcx,[366F688h]
+6FFFC7 call 00000000003108F0h
+6FFFCC lea rcx,[36352C0h]
+6FFFD3 call 00000000003108F0h
+6FFFD8 mov al,1
+6FFFDA mov [36A41EDh],al
+6FFFE0 mov rbx,[rsi+48h]
+6FFFE4 test rbx,rbx
+6FFFE7 jne short 000000000070001Bh
+6FFFE9 mov rcx,[36352C0h]
+6FFFF0 call 0000000000310A20h
+6FFFF5 mov rdx,[366F688h]
+6FFFFC mov rcx,rax
+6FFFFF mov rbx,rax
+700002 call 0000000001663CA0h ; System.Void System.Collections.Generic.List`1::.ctor() | System.Void Spine.ExposedList`1::.ctor() aliases=2
+700007 movzx eax,byte ptr [36A41EDh]
+70000E mov [rsi+48h],rbx
+700012 test rbx,rbx
+700015 je near ptr 00000000007000AEh
+70001B cmp edi,[rbx+18h]
+70001E jge near ptr 00000000006FFF77h
+700024 test al,al
+700026 jne short 0000000000700047h
+700028 lea rcx,[366F688h]
+70002F call 00000000003108F0h
+700034 lea rcx,[36352C0h]
+70003B call 00000000003108F0h
+700040 mov byte ptr [36A41EDh],1
+700047 mov rbx,[rsi+48h]
+70004B test rbx,rbx
+70004E jne short 0000000000700077h
+700050 mov rcx,[36352C0h]
+700057 call 0000000000310A20h
+70005C mov rdx,[366F688h]
+700063 mov rcx,rax
+700066 mov rbx,rax
+700069 call 0000000001663CA0h ; System.Void System.Collections.Generic.List`1::.ctor() | System.Void Spine.ExposedList`1::.ctor() aliases=2
+70006E mov [rsi+48h],rbx
+700072 test rbx,rbx
+700075 je short 00000000007000AEh
+700077 cmp edi,[rbx+18h]
+70007A jb short 0000000000700083h
+70007C xor ecx,ecx
+70007E call 0000000001CA82F0h ; System.Void System.ThrowHelper::ThrowArgumentOutOfRangeException() aliases=1
+700083 mov rax,[rbx+10h]
+700087 mov rcx,[r14+rax]
+70008B test rcx,rcx
+70008E je short 00000000007000AEh
+700090 xor edx,edx
+700092 call 00000000006FC130h ; GameData.ItemData WuLin.GameItemInstance::get_Templete() aliases=1
+700097 cmp rbp,rax
+70009A je short 00000000007000A7h
+70009C inc edi
+70009E add r14,8
+7000A2 jmp near ptr 00000000006FFFB5h
+7000A7 mov al,1
+7000A9 jmp near ptr 00000000006FFF79h
+7000AE call 0000000000310A60h

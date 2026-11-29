@@ -1,0 +1,11 @@
+﻿93181854 | MapName_20300 | 霖安城 | Lin'an City
+93188332 | MapName_20312 | 民居 | Residential house
+93188645 | MapName_20313 | 民居 | Residential house
+93262126 | MapName_2180 | 束云寨 | Cloud Camp
+93262483 | MapName_2181 | 束云寨·议事堂 | Cloud Camp - Meeting Hall
+93263020 | MapName_2182 | 束云寨·卧房 | Cloud Camp - Bedroom
+93277800 | MapName_2270 | 梅关驿 | Mei Pass Post
+93278758 | MapName_2272 | 医馆 | Medical hall
+93279049 | MapName_2273 | 民居 | Residential house
+93279360 | MapName_2274 | 民居 | Residential house
+93118270 | MapName_1105 | 铁匠铺 | Blacksmith's forge

@@ -1,0 +1,71 @@
+﻿{
+    "Metadata":  "3F11BB3FDF03ACA877DB6E525F6C9B436108A2D0AEAE3BB78451F70575AFB65E",
+    "Methods":  [
+                    {
+                        "Signature":  "WuLin.StateMachine.TalkToNpcCondition WuLin.StoryManager::FindTalkToNpcCondition(System.Collections.Generic.List`1\u003cWuLin.StateMachine.ConditionNode\u003e)",
+                        "RVA":  "0x44D990"
+                    },
+                    {
+                        "Signature":  "System.Void WuLin.StoryManager::CheckConditonTalkNpc(System.Int32)",
+                        "RVA":  "0x448F80"
+                    },
+                    {
+                        "Signature":  "System.Boolean WuLin.StoryManager::IsChoiceTurnOff(System.String,WuLin.StateMachine.ChoiceTextDialogNode)",
+                        "RVA":  "0x450FC0"
+                    },
+                    {
+                        "Signature":  "WuLin.SaveObjectStory/GraphData WuLin.StoryManager::GetGraphData(System.String)",
+                        "RVA":  "0x44F330"
+                    },
+                    {
+                        "Signature":  "System.Boolean WuLin.StoryManager::IsTimeOut(System.String)",
+                        "RVA":  "0x4511F0"
+                    },
+                    {
+                        "Signature":  "System.Boolean WuLin.StoryManager::IsFailed(System.String)",
+                        "RVA":  "0x451140"
+                    },
+                    {
+                        "Signature":  "System.Boolean WuLin.StoryManager::IsComplated(System.String)",
+                        "RVA":  "0x451090"
+                    },
+                    {
+                        "Signature":  "System.Void WuLin.StoryManager::StoryComplated(System.String)",
+                        "RVA":  "0x457950"
+                    },
+                    {
+                        "Signature":  "System.Void WuLin.StoryManager::OnCommonBattleEnd(System.Object[])",
+                        "RVA":  "0x452630"
+                    },
+                    {
+                        "Signature":  "System.Void WuLin.StoryManager::StartBattleEvent(WuLin.StateMachine.FightNode)",
+                        "RVA":  "0x456DA0"
+                    },
+                    {
+                        "Signature":  "WuLin.BattleFinishResult WuLin.BattleManager::get_battleFinishResult()",
+                        "RVA":  "0xA29A40"
+                    },
+                    {
+                        "Signature":  "System.Void WuLin.BattleManager::BattleComplete(WuLin.BattleFinishResult,WuLin.BattleFinishCondition)",
+                        "RVA":  "0xA0E210"
+                    }
+                ],
+    "GraphFields":  [
+                        "WuLin.SaveObjectStory/StoryState WuLin.SaveObjectStory/GraphData::State",
+                        "System.Collections.Generic.List`1\u003cSystem.String\u003e WuLin.SaveObjectStory/GraphData::note",
+                        "System.Boolean WuLin.SaveObjectStory/GraphData::noteActive",
+                        "System.Int32 WuLin.SaveObjectStory/GraphData::LastPlayTime",
+                        "System.Single WuLin.SaveObjectStory/GraphData::OpenedTime",
+                        "System.Int32 WuLin.SaveObjectStory/GraphData::LimitQuaterFrom",
+                        "System.Int32 WuLin.SaveObjectStory/GraphData::TimeLimitSaveID",
+                        "System.Int32 WuLin.SaveObjectStory/GraphData::TimeLimitQuaterStart",
+                        "System.Collections.Generic.List`1\u003cSystem.Int32\u003e WuLin.SaveObjectStory/GraphData::choiceTurnOff"
+                    ],
+    "FinishConditionFields":  [
+                                  "WuLin.BattleFinishConditionCheckType WuLin.BattleFinishCondition::checkType",
+                                  "WuLin.BattleFinishConditionCheckTarget WuLin.BattleFinishCondition::checkTarget",
+                                  "WuLin.BattleTeamEnum WuLin.BattleFinishCondition::checkTeam",
+                                  "System.String WuLin.BattleFinishCondition::checkActor",
+                                  "System.Boolean WuLin.BattleFinishCondition::isValid"
+                              ]
+}

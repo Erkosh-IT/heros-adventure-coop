@@ -1,0 +1,230 @@
+﻿3BA200 mov rbp,[rsi+40h]
+3BA204 test rbp,rbp
+3BA207 je near ptr 00000000003BA411h
+3BA20D mov rcx,[3635410h]
+3BA214 mov rdi,[rbp+18h]
+3BA218 call 0000000000310A20h
+3BA21D mov r8,[3626FA0h]
+3BA224 xor r9d,r9d
+3BA227 mov rdx,rsi
+3BA22A mov rcx,rax
+3BA22D mov rbx,rax
+3BA230 call 000000000049CD00h ; System.Void XLua.ObjectCheck::.ctor(System.Object, System.IntPtr) | System.Void XLua.ObjectCast::.ctor(System.Object, System.IntPtr) aliases=659
+3BA235 xor r8d,r8d
+3BA238 mov rdx,rbx
+3BA23B mov rcx,rdi
+3BA23E call 0000000001EC8130h ; System.Delegate System.Delegate::Combine(System.Delegate, System.Delegate) aliases=1
+3BA243 mov rdx,[3635410h]
+3BA24A test rax,rax
+3BA24D je short 00000000003BA25Fh
+3BA24F cmp [rax],rdx
+3BA252 cmove r12,rax
+3BA256 test r12,r12
+3BA259 je near ptr 00000000003BA427h
+3BA25F mov [rbp+18h],r12
+3BA263 mov rcx,[35FD9B0h]
+3BA26A test byte ptr [rcx+133h],2
+3BA271 je short 00000000003BA281h
+3BA273 cmp dword ptr [rcx+0E0h],0
+3BA27A jne short 00000000003BA281h
+3BA27C call 0000000000290F80h
+3BA281 xor ecx,ecx
+3BA283 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3BA288 test al,al
+3BA28A je short 00000000003BA296h
+3BA28C xor edx,edx
+3BA28E mov rcx,rsi
+3BA291 call 00000000003C2F10h ; System.Void WuLin.GameCharacterInstance::SlgModeInitCheck() aliases=1
+3BA296 xor edx,edx
+3BA298 mov rcx,rsi
+3BA29B call 00000000003C2840h ; System.Void WuLin.GameCharacterInstance::SetTemporyaryPropDirty() aliases=1
+3BA2A0 xor edx,edx
+3BA2A2 mov rcx,rsi
+3BA2A5 call 00000000003A9BA0h ; System.Void WuLin.GameCharacterInstance::ComputeTemporyaryProps() aliases=1
+3BA2AA mov rcx,[365A618h]
+3BA2B1 test byte ptr [rcx+133h],2
+3BA2B8 je short 00000000003BA2C8h
+3BA2BA cmp dword ptr [rcx+0E0h],0
+3BA2C1 jne short 00000000003BA2C8h
+3BA2C3 call 0000000000290F80h
+3BA2C8 mov rcx,[367CA08h]
+3BA2CF call 0000000001583BA0h ; !0 MonoSingleton`1::get_Instance() aliases=1
+3BA2D4 test rax,rax
+3BA2D7 je near ptr 00000000003BA411h
+3BA2DD xor r8d,r8d
+3BA2E0 mov rdx,rsi
+3BA2E3 mov rcx,rax
+3BA2E6 call 0000000000775160h ; System.Void WuLin.NpcSchedulManager::Add(WuLin.GameCharacterInstance) aliases=1
+3BA2EB mov rax,[rsi+98h]
+3BA2F2 test rax,rax
+3BA2F5 je near ptr 00000000003BA411h
+3BA2FB mov eax,[rax+238h]
+3BA301 mov [rsi+1C0h],eax
+3BA307 mov byte ptr [rsi+0A4h],1
+3BA30E mov rcx,[35FD9B0h]
+3BA315 test byte ptr [rcx+133h],2
+3BA31C je short 00000000003BA32Ch
+3BA31E cmp dword ptr [rcx+0E0h],0
+3BA325 jne short 00000000003BA32Ch
+3BA327 call 0000000000290F80h
+3BA32C xor ecx,ecx
+3BA32E call 0000000000410450h ; System.Boolean WuLin.GameManager::IsMainMenu() aliases=1
+3BA333 test al,al
+3BA335 jne short 00000000003BA34Eh
+3BA337 cmp dword ptr [rsp+90h],0
+3BA33F jle short 00000000003BA34Eh
+3BA341 xor r8d,r8d
+3BA344 mov dl,1
+3BA346 mov rcx,rsi
+3BA349 call 00000000003C3320h ; System.Void WuLin.GameCharacterInstance::StroyCheckConditionFromCharaInit(System.Boolean) aliases=1
+3BA34E mov rcx,[35FD9B0h]
+3BA355 test byte ptr [rcx+133h],2
+3BA35C je short 00000000003BA36Ch
+3BA35E cmp dword ptr [rcx+0E0h],0
+3BA365 jne short 00000000003BA36Ch
+3BA367 call 0000000000290F80h
+3BA36C xor ecx,ecx
+3BA36E call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3BA373 test al,al
+3BA375 jne short 00000000003BA3EDh
+3BA377 xor edx,edx
+3BA379 mov rcx,rsi
+3BA37C call 00000000003AD6D0h ; System.Void WuLin.GameCharacterInstance::CountZzPoint() aliases=1
+3BA381 mov rcx,[35FD9B0h]
+3BA388 test byte ptr [rcx+133h],2
+3BA38F je short 00000000003BA39Fh
+3BA391 cmp dword ptr [rcx+0E0h],0
+3BA398 jne short 00000000003BA39Fh
+3BA39A call 0000000000290F80h
+3BA39F xor ecx,ecx
+3BA3A1 call 0000000000410450h ; System.Boolean WuLin.GameManager::IsMainMenu() aliases=1
+3BA3A6 test al,al
+3BA3A8 jne short 00000000003BA3B7h
+3BA3AA xor r8d,r8d
+3BA3AD mov dl,1
+3BA3AF mov rcx,rsi
+3BA3B2 call 00000000003A2EB0h ; System.Void WuLin.GameCharacterInstance::AutoAllocateZzPoint(System.Boolean) aliases=1
+3BA3B7 mov rcx,[35FD9B0h]
+3BA3BE test byte ptr [rcx+133h],2
+3BA3C5 je short 00000000003BA3D5h
+3BA3C7 cmp dword ptr [rcx+0E0h],0
+3BA3CE jne short 00000000003BA3D5h
+3BA3D0 call 0000000000290F80h
+3BA3D5 xor ecx,ecx
+3BA3D7 call 0000000000410450h ; System.Boolean WuLin.GameManager::IsMainMenu() aliases=1
+3BA3DC test al,al
+3BA3DE jne short 00000000003BA3EDh
+3BA3E0 xor r8d,r8d
+3BA3E3 mov dl,1
+3BA3E5 mov rcx,rsi
+3BA3E8 call 00000000003A3220h ; System.Void WuLin.GameCharacterInstance::AutoApplyJmBuff(System.Boolean) aliases=1
+3BA3ED mov r14,[rsp+48h]
+3BA3F2 mov r13,[rsp+50h]
+3BA3F7 mov r12,[rsp+58h]
+3BA3FC mov rbp,[rsp+80h]
+6E2A20 je near ptr 00000000006E2E11h
+6E2A26 mov ecx,[rsp+0B8h]
+6E2A2D mov r9,rdi
+6E2A30 mov qword ptr [rsp+28h],0
+6E2A39 mov r8d,esi
+6E2A3C mov [rsp+20h],ecx
+6E2A40 mov rdx,rbx
+6E2A43 mov rcx,rbp
+6E2A46 call 00000000003B97E0h ; System.Void WuLin.GameCharacterInstance::InitCharacter(GameData.CharacterPoolData, System.Int32, GameData.FactionJobData, System.Int32) aliases=1
+6E2A4B test rdi,rdi
+6E2A4E je near ptr 00000000006E2C65h
+6E2A54 cmp dword ptr [rbp+94h],0FFFFFFFFh
+6E2A5B je near ptr 00000000006E2C65h
+6E2D01 cmp eax,64h
+6E2D04 jl short 00000000006E2D3Eh
+6E2D06 mov rcx,[35FD9B0h]
+6E2D0D test byte ptr [rcx+133h],2
+6E2D14 je short 00000000006E2D24h
+6E2D16 cmp dword ptr [rcx+0E0h],0
+6E2D1D jne short 00000000006E2D24h
+6E2D1F call 0000000000290F80h
+6E2D24 xor ecx,ecx
+6E2D26 call 0000000000417740h ; WuLin.GameManager+CustomDiffDataSettings WuLin.GameManager::get_customDiffData() aliases=1
+6E2D2B test rax,rax
+6E2D2E je near ptr 00000000006E2E11h
+6E2D34 xor edx,edx
+6E2D36 mov rcx,rax
+6E2D39 call 00000000005AEDD0h ; System.Int32 WuLin.GameManager+CustomDiffDataSettings::GetNpcGrowIndex() aliases=1
+6E2D3E test rbx,rbx
+6E2D41 je near ptr 00000000006E2E11h
+6E2D47 xor r8d,r8d
+6E2D4A mov edx,eax
+6E2D4C mov rcx,rbx
+6E2D4F call 0000000000D1AF10h ; GameData.NpcGrowDiffcult GameData.MapNpcGrowData::GetCurDiff(System.Int32) aliases=1
+6E2D54 mov r8,rax
+6E2D57 test rax,rax
+6E2D5A je near ptr 00000000006E2E11h
+6E2D60 cmp dword ptr [rax+5Ch],0
+6E2D64 mov qword ptr [rsp+60h],0
+6E2D6D setg sil
+6E2D71 cmp dword ptr [rax+58h],0
+6E2D75 mov [rsp+58h],sil
+6E2D7A setg dil
+6E2D7E cmp dword ptr [rax+48h],0
+6E2D82 mov [rsp+50h],dil
+6E2D87 setg bl
+6E2D8A cmp dword ptr [rax+44h],0
+6E2D8E mov [rsp+48h],bl
+6E2D92 setg r11b
+6E2D96 cmp dword ptr [rax+40h],0
+6E2D9A mov [rsp+40h],r11b
+6E2D9F setg r10b
+6E2DA3 cmp dword ptr [rax+30h],0
+6E2DA7 mov [rsp+38h],r10b
+6E2DAC setg dl
+6E2DAF cmp dword ptr [rax+2Ch],0
+6E2DB3 mov [rsp+30h],dl
+6E2DB7 mov rdx,rbp
+6E2DBA setg cl
+6E2DBD cmp dword ptr [rax+28h],0
+6E2DC1 mov [rsp+28h],cl
+6E2DC5 mov rcx,r14
+6E2DC8 setg al
+6E2DCB cmp dword ptr [r8+1Ch],0
+6E2DD0 mov [rsp+20h],al
+6E2DD4 setg r9b
+6E2DD8 cmp dword ptr [r8+10h],0
+6E2DDD setg r8b
+6E2DE1 call 00000000006E3610h ; System.Void WuLin.GameCharacterManager::FixNpcGrow(WuLin.GameCharacterInstance, System.Boolean, System.Boolean, System.Boolean, System.Boolean, System.Boolean, System.Boolean, System.Boolean, System.Boolean, System.Boolean, System.Boolean) aliases=1
+6E2DE6 xor edx,edx
+6E2DE8 mov rcx,r14
+6E2DEB call 00000000006EB850h ; System.Void WuLin.GameCharacterManager::RestartRunPlan() aliases=1
+6E2DF0 mov rdi,[rsp+90h]
+6E2DF8 lea r11,[rsp+70h]
+6E2DFD mov rbx,[r11+28h]
+CE3440 jmp short 0000000000CE34B3h
+CE3442 mov rdx,[36832C0h]
+CE3449 lea rcx,[rsp+78h]
+CE344E call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) aliases=1757
+CE3453 jmp near ptr 0000000000CE36E4h
+CE3458 mov rdx,[36832C0h]
+CE345F lea rcx,[rsp+78h]
+CE3464 call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) aliases=1757
+CE3469 mov rcx,[rsp+40h]
+CE346E test rcx,rcx
+CE3471 jne near ptr 0000000000CE3726h
+CE3477 mov rbx,[rsp+70h]
+CE347C test rbx,rbx
+CE347F je near ptr 0000000000CE36E4h
+CE3485 xor esi,esi
+CE3487 mov r13,[rsp+178h]
+CE348F mov rdi,[rsp+0F0h]
+CE3497 mov r12,[rsp+100h]
+CE349F mov eax,[rsp+0D8h]
+CE34A6 mov [rsp+40h],eax
+CE34AA movsd xmm7,qword ptr [rsp+0D0h]
+7F6294 xor ecx,ecx
+7F6296 mov [rsp+30h],rcx
+7F629B mov dword ptr [rsp+28h],0FFFFFFFFh
+7F62A3 mov [rsp+20h],rcx
+7F62A8 xor r9d,r9d
+7F62AB mov r8d,0FFFFFFFFh
+7F62B1 mov rdx,rdi
+7F62B4 mov rcx,rax
+7F62B7 call 00000000006E27F0h ; WuLin.GameCharacterInstance WuLin.GameCharacterManager::CreateCharacter(GameData.CharacterPoolData, System.Int32, System.Boolean, GameData.FactionJobData, System.Int32) aliases=1
+7F62BC mov [rsp+108h],rax

@@ -1,0 +1,64 @@
+﻿
+  3A168F call 0000000000290F80h
+  3A1694 mov rcx,[365B998h]
+  3A169B call 00000000004E8330h ; !!0 BaseDataClass::GetGameData<K>() aliases=1
+  3A16A0 test rax,rax
+  3A16A3 je near ptr 00000000003A1959h
+  3A16A9 xor r8d,r8d
+  3A16AC mov rdx,r15
+  3A16AF mov rcx,rax
+  3A16B2 call 000000000134CCA0h ; GameData.BuffData GameData.BuffDataScriptObject::TryGetData(System.String) aliases=1
+  3A16B7 mov [rsp+28h],rbx
+  3A16BC mov [rsp+20h],rbx
+  3A16C1 mov r9d,1
+  3A16C7 xor r8d,r8d
+  3A16CA mov rdx,rax
+  3A16CD mov rcx,r14
+> 3A16D0 call 00000000003A0AD0h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(GameData.BuffData, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1
+  3A16D5 inc edi
+  3A16D7 mov ecx,edi
+  3A16D9 jmp short 00000000003A1660h
+  3A16DB xor ebx,ebx
+  3A1731 cmp dword ptr [rax+0E0h],0
+  3A1738 jne short 00000000003A1749h
+  3A173A mov rcx,rax
+  3A173D call 0000000000290F80h
+  3A1742 mov rax,[35FD9B0h]
+  3A1749 mov rax,[rax+0B8h]
+  3A1750 mov rdx,[rax+30h]
+  3A1754 test rdx,rdx
+  3A1757 je near ptr 00000000003A1959h
+  3A175D mov [rsp+28h],rbx
+  3A1762 mov [rsp+20h],rbx
+  3A1767 mov r9d,1
+  3A176D xor r8d,r8d
+  3A1770 mov rdx,[rdx+40h]
+  3A1774 mov rcx,r14
+> 3A1777 call 00000000003A0E50h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(System.String, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1
+  3A177C xor ecx,ecx
+  3A177E call 000000000040DDA0h ; System.Int32 WuLin.GameManager::GetGameDiff() aliases=1
+  3A1783 cmp eax,64h
+  3A1786 jne near ptr 00000000003A1943h
+  3A17E6 movups [rsp+38h],xmm0
+  3A17EB movsd xmm1,qword ptr [rsp+60h]
+  3A17F1 movsd qword ptr [rsp+48h],xmm1
+  3A17F7 nop word ptr [rax+rax]
+  3A1800 mov rdx,[35FCA50h]
+  3A1807 lea rcx,[rsp+38h]
+  3A180C call 0000000000471970h
+  3A1811 test al,al
+  3A1813 je short 00000000003A1837h
+  3A1815 mov [rsp+28h],rbx
+  3A181A mov [rsp+20h],rbx
+  3A181F mov r9d,1
+  3A1825 xor r8d,r8d
+  3A1828 mov rdx,[rsp+48h]
+  3A182D mov rcx,r14
+> 3A1830 call 00000000003A0E50h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(System.String, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1
+  3A1835 jmp short 00000000003A1800h
+  3A1837 mov rdx,[35FC958h]
+  3A183E lea rcx,[rsp+38h]
+  3A1843 call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) aliases=1757
+
+
+

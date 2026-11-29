@@ -1,0 +1,21 @@
+{
+  // Copy this file to: <GameFolder>\BepInEx\config\HerosAdventureCoop.network.json
+  // Keep allowNonLoopback = false (or delete this file) for single-PC C:\HeroDual local loopback mode.
+  //
+  // === HOST PC EXAMPLE (LAN / Radmin VPN / Tailscale) ===
+  // "allowNonLoopback": true,
+  // "bindAddress": "0.0.0.0",
+  // "hostAddress": "127.0.0.1",
+  // "sharedSecret": "replace-with-your-own-16-plus-char-secret",
+  // "basePort": 32181
+  //
+  // === JOIN PC EXAMPLE ===
+  // Set hostAddress to the Host PC's LAN IP (192.168.x.x / 10.x.x.x),
+  // Radmin VPN IP (26.x.x.x), or Tailscale IP (100.x.x.x).
+  // Join dials outbound on all channels and needs NO inbound firewall rules.
+  "allowNonLoopback": true,
+  "bindAddress": "0.0.0.0",
+  "hostAddress": "26.10.20.30",
+  "sharedSecret": "replace-with-your-own-16-plus-char-secret",
+  "basePort": 32181
+}

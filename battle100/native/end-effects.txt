@@ -1,0 +1,29 @@
+﻿RVA A1E9C0 nearest=System.Void WuLin.BattleManager::LeaveBattleImmediately()
+RVA A1EE20 nearest=System.Void WuLin.BattleManager::LeaveBattle()
+A1F1CF lea rcx,[3645940h] ; literal "\u6218\u573A\u53EC\u5524\u7269\u6B7B\u4F24\u4E0D\u5F71\u54CD\u672C\u4F53"
+A1F7EE call 00000000008E3F20h ; System.Boolean WuLin.PlayerTeamManager::HasCharacterAsMember(WuLin.GameCharacterInstance, System.Boolean) aliases=1
+A1F811 call 00000000008E3230h ; WuLin.GameCharacterInstance WuLin.PlayerTeamManager::GetPet() aliases=1
+A1F849 call 00000000008E3BC0h ; WuLin.GameCharacterInstance WuLin.PlayerTeamManager::GetTeamMemberByIndex(System.Int32) aliases=1
+A1FF2E call 00000000008E3BC0h ; WuLin.GameCharacterInstance WuLin.PlayerTeamManager::GetTeamMemberByIndex(System.Int32) aliases=1
+A203BB mov r8,[3645940h] ; literal "\u6218\u573A\u53EC\u5524\u7269\u6B7B\u4F24\u4E0D\u5F71\u54CD\u672C\u4F53"
+A206DC mov r8,[3645940h] ; literal "\u6218\u573A\u53EC\u5524\u7269\u6B7B\u4F24\u4E0D\u5F71\u54CD\u672C\u4F53"
+A213FA call 00000000008DE4A0h ; System.Void WuLin.PlayerTeamManager::ApplyMoodWithPresetInfo(System.String, System.Decimal) aliases=1
+A21552 call 00000000008EEB70h ; System.Void WuLin.PlayerTeamManager::set_CurMapId(System.Int32) aliases=1
+A2158C call 00000000008EEBA0h ; System.Void WuLin.PlayerTeamManager::set_CurPos(UnityEngine.Vector3Int) aliases=1
+A215B3 call 00000000008EEB40h ; System.Void WuLin.PlayerTeamManager::set_CurDir(WuLin.TileDirection) aliases=1
+A21801 call 00000000008EE9C0h ; System.Int32 WuLin.PlayerTeamManager::get_TeamSizeWithPet() aliases=1
+A2181D call 00000000008DC690h ; System.Void WuLin.PlayerTeamManager::AddBattleExp(System.Int32, System.Boolean) aliases=1
+A218DD call 00000000008E3F20h ; System.Boolean WuLin.PlayerTeamManager::HasCharacterAsMember(WuLin.GameCharacterInstance, System.Boolean) aliases=1
+A21EA5 call 00000000008DE380h ; System.Void WuLin.PlayerTeamManager::AddLivingExp(System.Int32, System.Boolean) aliases=1
+A22314 call 00000000008EE9C0h ; System.Int32 WuLin.PlayerTeamManager::get_TeamSizeWithPet() aliases=1
+A223B5 call 00000000008EE9C0h ; System.Int32 WuLin.PlayerTeamManager::get_TeamSizeWithPet() aliases=1
+A223D1 call 00000000008DC690h ; System.Void WuLin.PlayerTeamManager::AddBattleExp(System.Int32, System.Boolean) aliases=1
+A226E9 call 00000000008E96B0h ; System.Void WuLin.PlayerTeamManager::PickupPack(WuLin.GameItemPack, System.Boolean, System.Boolean, System.Boolean, System.Boolean, System.Boolean) aliases=1
+A22793 call 00000000008EE900h ; WuLin.BuffLib WuLin.PlayerTeamManager::get_TeamBuffLib() aliases=1
+A227D0 call 00000000008EE960h ; WuLin.BuffLib WuLin.PlayerTeamManager::get_TeamLeaderBuffLib() aliases=1
+RVA A6CCF0 nearest=System.Void WuLin.BattleActor::Kill()
+RVA A6A400 nearest=System.Int32 WuLin.BattleActor::GetExpInBattle(System.Int32, WuLin.BattleFieldEvent, System.Boolean)
+RVA A0E210 nearest=System.Void WuLin.BattleManager::BattleComplete(WuLin.BattleFinishResult, WuLin.BattleFinishCondition)
+A0E460 call 00000000008DE8B0h ; System.Void WuLin.PlayerTeamManager::ApplyMoralPreset(System.String, System.Boolean) aliases=1
+A0E532 call 00000000008DE4A0h ; System.Void WuLin.PlayerTeamManager::ApplyMoodWithPresetInfo(System.String, System.Decimal) aliases=1
+A0E89F call 00000000008DE8B0h ; System.Void WuLin.PlayerTeamManager::ApplyMoralPreset(System.String, System.Boolean) aliases=1

@@ -1,0 +1,82 @@
+﻿RVA A76B60 nearest=System.Void WuLin.BattleControl::OnRestButton()
+A76C34 xor edx,edx
+A76C36 call 00000000006502C0h ; System.Boolean WuLin.BattleView::get_IsPerforming() aliases=1
+A76D85 call 0000000000A0FA30h ; System.Void WuLin.BattleManager::CastActionForActiveActor(WuLin.KungfuActionCastData) aliases=1
+A76E6D xor edx,edx
+A76E6F call 0000000000649300h ; System.Void WuLin.BattleView::ClearBattleSkillTileMarks() aliases=1
+A76E76 mov dword ptr [rbx+24h],5
+A76E9F xor edx,edx
+A76EE5 call 0000000000A787A0h ; System.Collections.IEnumerator WuLin.BattleControl::ReDrawUI(WuLin.StateMachine.ActiveActorStateMachineData, System.Boolean) aliases=1
+A76F22 xor edx,edx
+A76F27 call 00000000006492D0h ; System.Void WuLin.BattleView::ClearAllTileMarks() aliases=1
+RVA A73180 nearest=System.Void WuLin.BattleControl::DrawActionButtons(WuLin.StateMachine.ActiveActorStateMachineData)
+A73310 lea rcx,[36569D8h] ; literal "\u6B66\u529F\u592A\u591A"
+A7331C lea rcx,[363E098h] ; literal "\u5BA0\u7269\u6B66\u529F\u89E3\u9501"
+A733BB xor edx,edx
+A7345A mov rdx,[363E098h] ; literal "\u5BA0\u7269\u6B66\u529F\u89E3\u9501"
+A7347D call 00000000003A7B20h ; System.Boolean WuLin.GameCharacterInstance::CheckPropRequire(KeyWithValues, WuLin.GameCharacterInstance+FinalPropSource) aliases=1
+A7357B call 00000000006408F0h ; System.Void WuLin.BattleUI::CreateActionButton(WuLin.BattleActor, WuLin.KungfuInstance, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A735B7 xor edx,edx
+A735B9 mov rcx,[36569D8h] ; literal "\u6B66\u529F\u592A\u591A"
+A7364E xor edx,edx
+A73653 call 00000000006458C0h ; System.Void WuLin.BattleUI::ResetJoyStickPadsShow() aliases=1
+A736D9 mov edx,4
+A736E1 call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A737AE call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A73883 call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A73963 call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A739F3 call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A73A6B mov edx,2
+A73A73 call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A73AD4 xor edx,edx
+A73AD6 call 00000000003B5930h ; System.Collections.Generic.List`1<WuLin.KungfuInstance> WuLin.GameCharacterInstance::GetInternalKungku() aliases=1
+A73B6B call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A73BF9 call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A73CCC call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A73D9F call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A73E72 call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A73F3F call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A73F8A xor edx,edx
+A73FB1 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+A7403B call 0000000000640ED0h ; System.Void WuLin.BattleUI::CreateSpActionButton(WuLin.BattleActorActionType, System.Action, WuLin.HotKeyType, System.Boolean) aliases=1
+A7411F call 0000000000646140h ; System.Void WuLin.BattleUI::ShowShortcutAndIKFunctionButtons(System.Boolean) aliases=1
+A7415B call 00000000006460E0h ; System.Void WuLin.BattleUI::ShowBottomButtons(System.Boolean) aliases=1
+A74184 xor edx,edx
+A741C1 xor edx,edx
+RVA A74F00 nearest=System.Void WuLin.BattleControl::OnBattleActiveActorReady(System.Object[])
+A74FBB lea rcx,[3646F68h] ; literal "\u6218\u6597\u5931\u63A7"
+A74FC7 lea rcx,[361DBA0h] ; literal "AutoBattle_NoEnemy"
+A7504F xor edx,edx
+A75051 call 00000000003C5BF0h ; System.Boolean WuLin.GameCharacterInstance::get_IsBattleStun() aliases=1
+A7514B call 0000000000A18EF0h ; System.Collections.Generic.List`1<WuLin.BattleActor> WuLin.BattleManager::GetAllEnemies(WuLin.BattleActor, System.Boolean) aliases=1
+A7516A mov rax,[361DBA0h] ; literal "AutoBattle_NoEnemy"
+A75203 call 00000000006F8820h ; System.Void WuLin.GameEventManager::FireEvent(System.Object, System.Object) aliases=1
+A7523B xor edx,edx
+A7527C xor edx,edx
+A75281 call 00000000006413D0h ; System.Void WuLin.BattleUI::ForceChangeManualBattleStage() aliases=1
+A752E0 xor edx,edx
+A752E5 call 0000000000A7C3C0h ; System.Boolean WuLin.BattleControl::get_IsAutoBattle() aliases=1
+A75328 xor edx,edx
+A7532D call 0000000000A1DBC0h ; System.Boolean WuLin.BattleManager::IsCurrentAdditionActionType(WuLin.AdditionalActionType) aliases=1
+A753F1 mov rdx,[3646F68h] ; literal "\u6218\u6597\u5931\u63A7"
+A753FB call 000000000092C400h ; System.Int32 WuLin.BattleActor+BattleActorProp::GetInstanceProp(System.String) aliases=1
+A75438 mov edx,1
+A75440 call 0000000000A724C0h ; System.Void WuLin.BattleControl::ChangeState(WuLin.BattleControl+ActorControlState) aliases=1
+A75563 call 00000000006F8820h ; System.Void WuLin.GameEventManager::FireEvent(System.Object, System.Object) aliases=1
+A755F2 xor edx,edx
+A7560B call 0000000000DE1120h ; System.Void WuLin.CameraFollowTarget::SetCameraFollowTargetInBattle(UnityEngine.Transform) aliases=1
+A7570D xor edx,edx
+A7570F call 0000000000649300h ; System.Void WuLin.BattleView::ClearBattleSkillTileMarks() aliases=1
+A75716 mov dword ptr [rbx+24h],5
+A7573F xor edx,edx
+A75789 call 0000000000A787A0h ; System.Collections.IEnumerator WuLin.BattleControl::ReDrawUI(WuLin.StateMachine.ActiveActorStateMachineData, System.Boolean) aliases=1
+A757C7 xor edx,edx
+A758D7 xor edx,edx
+A758D9 call 0000000000649300h ; System.Void WuLin.BattleView::ClearBattleSkillTileMarks() aliases=1
+A758E0 mov dword ptr [rbx+24h],5
+A75909 xor edx,edx
+A75953 call 0000000000A787A0h ; System.Collections.IEnumerator WuLin.BattleControl::ReDrawUI(WuLin.StateMachine.ActiveActorStateMachineData, System.Boolean) aliases=1
+A75A01 call 0000000000A0FA30h ; System.Void WuLin.BattleManager::CastActionForActiveActor(WuLin.KungfuActionCastData) aliases=1
+RVA A76A40 nearest=System.Void WuLin.BattleControl::OnMoveButton()
+A76A43 mov edx,1
+A76A48 jmp near ptr 0000000000A724C0h ; System.Void WuLin.BattleControl::ChangeState(WuLin.BattleControl+ActorControlState) aliases=1

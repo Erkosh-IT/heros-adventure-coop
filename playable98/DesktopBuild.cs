@@ -1,0 +1,1 @@
+namespace HerosAdventureCoop; internal static class DesktopBuild { internal const string VerifierHash = "6794B11F77FAC14B4188317D6CC16AF5F41D01E5001CB66306D3DB3DB10E0AB6"; }

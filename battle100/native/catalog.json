@@ -1,0 +1,28 @@
+﻿{
+    "ArchiveSHA256":  "B70B85333A71D5F1174C5C6059DCE14D2A1E4E35348E075FBEFB8D8476884CBE",
+    "Entry":  "Assets\\GameRes\\json\\1\\BattleFieldData.txt",
+    "Fields":  2122,
+    "ControllableAuthoredAlliesWithPlayerCapacity":  0,
+    "Example":  {
+                    "uName":  "M10070-4-1帮韩红玉",
+                    "map":  "10070",
+                    "playerMembersMax":  "2",
+                    "playerForceMembers":  [
+                                               "欧阳晨",
+                                               "韩红玉"
+                                           ],
+                    "allies":  [
+
+                               ],
+                    "alliesControlable":  false,
+                    "enemies":  [
+                                    "萧元霸"
+                                ],
+                    "loots":  [
+
+                              ],
+                    "randomLoots":  [
+
+                                    ]
+                }
+}

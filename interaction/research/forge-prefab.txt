@@ -1,0 +1,5 @@
+﻿Map_1100/Building/DOOR_4_23_25 type=2/class=4,type=4/class=114,type=23/class=114
+Map_1100/Building/DOOR_4_23_25/View_Open type=2/class=4,type=5/class=114
+Map_1100/Building/DOOR_4_23_25/View_Open/4_1_C_0 type=2/class=4,type=1/class=212
+Map_1100/Building/DOOR_4_23_25/View type=2/class=4,type=5/class=114
+Map_1100/Building/DOOR_4_23_25/View/4_0_C_0 type=2/class=4,type=1/class=212

@@ -1,0 +1,123 @@
+﻿A75C80 sub rsp,88h
+A75C87 cmp byte ptr [36A5D2Bh],0
+A75C8E jne short 0000000000A75CEBh
+A75C90 lea rcx,[365E628h]
+A75C97 call 00000000003108F0h
+A75C9C lea rcx,[365E818h]
+A75CA3 call 00000000003108F0h
+A75CA8 lea rcx,[3642F80h]
+A75CAF call 00000000003108F0h
+A75CB4 lea rcx,[362C368h]
+A75CBB call 00000000003108F0h
+A75CC0 lea rcx,[3677A98h]
+A75CC7 call 00000000003108F0h
+A75CCC lea rcx,[3658530h]
+A75CD3 call 00000000003108F0h
+A75CD8 lea rcx,[3678610h]
+A75CD8 literal "\u9632\u5FA1"
+A75CDF call 00000000003108F0h
+A75CE4 mov byte ptr [36A5D2Bh],1
+A75CEB mov rcx,[3642F80h]
+A75CF2 test byte ptr [rcx+133h],2
+A75CF9 je short 0000000000A75D09h
+A75CFB cmp dword ptr [rcx+0E0h],0
+A75D02 jne short 0000000000A75D09h
+A75D04 call 0000000000290F80h
+A75D09 mov rcx,[365E628h]
+A75D10 mov [rsp+90h],rbx
+A75D18 mov [rsp+98h],rsi
+A75D20 mov [rsp+80h],rdi
+A75D28 call 00000000004E8330h
+A75D28 -> !!0 BaseDataClass::GetGameData<K>() [4E8330; 1 symbol(s)]
+A75D2D test rax,rax
+A75D30 je near ptr 0000000000A75E9Dh
+A75D36 mov rdx,[3678610h]
+A75D36 literal "\u9632\u5FA1"
+A75D3D xor r8d,r8d
+A75D40 mov rcx,rax
+A75D43 call 00000000010F9DE0h
+A75D43 -> GameData.KungfuData GameData.KungfuDataScriptObject::GetData(System.String) [10F9DE0; 1 symbol(s)]
+A75D48 mov rcx,[365E818h]
+A75D4F mov rsi,rax
+A75D52 call 00000000004E8330h
+A75D52 -> !!0 BaseDataClass::GetGameData<K>() [4E8330; 1 symbol(s)]
+A75D57 test rax,rax
+A75D5A je near ptr 0000000000A75E9Dh
+A75D60 mov rdx,[3678610h]
+A75D60 literal "\u9632\u5FA1"
+A75D67 xor r8d,r8d
+A75D6A mov rcx,rax
+A75D6D call 00000000010FBA90h
+A75D6D -> GameData.KungfuLevelData GameData.KungfuLevelDataScriptObject::GetData(System.String) [10FBA90; 1 symbol(s)]
+A75D72 mov rcx,[362C368h]
+A75D79 mov rbx,rax
+A75D7C call 0000000000310A20h
+A75D81 xor r9d,r9d
+A75D84 mov r8,rbx
+A75D87 mov rdx,rsi
+A75D8A mov rcx,rax
+A75D8D mov rdi,rax
+A75D90 call 0000000000DF7CB0h
+A75D90 -> System.Void WuLin.KungfuInstance::.ctor(GameData.KungfuData, GameData.KungfuLevelData) [DF7CB0; 1 symbol(s)]
+A75D95 mov rcx,[3658530h]
+A75D9C test byte ptr [rcx+133h],2
+A75DA3 je short 0000000000A75DB3h
+A75DA5 cmp dword ptr [rcx+0E0h],0
+A75DAC jne short 0000000000A75DB3h
+A75DAE call 0000000000290F80h
+A75DB3 mov rcx,[3677A98h]
+A75DBA call 0000000001583BA0h
+A75DBA -> !0 MonoSingleton`1::get_Instance() [1583BA0; 1 symbol(s)]
+A75DBF test rax,rax
+A75DC2 je near ptr 0000000000A75E9Dh
+A75DC8 mov rdx,[rax+158h]
+A75DCF test rdx,rdx
+A75DD2 je near ptr 0000000000A75E9Dh
+A75DD8 test rdi,rdi
+A75DDB je near ptr 0000000000A75E9Dh
+A75DE1 mov rdx,[rdx+60h]
+A75DE5 xor r8d,r8d
+A75DE8 mov rcx,rdi
+A75DEB call 0000000000DF74E0h
+A75DEB -> System.Void WuLin.KungfuInstance::InitKungFu(WuLin.GameCharacterInstance) [DF74E0; 1 symbol(s)]
+A75DF0 mov rcx,[3677A98h]
+A75DF7 call 0000000001583BA0h
+A75DF7 -> !0 MonoSingleton`1::get_Instance() [1583BA0; 1 symbol(s)]
+A75DFC mov rcx,[3677A98h]
+A75E03 mov rbx,rax
+A75E06 xor eax,eax
+A75E08 mov [rsp+28h],rdi
+A75E0D xorps xmm0,xmm0
+A75E10 mov [rsp+20h],rax
+A75E15 mov [rsp+40h],rax
+A75E1A movdqu [rsp+30h],xmm0
+A75E20 call 0000000001583BA0h
+A75E20 -> !0 MonoSingleton`1::get_Instance() [1583BA0; 1 symbol(s)]
+A75E25 test rax,rax
+A75E28 je short 0000000000A75E9Dh
+A75E2A mov rax,[rax+158h]
+A75E31 test rax,rax
+A75E34 je short 0000000000A75E9Dh
+A75E36 movsd xmm0,qword ptr [rax+28h]
+A75E3B mov eax,[rax+30h]
+A75E3E movsd qword ptr [rsp+38h],xmm0
+A75E44 mov [rsp+40h],eax
+A75E48 test rbx,rbx
+A75E4B je short 0000000000A75E9Dh
+A75E4D movups xmm0,[rsp+20h]
+A75E52 xor r8d,r8d
+A75E55 lea rdx,[rsp+50h]
+A75E5A movups xmm1,[rsp+30h]
+A75E5F mov rcx,rbx
+A75E62 movaps [rsp+50h],xmm0
+A75E67 movsd xmm0,qword ptr [rsp+40h]
+A75E6D movsd qword ptr [rsp+70h],xmm0
+A75E73 movaps [rsp+60h],xmm1
+A75E78 call 0000000000A0FA30h
+A75E78 -> System.Void WuLin.BattleManager::CastActionForActiveActor(WuLin.KungfuActionCastData) [A0FA30; 1 symbol(s)]
+A75E7D mov rdi,[rsp+80h]
+A75E85 mov rsi,[rsp+98h]
+A75E8D mov rbx,[rsp+90h]
+A75E95 add rsp,88h
+A75E9C ret
+A75E9D call 0000000000310A60h

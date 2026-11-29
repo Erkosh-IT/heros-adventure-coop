@@ -1,0 +1,1257 @@
+RoleAniManager.Awake RVA=0xB91990 file=0xB90390 length=0x92
+00B91990  push rbx
+00B91992  sub rsp,20h
+00B91996  cmp byte ptr [36A6360h],0 ; memory RVA=0x36A6360
+00B9199D  mov rbx,rcx
+00B919A0  jne short 0000000000B919CDh
+00B919A2  lea rcx,[367F9D8h] ; memory RVA=0x367F9D8
+00B919A9  call 00000000003108F0h
+00B919AE  lea rcx,[3688D68h] ; memory RVA=0x3688D68
+00B919B5  call 00000000003108F0h
+00B919BA  lea rcx,[365C218h] ; memory RVA=0x365C218 ; literal="Idle"
+00B919C1  call 00000000003108F0h
+00B919C6  mov byte ptr [36A6360h],1 ; memory RVA=0x36A6360
+00B919CD  mov rdx,[367F9D8h] ; memory RVA=0x367F9D8
+00B919D4  mov rcx,rbx
+00B919D7  call 00000000004F1C00h ; !!0 UnityEngine.Component::GetComponent<T>()
+00B919DC  mov [rbx+58h],rax
+00B919E0  test rax,rax
+00B919E3  je short 0000000000B91A1Dh
+00B919E5  xor r8d,r8d
+00B919E8  mov dl,1
+00B919EA  mov rcx,rax
+00B919ED  call 0000000002A8D920h ; System.Void UnityEngine.Animator::set_keepAnimatorControllerStateOnDisable(System.Boolean)
+00B919F2  mov rdx,[3688D68h] ; memory RVA=0x3688D68
+00B919F9  mov rcx,rbx
+00B919FC  call 00000000004F1C00h ; !!0 UnityEngine.Component::GetComponent<T>()
+00B91A01  mov [rbx+60h],rax
+00B91A05  mov dword ptr [rbx+50h],3
+00B91A0C  mov rax,[365C218h] ; memory RVA=0x365C218 ; literal="Idle"
+00B91A13  mov [rbx+68h],rax
+00B91A17  add rsp,20h
+00B91A1B  pop rbx
+00B91A1C  ret
+00B91A1D  call 0000000000310A60h
+
+RoleAniManager.SetRoleName RVA=0xB92920 file=0xB91320 length=0x3EA
+00B92920  mov [rsp+8],rbx
+00B92925  mov [rsp+10h],rbp
+00B9292A  mov [rsp+18h],rsi
+00B9292F  mov [rsp+20h],rdi
+00B92934  push r14
+00B92936  sub rsp,30h
+00B9293A  cmp byte ptr [36A6364h],0 ; memory RVA=0x36A6364
+00B92941  movzx r14d,r8b
+00B92945  mov rbp,rdx
+00B92948  mov rsi,rcx
+00B9294B  jne short 0000000000B929CCh
+00B9294D  lea rcx,[3644B78h] ; memory RVA=0x3644B78
+00B92954  call 00000000003108F0h
+00B92959  lea rcx,[366EAD0h] ; memory RVA=0x366EAD0
+00B92960  call 00000000003108F0h
+00B92965  lea rcx,[361A128h] ; memory RVA=0x361A128
+00B9296C  call 00000000003108F0h
+00B92971  lea rcx,[36939F0h] ; memory RVA=0x36939F0
+00B92978  call 00000000003108F0h
+00B9297D  lea rcx,[362E6B0h] ; memory RVA=0x362E6B0
+00B92984  call 00000000003108F0h
+00B92989  lea rcx,[3626380h] ; memory RVA=0x3626380
+00B92990  call 00000000003108F0h
+00B92995  lea rcx,[3684980h] ; memory RVA=0x3684980
+00B9299C  call 00000000003108F0h
+00B929A1  lea rcx,[3669B50h] ; memory RVA=0x3669B50 ; literal="/"
+00B929A8  call 00000000003108F0h
+00B929AD  lea rcx,[364DF48h] ; memory RVA=0x364DF48 ; literal="OverrideCharacter/"
+00B929B4  call 00000000003108F0h
+00B929B9  lea rcx,[36687F0h] ; memory RVA=0x36687F0 ; literal=".overrideController"
+00B929C0  call 00000000003108F0h
+00B929C5  mov byte ptr [36A6364h],1 ; memory RVA=0x36A6364
+00B929CC  mov [rsi+88h],rbp
+00B929D3  lea rdi,[rsi+88h]
+00B929DA  test r14b,r14b
+00B929DD  je short 0000000000B92A5Eh
+00B929DF  mov rax,[3644B78h] ; memory RVA=0x3644B78
+00B929E6  test byte ptr [rax+133h],2
+00B929ED  je short 0000000000B92A07h
+00B929EF  cmp dword ptr [rax+0E0h],0
+00B929F6  jne short 0000000000B92A07h
+00B929F8  mov rcx,rax
+00B929FB  call 0000000000290F80h
+00B92A00  mov rax,[3644B78h] ; memory RVA=0x3644B78
+00B92A07  cmp byte ptr [36A3E57h],0 ; memory RVA=0x36A3E57
+00B92A0E  jne short 0000000000B92A2Ah
+00B92A10  lea rcx,[3644B78h] ; memory RVA=0x3644B78
+00B92A17  call 00000000003108F0h
+00B92A1C  mov rax,[3644B78h] ; memory RVA=0x3644B78
+00B92A23  mov byte ptr [36A3E57h],1 ; memory RVA=0x36A3E57
+00B92A2A  test byte ptr [rax+133h],2
+00B92A31  je short 0000000000B92A4Bh
+00B92A33  cmp dword ptr [rax+0E0h],0
+00B92A3A  jne short 0000000000B92A4Bh
+00B92A3C  mov rcx,rax
+00B92A3F  call 0000000000290F80h
+00B92A44  mov rax,[3644B78h] ; memory RVA=0x3644B78
+00B92A4B  mov rax,[rax+0B8h]
+00B92A52  cmp byte ptr [rax],0
+00B92A55  jne short 0000000000B92AC5h
+00B92A57  lea rdi,[rsi+88h]
+00B92A5E  mov rax,[3684980h] ; memory RVA=0x3684980
+00B92A65  xor r8d,r8d
+00B92A68  mov rcx,[rsi+88h]
+00B92A6F  mov rdx,[rax+0B8h]
+00B92A76  mov rdx,[rdx]
+00B92A79  call 000000000230F850h ; System.Boolean System.String::op_Inequality(System.String, System.String)
+00B92A7E  test al,al
+00B92A80  jne short 0000000000B92ACBh
+00B92A82  mov rcx,[366EAD0h] ; memory RVA=0x366EAD0
+00B92A89  test byte ptr [rcx+133h],2
+00B92A90  je short 0000000000B92AA0h
+00B92A92  cmp dword ptr [rcx+0E0h],0
+00B92A99  jne short 0000000000B92AA0h
+00B92A9B  call 0000000000290F80h
+00B92AA0  xor edx,edx
+00B92AA2  mov rcx,rbp
+00B92AA5  call 00000000013D0DE0h ; System.Void UnityEngine.Debug::LogError(System.Object)
+00B92AAA  mov rbx,[rsp+40h]
+00B92AAF  mov rbp,[rsp+48h]
+00B92AB4  mov rsi,[rsp+50h]
+00B92AB9  mov rdi,[rsp+58h]
+00B92ABE  add rsp,30h
+00B92AC2  pop r14
+00B92AC4  ret
+00B92AC5  mov byte ptr [rsi+21h],1
+00B92AC9  jmp short 0000000000B92AAAh
+00B92ACB  mov rcx,[3626380h] ; memory RVA=0x3626380
+00B92AD2  mov edx,5
+00B92AD7  call 00000000003104F0h
+00B92ADC  mov rbx,rax
+00B92ADF  test rax,rax
+00B92AE2  je 0000000000B92C65h
+00B92AE8  mov rax,[364DF48h] ; memory RVA=0x364DF48 ; literal="OverrideCharacter/"
+00B92AEF  test rax,rax
+00B92AF2  je short 0000000000B92B13h
+00B92AF4  mov rdx,[rbx]
+00B92AF7  mov rcx,rax
+00B92AFA  mov rdx,[rdx+40h]
+00B92AFE  call 0000000000310490h
+00B92B03  test rax,rax
+00B92B06  je 0000000000B92C6Bh
+00B92B0C  mov rax,[364DF48h] ; memory RVA=0x364DF48 ; literal="OverrideCharacter/"
+00B92B13  cmp dword ptr [rbx+18h],0
+00B92B17  jbe 0000000000B92C7Bh
+00B92B1D  mov [rbx+20h],rax
+00B92B21  mov rdi,[rdi]
+00B92B24  test rdi,rdi
+00B92B27  je short 0000000000B92B41h
+00B92B29  mov rdx,[rbx]
+00B92B2C  mov rcx,rdi
+00B92B2F  mov rdx,[rdx+40h]
+00B92B33  call 0000000000310490h
+00B92B38  test rax,rax
+00B92B3B  je 0000000000B92C8Bh
+00B92B41  cmp dword ptr [rbx+18h],1
+00B92B45  jbe 0000000000B92C9Bh
+00B92B4B  mov [rbx+28h],rdi
+00B92B4F  mov rax,[3669B50h] ; memory RVA=0x3669B50 ; literal="/"
+00B92B56  test rax,rax
+00B92B59  je short 0000000000B92B7Ah
+00B92B5B  mov rdx,[rbx]
+00B92B5E  mov rcx,rax
+00B92B61  mov rdx,[rdx+40h]
+00B92B65  call 0000000000310490h
+00B92B6A  test rax,rax
+00B92B6D  je 0000000000B92CABh
+00B92B73  mov rax,[3669B50h] ; memory RVA=0x3669B50 ; literal="/"
+00B92B7A  cmp dword ptr [rbx+18h],2
+00B92B7E  jbe 0000000000B92CBBh
+00B92B84  mov [rbx+30h],rax
+00B92B88  mov rdi,[rsi+88h]
+00B92B8F  test rdi,rdi
+00B92B92  je short 0000000000B92BACh
+00B92B94  mov rdx,[rbx]
+00B92B97  mov rcx,rdi
+00B92B9A  mov rdx,[rdx+40h]
+00B92B9E  call 0000000000310490h
+00B92BA3  test rax,rax
+00B92BA6  je 0000000000B92CCBh
+00B92BAC  cmp dword ptr [rbx+18h],3
+00B92BB0  jbe 0000000000B92CDBh
+00B92BB6  mov [rbx+38h],rdi
+00B92BBA  mov rax,[36687F0h] ; memory RVA=0x36687F0 ; literal=".overrideController"
+00B92BC1  test rax,rax
+00B92BC4  je short 0000000000B92BE5h
+00B92BC6  mov rdx,[rbx]
+00B92BC9  mov rcx,rax
+00B92BCC  mov rdx,[rdx+40h]
+00B92BD0  call 0000000000310490h
+00B92BD5  test rax,rax
+00B92BD8  je 0000000000B92CEBh
+00B92BDE  mov rax,[36687F0h] ; memory RVA=0x36687F0 ; literal=".overrideController"
+00B92BE5  cmp dword ptr [rbx+18h],4
+00B92BE9  jbe 0000000000B92CFBh
+00B92BEF  xor edx,edx
+00B92BF1  mov [rbx+40h],rax
+00B92BF5  mov rcx,rbx
+00B92BF8  call 0000000002306A00h ; System.String System.String::Concat(System.String[])
+00B92BFD  mov rcx,[36939F0h] ; memory RVA=0x36939F0
+00B92C04  mov rbx,rax
+00B92C07  test byte ptr [rcx+133h],2
+00B92C0E  je short 0000000000B92C1Eh
+00B92C10  cmp dword ptr [rcx+0E0h],0
+00B92C17  jne short 0000000000B92C1Eh
+00B92C19  call 0000000000290F80h
+00B92C1E  mov rcx,[361A128h] ; memory RVA=0x361A128
+00B92C25  call 0000000000B20A00h ; !0 WuLin.GameFrameworks.GTSingleton`1::get_Instance()
+00B92C2A  test rax,rax
+00B92C2D  je short 0000000000B92C65h
+00B92C2F  mov rcx,[362E6B0h] ; memory RVA=0x362E6B0
+00B92C36  xor r9d,r9d
+00B92C39  mov [rsp+20h],rcx
+00B92C3E  xor r8d,r8d
+00B92C41  mov rcx,rax
+00B92C44  mov rdx,rbx
+00B92C47  call 00000000011E7C60h ; !!0 WuLin.GameFrameworks.ResourceManager::GetAsset<T>(System.String, System.Boolean, System.Boolean)
+00B92C4C  mov rcx,[rsi+58h]
+00B92C50  test rcx,rcx
+00B92C53  je short 0000000000B92C65h
+00B92C55  xor r8d,r8d
+00B92C58  mov rdx,rax
+00B92C5B  call 0000000002A8DBF0h ; System.Void UnityEngine.Animator::set_runtimeAnimatorController(UnityEngine.RuntimeAnimatorController)
+00B92C60  jmp 0000000000B92AAAh
+00B92C65  call 0000000000310A60h
+00B92C6A  int3
+00B92C6B  call 0000000000310660h
+00B92C70  mov rcx,rax
+00B92C73  xor edx,edx
+00B92C75  call 0000000000310A30h
+00B92C7A  int3
+00B92C7B  call 0000000000310690h
+00B92C80  mov rcx,rax
+00B92C83  xor edx,edx
+00B92C85  call 0000000000310A30h
+00B92C8A  int3
+00B92C8B  call 0000000000310660h
+00B92C90  mov rcx,rax
+00B92C93  xor edx,edx
+00B92C95  call 0000000000310A30h
+00B92C9A  int3
+00B92C9B  call 0000000000310690h
+00B92CA0  mov rcx,rax
+00B92CA3  xor edx,edx
+00B92CA5  call 0000000000310A30h
+00B92CAA  int3
+00B92CAB  call 0000000000310660h
+00B92CB0  mov rcx,rax
+00B92CB3  xor edx,edx
+00B92CB5  call 0000000000310A30h
+00B92CBA  int3
+00B92CBB  call 0000000000310690h
+00B92CC0  mov rcx,rax
+00B92CC3  xor edx,edx
+00B92CC5  call 0000000000310A30h
+00B92CCA  int3
+00B92CCB  call 0000000000310660h
+00B92CD0  mov rcx,rax
+00B92CD3  xor edx,edx
+00B92CD5  call 0000000000310A30h
+00B92CDA  int3
+00B92CDB  call 0000000000310690h
+00B92CE0  mov rcx,rax
+00B92CE3  xor edx,edx
+00B92CE5  call 0000000000310A30h
+00B92CEA  int3
+00B92CEB  call 0000000000310660h
+00B92CF0  mov rcx,rax
+00B92CF3  xor edx,edx
+00B92CF5  call 0000000000310A30h
+00B92CFA  int3
+00B92CFB  call 0000000000310690h
+00B92D00  mov rcx,rax
+00B92D03  xor edx,edx
+00B92D05  call 0000000000310A30h
+
+RoleAniManager.PlayClip RVA=0xB921C0 file=0xB90BC0 length=0xE4
+00B921C0  mov [rsp+8],rbx
+00B921C5  mov [rsp+10h],rsi
+00B921CA  push rdi
+00B921CB  sub rsp,20h
+00B921CF  cmp byte ptr [36A6365h],0 ; memory RVA=0x36A6365
+00B921D6  mov ebx,r8d
+00B921D9  mov rsi,rdx
+00B921DC  mov rdi,rcx
+00B921DF  jne short 0000000000B9220Ch
+00B921E1  lea rcx,[3684980h] ; memory RVA=0x3684980
+00B921E8  call 00000000003108F0h
+00B921ED  lea rcx,[3610BB0h] ; memory RVA=0x3610BB0 ; literal="Z"
+00B921F4  call 00000000003108F0h
+00B921F9  lea rcx,[361F970h] ; memory RVA=0x361F970 ; literal="B"
+00B92200  call 00000000003108F0h
+00B92205  mov byte ptr [36A6365h],1 ; memory RVA=0x36A6365
+00B9220C  test ebx,ebx
+00B9220E  je short 0000000000B92253h
+00B92210  sub ebx,1
+00B92213  je short 0000000000B92231h
+00B92215  sub ebx,1
+00B92218  je short 0000000000B92228h
+00B9221A  cmp ebx,1
+00B9221D  jne short 0000000000B9228Fh
+00B9221F  mov rcx,[361F970h] ; memory RVA=0x361F970 ; literal="B"
+00B92226  jmp short 0000000000B92238h
+00B92228  mov rcx,[3610BB0h] ; memory RVA=0x3610BB0 ; literal="Z"
+00B9222F  jmp short 0000000000B9225Ah
+00B92231  mov rcx,[3610BB0h] ; memory RVA=0x3610BB0 ; literal="Z"
+00B92238  mov rdx,rsi
+00B9223B  xor r8d,r8d
+00B9223E  call 0000000002306210h ; System.String System.String::Concat(System.String, System.String)
+00B92243  mov rcx,[rdi+60h]
+00B92247  mov rbx,rax
+00B9224A  test rcx,rcx
+00B9224D  je short 0000000000B9229Fh
+00B9224F  xor dl,dl
+00B92251  jmp short 0000000000B92273h
+00B92253  mov rcx,[361F970h] ; memory RVA=0x361F970 ; literal="B"
+00B9225A  xor r8d,r8d
+00B9225D  mov rdx,rsi
+00B92260  call 0000000002306210h ; System.String System.String::Concat(System.String, System.String)
+00B92265  mov rcx,[rdi+60h]
+00B92269  mov rbx,rax
+00B9226C  test rcx,rcx
+00B9226F  je short 0000000000B9229Fh
+00B92271  mov dl,1
+00B92273  xor r8d,r8d
+00B92276  call 0000000001408CC0h ; System.Void UnityEngine.SpriteRenderer::set_flipX(System.Boolean)
+00B9227B  mov rcx,[rdi+58h]
+00B9227F  test rcx,rcx
+00B92282  je short 0000000000B9229Fh
+00B92284  xor r8d,r8d
+00B92287  mov rdx,rbx
+00B9228A  call 0000000002A8B1B0h ; System.Void UnityEngine.Animator::Play(System.String)
+00B9228F  mov rbx,[rsp+30h]
+00B92294  mov rsi,[rsp+38h]
+00B92299  add rsp,20h
+00B9229D  pop rdi
+00B9229E  ret
+00B9229F  call 0000000000310A60h
+
+RoleAniManager.ToTurn RVA=0xB92E60 file=0xB91860 length=0x392
+00B92E60  mov [rsp+10h],rsi
+00B92E65  push rdi
+00B92E66  sub rsp,70h
+00B92E6A  cmp byte ptr [36A6366h],0 ; memory RVA=0x36A6366
+00B92E71  mov esi,edx
+00B92E73  mov rdi,rcx
+00B92E76  jne short 0000000000B92EF7h
+00B92E78  lea rcx,[3669C20h] ; memory RVA=0x3669C20
+00B92E7F  call 00000000003108F0h
+00B92E84  lea rcx,[3619698h] ; memory RVA=0x3619698
+00B92E8B  call 00000000003108F0h
+00B92E90  lea rcx,[3693540h] ; memory RVA=0x3693540
+00B92E97  call 00000000003108F0h
+00B92E9C  lea rcx,[35FE458h] ; memory RVA=0x35FE458
+00B92EA3  call 00000000003108F0h
+00B92EA8  lea rcx,[3680710h] ; memory RVA=0x3680710
+00B92EAF  call 00000000003108F0h
+00B92EB4  lea rcx,[365C038h] ; memory RVA=0x365C038
+00B92EBB  call 00000000003108F0h
+00B92EC0  lea rcx,[3610BB0h] ; memory RVA=0x3610BB0 ; literal="Z"
+00B92EC7  call 00000000003108F0h
+00B92ECC  lea rcx,[3617258h] ; memory RVA=0x3617258 ; literal="Attack"
+00B92ED3  call 00000000003108F0h
+00B92ED8  lea rcx,[361F970h] ; memory RVA=0x361F970 ; literal="B"
+00B92EDF  call 00000000003108F0h
+00B92EE4  lea rcx,[365C218h] ; memory RVA=0x365C218 ; literal="Idle"
+00B92EEB  call 00000000003108F0h
+00B92EF0  mov byte ptr [36A6366h],1 ; memory RVA=0x36A6366
+00B92EF7  mov rdx,[rdi+58h]
+00B92EFB  xor eax,eax
+00B92EFD  mov [rsp+80h],rbx
+00B92F05  xorps xmm0,xmm0
+00B92F08  mov [rsp+40h],eax
+00B92F0C  movups [rsp+20h],xmm0
+00B92F11  movups [rsp+30h],xmm0
+00B92F16  test rdx,rdx
+00B92F19  je 0000000000B931EDh
+00B92F1F  xor r9d,r9d
+00B92F22  lea rcx,[rsp+48h]
+00B92F27  xor r8d,r8d
+00B92F2A  call 0000000002A89A80h ; UnityEngine.AnimatorStateInfo UnityEngine.Animator::GetCurrentAnimatorStateInfo(System.Int32)
+00B92F2F  movups xmm0,[rax]
+00B92F32  movups [rsp+20h],xmm0
+00B92F37  movups xmm1,[rax+10h]
+00B92F3B  movups [rsp+30h],xmm1
+00B92F40  mov eax,[rax+20h]
+00B92F43  mov [rsp+40h],eax
+00B92F47  cmp esi,8
+00B92F4A  je 0000000000B931D7h
+00B92F50  mov rax,[rdi+18h]
+00B92F54  test rax,rax
+00B92F57  je 0000000000B931EDh
+00B92F5D  cmp dword ptr [rax+0F8h],1
+00B92F64  je 0000000000B92FF9h
+00B92F6A  mov ecx,esi
+00B92F6C  test esi,esi
+00B92F6E  je short 0000000000B92FD4h
+00B92F70  sub ecx,1
+00B92F73  je short 0000000000B92FB4h
+00B92F75  sub ecx,1
+00B92F78  je short 0000000000B92F94h
+00B92F7A  cmp ecx,1
+00B92F7D  jne 0000000000B931D7h
+00B92F83  mov rcx,[rdi+60h]
+00B92F87  test rcx,rcx
+00B92F8A  je 0000000000B931EDh
+00B92F90  xor edx,edx
+00B92F92  jmp short 0000000000B92FE3h
+00B92F94  mov rcx,[rdi+60h]
+00B92F98  test rcx,rcx
+00B92F9B  je 0000000000B931EDh
+00B92FA1  xor r8d,r8d
+00B92FA4  mov dl,1
+00B92FA6  call 0000000001408CC0h ; System.Void UnityEngine.SpriteRenderer::set_flipX(System.Boolean)
+00B92FAB  mov rax,[3610BB0h] ; memory RVA=0x3610BB0 ; literal="Z"
+00B92FB2  jmp short 0000000000B92FF2h
+00B92FB4  mov rcx,[rdi+60h]
+00B92FB8  test rcx,rcx
+00B92FBB  je 0000000000B931EDh
+00B92FC1  xor r8d,r8d
+00B92FC4  xor edx,edx
+00B92FC6  call 0000000001408CC0h ; System.Void UnityEngine.SpriteRenderer::set_flipX(System.Boolean)
+00B92FCB  mov rax,[3610BB0h] ; memory RVA=0x3610BB0 ; literal="Z"
+00B92FD2  jmp short 0000000000B92FF2h
+00B92FD4  mov rcx,[rdi+60h]
+00B92FD8  test rcx,rcx
+00B92FDB  je 0000000000B931EDh
+00B92FE1  mov dl,1
+00B92FE3  xor r8d,r8d
+00B92FE6  call 0000000001408CC0h ; System.Void UnityEngine.SpriteRenderer::set_flipX(System.Boolean)
+00B92FEB  mov rax,[361F970h] ; memory RVA=0x361F970 ; literal="B"
+00B92FF2  mov [rdi+90h],rax
+00B92FF9  mov [rdi+50h],esi
+00B92FFC  mov rcx,[365C038h] ; memory RVA=0x365C038
+00B93003  test byte ptr [rcx+133h],2
+00B9300A  je short 0000000000B9301Ah
+00B9300C  cmp dword ptr [rcx+0E0h],0
+00B93013  jne short 0000000000B9301Ah
+00B93015  call 0000000000290F80h
+00B9301A  mov rcx,[3680710h] ; memory RVA=0x3680710
+00B93021  call 0000000001583BA0h ; !0 MonoSingleton`1::get_Instance()
+00B93026  mov rcx,[rdi+18h]
+00B9302A  test rcx,rcx
+00B9302D  je 0000000000B931EDh
+00B93033  mov rdx,[rcx+18h]
+00B93037  test rdx,rdx
+00B9303A  je 0000000000B931EDh
+00B93040  test rax,rax
+00B93043  je 0000000000B931EDh
+00B93049  mov edx,[rdx+94h]
+00B9304F  xor r8d,r8d
+00B93052  mov rcx,rax
+00B93055  call 000000000044EE00h ; System.String WuLin.StoryManager::GetAnimationSaveData(System.Int32)
+00B9305A  xor edx,edx
+00B9305C  mov rcx,rax
+00B9305F  mov rbx,rax
+00B93062  call 000000000128C280h ; System.Boolean System.String::IsNullOrEmpty(System.String) | System.Boolean System.Net.ValidationHelper::IsBlankString(System.String)
+00B93067  lea rcx,[rsp+20h]
+00B9306C  test al,al
+00B9306E  je short 0000000000B930BBh
+00B93070  mov rdx,[rdi+0A0h]
+00B93077  xor r8d,r8d
+00B9307A  call 0000000002A88900h ; System.Boolean UnityEngine.AnimatorStateInfo::IsName(System.String)
+00B9307F  test al,al
+00B93081  jne short 0000000000B930B2h
+00B93083  mov rcx,[rdi+0A0h]
+00B9308A  test rcx,rcx
+00B9308D  je 0000000000B931EDh
+00B93093  mov rdx,[3617258h] ; memory RVA=0x3617258 ; literal="Attack"
+00B9309A  xor r8d,r8d
+00B9309D  call 0000000002306BF0h ; System.Boolean System.String::Contains(System.String)
+00B930A2  test al,al
+00B930A4  je short 0000000000B930B2h
+00B930A6  mov rdx,[365C218h] ; memory RVA=0x365C218 ; literal="Idle"
+00B930AD  xorps xmm2,xmm2
+00B930B0  jmp short 0000000000B930C8h
+00B930B2  mov rbx,[rdi+68h]
+00B930B6  lea rcx,[rsp+20h]
+00B930BB  xor edx,edx
+00B930BD  call 00000000013BD440h ; System.Single UnityEngine.AnimatorStateInfo::get_normalizedTime() | System.Single UnityEngine.Keyframe::get_outTangent() | System.Single UnityEngine.Plane::get_distance() | System.Single UnityEngine.Rect::get_height()
+00B930C2  movaps xmm2,xmm0
+00B930C5  mov rdx,rbx
+00B930C8  xor r9d,r9d
+00B930CB  mov rcx,rdi
+00B930CE  call 0000000000B91EF0h ; System.Void RoleAniManager::PlayAnimation(System.String, System.Single)
+00B930D3  mov rcx,[3693540h] ; memory RVA=0x3693540
+00B930DA  test byte ptr [rcx+133h],2
+00B930E1  je short 0000000000B930F1h
+00B930E3  cmp dword ptr [rcx+0E0h],0
+00B930EA  jne short 0000000000B930F1h
+00B930EC  call 0000000000290F80h
+00B930F1  mov rcx,[3619698h] ; memory RVA=0x3619698
+00B930F8  call 0000000000B20A00h ; !0 WuLin.GameFrameworks.GTSingleton`1::get_Instance()
+00B930FD  test rax,rax
+00B93100  je 0000000000B931EDh
+00B93106  mov rcx,[rax+20h]
+00B9310A  test rcx,rcx
+00B9310D  je 0000000000B931EDh
+00B93113  mov r8,[3669C20h] ; memory RVA=0x3669C20
+00B9311A  mov rdx,[rdi+18h]
+00B9311E  call 000000000159FDE0h
+00B93123  test al,al
+00B93125  je short 0000000000B93189h
+00B93127  mov rcx,[3693540h] ; memory RVA=0x3693540
+00B9312E  test byte ptr [rcx+133h],2
+00B93135  je short 0000000000B93145h
+00B93137  cmp dword ptr [rcx+0E0h],0
+00B9313E  jne short 0000000000B93145h
+00B93140  call 0000000000290F80h
+00B93145  mov rcx,[3619698h] ; memory RVA=0x3619698
+00B9314C  call 0000000000B20A00h ; !0 WuLin.GameFrameworks.GTSingleton`1::get_Instance()
+00B93151  test rax,rax
+00B93154  je 0000000000B931EDh
+00B9315A  mov rdx,[rdi+18h]
+00B9315E  xor r8d,r8d
+00B93161  mov rcx,rax
+00B93164  call 000000000077B1B0h ; System.Void NpcSightManager::ViewToTurn(WuLin.Role)
+00B93169  mov rcx,[3619698h] ; memory RVA=0x3619698
+00B93170  call 0000000000B20A00h ; !0 WuLin.GameFrameworks.GTSingleton`1::get_Instance()
+00B93175  test rax,rax
+00B93178  je short 0000000000B931EDh
+00B9317A  mov rdx,[rdi+18h]
+00B9317E  xor r8d,r8d
+00B93181  mov rcx,rax
+00B93184  call 000000000077B460h ; System.Void NpcSightManager::WhoIsSeen(WuLin.Role)
+00B93189  mov rax,[rdi+18h]
+00B9318D  mov [rdi+98h],esi
+00B93193  test rax,rax
+00B93196  je short 0000000000B931EDh
+00B93198  cmp byte ptr [rax+108h],0
+00B9319F  jne short 0000000000B931D7h
+00B931A1  mov rcx,[35FE458h] ; memory RVA=0x35FE458
+00B931A8  mov rbx,[rax+18h]
+00B931AC  test byte ptr [rcx+133h],2
+00B931B3  je short 0000000000B931C3h
+00B931B5  cmp dword ptr [rcx+0E0h],0
+00B931BC  jne short 0000000000B931C3h
+00B931BE  call 0000000000290F80h
+00B931C3  xor edx,edx
+00B931C5  mov ecx,esi
+00B931C7  call 000000000041DAC0h ; WuLin.TileDirection WuLin.GameUtil::EStageToTileDirection(RoleAniManager+EStage) | System.Int32 Pathfinding.GraphMask::op_Implicit(Pathfinding.GraphMask) | Pathfinding.GraphMask Pathfinding.GraphMask::op_Implicit(System.Int32) | Steamworks.HAuthTicket Steamworks.HAuthTicket::op_Explicit(System.UInt32)
+00B931CC  test rbx,rbx
+00B931CF  je short 0000000000B931EDh
+00B931D1  mov [rbx+1B0h],eax
+00B931D7  mov rbx,[rsp+80h]
+00B931DF  mov rsi,[rsp+88h]
+00B931E7  add rsp,70h
+00B931EB  pop rdi
+00B931EC  ret
+00B931ED  call 0000000000310A60h
+
+RoleAniManager.PlayAnimation RVA=0xB91EF0 file=0xB908F0 length=0x2C7
+00B91EF0  mov [rsp+8],rbx
+00B91EF5  push rdi
+00B91EF6  sub rsp,90h
+00B91EFD  cmp byte ptr [36A6369h],0 ; memory RVA=0x36A6369
+00B91F04  mov rdi,rdx
+00B91F07  movaps [rsp+80h],xmm7
+00B91F0F  mov rbx,rcx
+00B91F12  movaps xmm7,xmm2
+00B91F15  jne short 0000000000B91F66h
+00B91F17  lea rcx,[3680710h] ; memory RVA=0x3680710
+00B91F1E  call 00000000003108F0h
+00B91F23  lea rcx,[365C038h] ; memory RVA=0x365C038
+00B91F2A  call 00000000003108F0h
+00B91F2F  lea rcx,[3688AB0h] ; memory RVA=0x3688AB0 ; literal="Run"
+00B91F36  call 00000000003108F0h
+00B91F3B  lea rcx,[35FCB28h] ; memory RVA=0x35FCB28 ; literal="walkspeed"
+00B91F42  call 00000000003108F0h
+00B91F47  lea rcx,[35FFCD0h] ; memory RVA=0x35FFCD0 ; literal="Walk"
+00B91F4E  call 00000000003108F0h
+00B91F53  lea rcx,[365C218h] ; memory RVA=0x365C218 ; literal="Idle"
+00B91F5A  call 00000000003108F0h
+00B91F5F  mov byte ptr [36A6369h],1 ; memory RVA=0x36A6369
+00B91F66  xor eax,eax
+00B91F68  xorps xmm0,xmm0
+00B91F6B  mov [rsp+50h],eax
+00B91F6F  mov rax,[rbx+18h]
+00B91F73  movups [rsp+30h],xmm0
+00B91F78  movups [rsp+40h],xmm0
+00B91F7D  test rax,rax
+00B91F80  je 0000000000B921B2h
+00B91F86  cmp byte ptr [rax+169h],0
+00B91F8D  je short 0000000000B91FD5h
+00B91F8F  mov rdx,[365C218h] ; memory RVA=0x365C218 ; literal="Idle"
+00B91F96  xor r8d,r8d
+00B91F99  mov rcx,rdi
+00B91F9C  call 000000000230F850h ; System.Boolean System.String::op_Inequality(System.String, System.String)
+00B91FA1  test al,al
+00B91FA3  je short 0000000000B91FD5h
+00B91FA5  mov rdx,[35FFCD0h] ; memory RVA=0x35FFCD0 ; literal="Walk"
+00B91FAC  xor r8d,r8d
+00B91FAF  mov rcx,rdi
+00B91FB2  call 000000000230F850h ; System.Boolean System.String::op_Inequality(System.String, System.String)
+00B91FB7  test al,al
+00B91FB9  je short 0000000000B91FD5h
+00B91FBB  mov rdx,[3688AB0h] ; memory RVA=0x3688AB0 ; literal="Run"
+00B91FC2  xor r8d,r8d
+00B91FC5  mov rcx,rdi
+00B91FC8  call 000000000230F850h ; System.Boolean System.String::op_Inequality(System.String, System.String)
+00B91FCD  test al,al
+00B91FCF  jne 0000000000B92199h
+00B91FD5  mov rcx,[365C038h] ; memory RVA=0x365C038
+00B91FDC  test byte ptr [rcx+133h],2
+00B91FE3  je short 0000000000B91FF3h
+00B91FE5  cmp dword ptr [rcx+0E0h],0
+00B91FEC  jne short 0000000000B91FF3h
+00B91FEE  call 0000000000290F80h
+00B91FF3  mov rcx,[3680710h] ; memory RVA=0x3680710
+00B91FFA  call 0000000001583BA0h ; !0 MonoSingleton`1::get_Instance()
+00B91FFF  mov rcx,[rbx+18h]
+00B92003  test rcx,rcx
+00B92006  je 0000000000B921B2h
+00B9200C  mov rdx,[rcx+18h]
+00B92010  test rdx,rdx
+00B92013  je 0000000000B921B2h
+00B92019  test rax,rax
+00B9201C  je 0000000000B921B2h
+00B92022  mov edx,[rdx+94h]
+00B92028  xor r9d,r9d
+00B9202B  mov r8,rdi
+00B9202E  mov qword ptr [rsp+20h],0
+00B92037  mov rcx,rax
+00B9203A  call 00000000004595E0h ; System.Void WuLin.StoryManager::TryUpdateSaveAnimation(System.Int32, System.String, System.Boolean)
+00B9203F  xor edx,edx
+00B92041  mov rcx,rdi
+00B92044  call 000000000128C280h ; System.Boolean System.String::IsNullOrEmpty(System.String) | System.Boolean System.Net.ValidationHelper::IsBlankString(System.String)
+00B92049  test al,al
+00B9204B  cmovne rdi,[365C218h] ; memory RVA=0x365C218 ; literal="Idle"
+00B92053  mov rcx,[rbx+90h]
+00B9205A  xor r8d,r8d
+00B9205D  mov rdx,rdi
+00B92060  mov [rbx+68h],rdi
+00B92064  call 0000000002306210h ; System.String System.String::Concat(System.String, System.String)
+00B92069  mov rdx,[35FFCD0h] ; memory RVA=0x35FFCD0 ; literal="Walk"
+00B92070  xor r8d,r8d
+00B92073  mov rcx,[rbx+68h]
+00B92077  mov rdi,rax
+00B9207A  call 00000000023088D0h ; System.Boolean System.String::Equals(System.String, System.String) | System.Boolean System.String::op_Equality(System.String, System.String)
+00B9207F  test al,al
+00B92081  jne short 0000000000B9209Ah
+00B92083  mov rdx,[3688AB0h] ; memory RVA=0x3688AB0 ; literal="Run"
+00B9208A  xor r8d,r8d
+00B9208D  mov rcx,[rbx+68h]
+00B92091  call 00000000023088D0h ; System.Boolean System.String::Equals(System.String, System.String) | System.Boolean System.String::op_Equality(System.String, System.String)
+00B92096  test al,al
+00B92098  je short 0000000000B920D7h
+00B9209A  mov rax,[rbx+18h]
+00B9209E  test rax,rax
+00B920A1  je 0000000000B921B2h
+00B920A7  mov rcx,[rbx+58h]
+00B920AB  test rcx,rcx
+00B920AE  je 0000000000B921B2h
+00B920B4  movsd xmm2,[rax+0D8h]
+00B920BC  xor r9d,r9d
+00B920BF  mov rdx,[35FCB28h] ; memory RVA=0x35FCB28 ; literal="walkspeed"
+00B920C6  cvtpd2ps xmm2,xmm2
+00B920CA  mulss xmm2,[rax+0E0h]
+00B920D2  call 0000000002A8B6A0h ; System.Void UnityEngine.Animator::SetFloat(System.String, System.Single) | System.Void UnityEngine.Animator::SetFloatString(System.String, System.Single)
+00B920D7  mov rdx,[rbx+58h]
+00B920DB  test rdx,rdx
+00B920DE  je 0000000000B921B2h
+00B920E4  xor r9d,r9d
+00B920E7  lea rcx,[rsp+58h]
+00B920EC  xor r8d,r8d
+00B920EF  call 0000000002A89A80h ; UnityEngine.AnimatorStateInfo UnityEngine.Animator::GetCurrentAnimatorStateInfo(System.Int32)
+00B920F4  xor r8d,r8d
+00B920F7  lea rcx,[rsp+30h]
+00B920FC  mov rdx,rdi
+00B920FF  movups xmm0,[rax]
+00B92102  movups [rsp+30h],xmm0
+00B92107  movups xmm1,[rax+10h]
+00B9210B  movups [rsp+40h],xmm1
+00B92110  mov eax,[rax+20h]
+00B92113  mov [rsp+50h],eax
+00B92117  call 0000000002A88900h ; System.Boolean UnityEngine.AnimatorStateInfo::IsName(System.String)
+00B9211C  test al,al
+00B9211E  je short 0000000000B92136h
+00B92120  mov rcx,[rbx+0A0h]
+00B92127  xor r8d,r8d
+00B9212A  mov rdx,rdi
+00B9212D  call 00000000023088D0h ; System.Boolean System.String::Equals(System.String, System.String) | System.Boolean System.String::op_Equality(System.String, System.String)
+00B92132  test al,al
+00B92134  jne short 0000000000B92199h
+00B92136  mov rcx,[rbx+58h]
+00B9213A  mov [rbx+0A0h],rdi
+00B92141  test rcx,rcx
+00B92144  je short 0000000000B921B2h
+00B92146  movss xmm3,[2C4E5B4h] ; memory RVA=0x2C4E5B4
+00B9214E  mov r8d,0FFFFFFFFh
+00B92154  mov rdx,rdi
+00B92157  mov qword ptr [rsp+20h],0
+00B92160  call 0000000002A8B060h ; System.Void UnityEngine.Animator::Play(System.String, System.Int32, System.Single)
+00B92165  mov rcx,[rbx+58h]
+00B92169  test rcx,rcx
+00B9216C  je short 0000000000B921B2h
+00B9216E  movaps xmm1,xmm7
+00B92171  xor r8d,r8d
+00B92174  addss xmm1,[2BE155Ch] ; memory RVA=0x2BE155C
+00B9217C  call 0000000002A8C340h ; System.Void UnityEngine.Animator::Update(System.Single)
+00B92181  xor ecx,ecx
+00B92183  call 0000000002155670h ; System.Single UnityEngine.Time::get_time()
+00B92188  addss xmm0,[2BE155Ch] ; memory RVA=0x2BE155C
+00B92190  addss xmm0,xmm7
+00B92194  movss [rbx+70h],xmm0
+00B92199  mov rbx,[rsp+0A0h]
+00B921A1  movaps xmm7,[rsp+80h]
+00B921A9  add rsp,90h
+00B921B0  pop rdi
+00B921B1  ret
+00B921B2  call 0000000000310A60h
+
+WuLin.Role.Awake RVA=0xB94790 file=0xB93190 length=0x249
+00B94790  push rbx
+00B94792  sub rsp,30h
+00B94796  cmp byte ptr [36A632Dh],0 ; memory RVA=0x36A632D
+00B9479D  mov rbx,rcx
+00B947A0  jne 0000000000B94831h
+00B947A6  lea rcx,[367F9D8h] ; memory RVA=0x367F9D8
+00B947AD  call 00000000003108F0h
+00B947B2  lea rcx,[36876F0h] ; memory RVA=0x36876F0
+00B947B9  call 00000000003108F0h
+00B947BE  lea rcx,[3688D68h] ; memory RVA=0x3688D68
+00B947C5  call 00000000003108F0h
+00B947CA  lea rcx,[35FD4E0h] ; memory RVA=0x35FD4E0
+00B947D1  call 00000000003108F0h
+00B947D6  lea rcx,[367A060h] ; memory RVA=0x367A060
+00B947DD  call 00000000003108F0h
+00B947E2  lea rcx,[36594B0h] ; memory RVA=0x36594B0
+00B947E9  call 00000000003108F0h
+00B947EE  lea rcx,[36372C0h] ; memory RVA=0x36372C0
+00B947F5  call 00000000003108F0h
+00B947FA  lea rcx,[35FFA68h] ; memory RVA=0x35FFA68
+00B94801  call 00000000003108F0h
+00B94806  lea rcx,[360A1B8h] ; memory RVA=0x360A1B8
+00B9480D  call 00000000003108F0h
+00B94812  lea rcx,[36742E0h] ; memory RVA=0x36742E0 ; literal="speed"
+00B94819  call 00000000003108F0h
+00B9481E  lea rcx,[36748B0h] ; memory RVA=0x36748B0 ; literal="sprite"
+00B94825  call 00000000003108F0h
+00B9482A  mov byte ptr [36A632Dh],1 ; memory RVA=0x36A632D
+00B94831  mov [rsp+48h],rbp
+00B94836  xor edx,edx
+00B94838  mov [rsp+50h],rsi
+00B9483D  mov rcx,rbx
+00B94840  mov [rsp+58h],rdi
+00B94845  mov byte ptr [rbx+0FCh],0
+00B9484C  call 00000000013CCDD0h ; UnityEngine.Transform UnityEngine.Component::get_transform()
+00B94851  test rax,rax
+00B94854  je 0000000000B949D4h
+00B9485A  mov rdx,[36748B0h] ; memory RVA=0x36748B0 ; literal="sprite"
+00B94861  xor r8d,r8d
+00B94864  mov rcx,rax
+00B94867  call 0000000002156690h ; UnityEngine.Transform UnityEngine.Transform::Find(System.String) | UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+00B9486C  test rax,rax
+00B9486F  je 0000000000B949D4h
+00B94875  mov rdx,[367F9D8h] ; memory RVA=0x367F9D8
+00B9487C  mov rcx,rax
+00B9487F  call 00000000004F1C00h ; !!0 UnityEngine.Component::GetComponent<T>()
+00B94884  xor edx,edx
+00B94886  mov [rbx+48h],rax
+00B9488A  mov rcx,rbx
+00B9488D  call 00000000013CCDD0h ; UnityEngine.Transform UnityEngine.Component::get_transform()
+00B94892  test rax,rax
+00B94895  je 0000000000B949D4h
+00B9489B  mov rdx,[36748B0h] ; memory RVA=0x36748B0 ; literal="sprite"
+00B948A2  xor r8d,r8d
+00B948A5  mov rcx,rax
+00B948A8  call 0000000002156690h ; UnityEngine.Transform UnityEngine.Transform::Find(System.String) | UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+00B948AD  test rax,rax
+00B948B0  je 0000000000B949D4h
+00B948B6  mov rdx,[3688D68h] ; memory RVA=0x3688D68
+00B948BD  mov rcx,rax
+00B948C0  call 00000000004F1C00h ; !!0 UnityEngine.Component::GetComponent<T>()
+00B948C5  xor edx,edx
+00B948C7  mov [rbx+50h],rax
+00B948CB  mov rcx,rbx
+00B948CE  call 00000000013CCDD0h ; UnityEngine.Transform UnityEngine.Component::get_transform()
+00B948D3  test rax,rax
+00B948D6  je 0000000000B949D4h
+00B948DC  mov rdx,[36748B0h] ; memory RVA=0x36748B0 ; literal="sprite"
+00B948E3  xor r8d,r8d
+00B948E6  mov rcx,rax
+00B948E9  call 0000000002156690h ; UnityEngine.Transform UnityEngine.Transform::Find(System.String) | UnityEngine.Transform UnityEngine.Transform::FindChild(System.String)
+00B948EE  test rax,rax
+00B948F1  je 0000000000B949D4h
+00B948F7  mov rdx,[36876F0h] ; memory RVA=0x36876F0
+00B948FE  mov rcx,rax
+00B94901  call 00000000004F1C00h ; !!0 UnityEngine.Component::GetComponent<T>()
+00B94906  movsd xmm2,[2C4E5A0h] ; memory RVA=0x2C4E5A0
+00B9490E  xor r9d,r9d
+00B94911  mov [rbx+40h],rax
+00B94915  mov rcx,rbx
+00B94918  mov qword ptr [rbx+120h],0
+00B94923  mov rdx,[36742E0h] ; memory RVA=0x36742E0 ; literal="speed"
+00B9492A  call 0000000000B9DFC0h ; System.Void WuLin.Role::UpdateSpeed(System.String, System.Double)
+00B9492F  mov rcx,[36594B0h] ; memory RVA=0x36594B0
+00B94936  test byte ptr [rcx+133h],2
+00B9493D  je short 0000000000B9494Dh
+00B9493F  cmp dword ptr [rcx+0E0h],0
+00B94946  jne short 0000000000B9494Dh
+00B94948  call 0000000000290F80h
+00B9494D  mov rcx,[367A060h] ; memory RVA=0x367A060
+00B94954  call 0000000001583BA0h ; !0 MonoSingleton`1::get_Instance()
+00B94959  mov rcx,[35FD4E0h] ; memory RVA=0x35FD4E0
+00B94960  lea rdx,[rsp+40h]
+00B94965  mov rdi,rax
+00B94968  mov dword ptr [rsp+40h],1F4h
+00B94970  call 0000000000291700h
+00B94975  mov rcx,[360A1B8h] ; memory RVA=0x360A1B8
+00B9497C  mov rbp,rax
+00B9497F  call 0000000000310A20h
+00B94984  mov r9,[35FFA68h] ; memory RVA=0x35FFA68
+00B9498B  mov rdx,rbx
+00B9498E  mov r8,[36372C0h] ; memory RVA=0x36372C0
+00B94995  mov rcx,rax
+00B94998  mov rsi,rax
+00B9499B  call 000000000049CD00h ; System.Void XLua.ObjectCheck::.ctor(System.Object, System.IntPtr) | System.Void XLua.ObjectCast::.ctor(System.Object, System.IntPtr) | System.Void XLua.LuaDLL.lua_CSFunction::.ctor(System.Object, System.IntPtr) | System.Void XLuaTest.IntParam::.ctor(System.Object, System.IntPtr)
+00B949A0  test rdi,rdi
+00B949A3  je short 0000000000B949D4h
+00B949A5  mov r9,rsi
+00B949A8  mov qword ptr [rsp+20h],0
+00B949B1  mov r8,rbx
+00B949B4  mov rdx,rbp
+00B949B7  mov rcx,rdi
+00B949BA  call 00000000006F8F00h ; System.Void WuLin.GameEventManager::RegisterEventListener(System.Object, System.Object, UnityEngine.Events.UnityAction`1<System.Object[]>)
+00B949BF  mov rdi,[rsp+58h]
+00B949C4  mov rsi,[rsp+50h]
+00B949C9  mov rbp,[rsp+48h]
+00B949CE  add rsp,30h
+00B949D2  pop rbx
+00B949D3  ret
+00B949D4  call 0000000000310A60h
+
+WuLin.Role.RoleToTurn RVA=0xB9BE40 file=0xB9A840 length=0x13E
+00B9BE40  mov [rsp+8],rbx
+00B9BE45  push rbp
+00B9BE46  mov rbp,rsp
+00B9BE49  sub rsp,50h
+00B9BE4D  mov eax,[rdx+8]
+00B9BE50  mov rbx,rcx
+00B9BE53  movsd xmm1,[r8]
+00B9BE58  movsd xmm4,[rdx]
+00B9BE5C  movaps xmm2,xmm1
+00B9BE5F  mov [rbp-28h],eax
+00B9BE62  mov eax,[r8+8]
+00B9BE66  mov [rbp-28h],eax
+00B9BE69  movsd [rbp-30h],xmm1
+00B9BE6E  lea rcx,[rbp-10h]
+00B9BE72  subss xmm1,xmm4
+00B9BE76  movsd [rbp-30h],xmm4
+00B9BE7B  movaps xmm0,xmm4
+00B9BE7E  shufps xmm0,xmm0,55h
+00B9BE82  movss [rbp-30h],xmm1
+00B9BE87  movaps xmm1,xmm2
+00B9BE8A  shufps xmm1,xmm1,55h
+00B9BE8E  subss xmm1,xmm0
+00B9BE92  movss [rbp-2Ch],xmm1
+00B9BE97  movss xmm1,[r8+8]
+00B9BE9D  xor r8d,r8d
+00B9BEA0  subss xmm1,[rdx+8]
+00B9BEA5  lea rdx,[rbp-30h]
+00B9BEA9  movss [rbp-28h],xmm1
+00B9BEAE  call 00000000021604D0h ; UnityEngine.Vector3 UnityEngine.Vector3::get_normalized()
+00B9BEB3  xorps xmm2,xmm2
+00B9BEB6  movsd xmm3,[rax]
+00B9BEBA  comiss xmm3,xmm2
+00B9BEBD  jb short 0000000000B9BF1Ah
+00B9BEBF  movaps xmm0,xmm3
+00B9BEC2  shufps xmm0,xmm0,55h
+00B9BEC6  comiss xmm0,xmm2
+00B9BEC9  ja short 0000000000B9BEFCh
+00B9BECB  movaps xmm0,xmm3
+00B9BECE  shufps xmm0,xmm0,55h
+00B9BED2  comiss xmm2,xmm0
+00B9BED5  jbe short 0000000000B9BF1Ah
+00B9BED7  mov rcx,[rbx+40h]
+00B9BEDB  test rcx,rcx
+00B9BEDE  je 0000000000B9BF79h
+00B9BEE4  xor r8d,r8d
+00B9BEE7  mov edx,1
+00B9BEEC  call 0000000000B92E60h ; System.Void RoleAniManager::ToTurn(RoleAniManager+EStage)
+00B9BEF1  mov rbx,[rsp+60h]
+00B9BEF6  add rsp,50h
+00B9BEFA  pop rbp
+00B9BEFB  ret
+00B9BEFC  mov rcx,[rbx+40h]
+00B9BF00  test rcx,rcx
+00B9BF03  je short 0000000000B9BF79h
+00B9BF05  xor r8d,r8d
+00B9BF08  xor edx,edx
+00B9BF0A  call 0000000000B92E60h ; System.Void RoleAniManager::ToTurn(RoleAniManager+EStage)
+00B9BF0F  mov rbx,[rsp+60h]
+00B9BF14  add rsp,50h
+00B9BF18  pop rbp
+00B9BF19  ret
+00B9BF1A  comiss xmm2,xmm3
+00B9BF1D  jbe short 0000000000B9BEF1h
+00B9BF1F  movaps xmm0,xmm3
+00B9BF22  shufps xmm0,xmm0,55h
+00B9BF26  comiss xmm0,xmm2
+00B9BF29  jae short 0000000000B9BF58h
+00B9BF2B  movaps xmm0,xmm3
+00B9BF2E  shufps xmm0,xmm0,55h
+00B9BF32  comiss xmm2,xmm0
+00B9BF35  jb short 0000000000B9BEF1h
+00B9BF37  mov rcx,[rbx+40h]
+00B9BF3B  test rcx,rcx
+00B9BF3E  je short 0000000000B9BF79h
+00B9BF40  xor r8d,r8d
+00B9BF43  mov edx,2
+00B9BF48  call 0000000000B92E60h ; System.Void RoleAniManager::ToTurn(RoleAniManager+EStage)
+00B9BF4D  mov rbx,[rsp+60h]
+00B9BF52  add rsp,50h
+00B9BF56  pop rbp
+00B9BF57  ret
+00B9BF58  mov rcx,[rbx+40h]
+00B9BF5C  test rcx,rcx
+00B9BF5F  je short 0000000000B9BF79h
+00B9BF61  xor r8d,r8d
+00B9BF64  mov edx,3
+00B9BF69  call 0000000000B92E60h ; System.Void RoleAniManager::ToTurn(RoleAniManager+EStage)
+00B9BF6E  mov rbx,[rsp+60h]
+00B9BF73  add rsp,50h
+00B9BF77  pop rbp
+00B9BF78  ret
+00B9BF79  call 0000000000310A60h
+
+WuLin.GameUtil.GetSpriteAnimList RVA=0x427300 file=0x425D00 length=0x624
+00427300  mov [rsp+10h],rbx
+00427305  mov [rsp+18h],rsi
+0042730A  mov [rsp+8],rcx
+0042730F  push rdi
+00427310  push r12
+00427312  push r13
+00427314  push r14
+00427316  push r15
+00427318  sub rsp,0A0h
+0042731F  mov rsi,rdx
+00427322  mov rdi,rcx
+00427325  cmp byte ptr [36A0EAEh],0 ; memory RVA=0x36A0EAE
+0042732C  jne 000000000042747Dh
+00427332  lea rcx,[366F248h] ; memory RVA=0x366F248
+00427339  call 00000000003108F0h
+0042733E  lea rcx,[369A520h] ; memory RVA=0x369A520
+00427345  call 00000000003108F0h
+0042734A  lea rcx,[366F340h] ; memory RVA=0x366F340
+00427351  call 00000000003108F0h
+00427356  lea rcx,[369AAC0h] ; memory RVA=0x369AAC0
+0042735D  call 00000000003108F0h
+00427362  lea rcx,[369ABB0h] ; memory RVA=0x369ABB0
+00427369  call 00000000003108F0h
+0042736E  lea rcx,[366F438h] ; memory RVA=0x366F438
+00427375  call 00000000003108F0h
+0042737A  lea rcx,[3665DC8h] ; memory RVA=0x3665DC8
+00427381  call 00000000003108F0h
+00427386  lea rcx,[35FC958h] ; memory RVA=0x35FC958
+0042738D  call 00000000003108F0h
+00427392  lea rcx,[3671BA8h] ; memory RVA=0x3671BA8
+00427399  call 00000000003108F0h
+0042739E  lea rcx,[3671CA0h] ; memory RVA=0x3671CA0
+004273A5  call 00000000003108F0h
+004273AA  lea rcx,[35FCA50h] ; memory RVA=0x35FCA50
+004273B1  call 00000000003108F0h
+004273B6  lea rcx,[3671D98h] ; memory RVA=0x3671D98
+004273BD  call 00000000003108F0h
+004273C2  lea rcx,[35FCB48h] ; memory RVA=0x35FCB48
+004273C9  call 00000000003108F0h
+004273CE  lea rcx,[361A128h] ; memory RVA=0x361A128
+004273D5  call 00000000003108F0h
+004273DA  lea rcx,[36939F0h] ; memory RVA=0x36939F0
+004273E1  call 00000000003108F0h
+004273E6  lea rcx,[35FE458h] ; memory RVA=0x35FE458
+004273ED  call 00000000003108F0h
+004273F2  lea rcx,[35FA838h] ; memory RVA=0x35FA838
+004273F9  call 00000000003108F0h
+004273FE  lea rcx,[3616508h] ; memory RVA=0x3616508
+00427405  call 00000000003108F0h
+0042740A  lea rcx,[3619178h] ; memory RVA=0x3619178
+00427411  call 00000000003108F0h
+00427416  lea rcx,[3619930h] ; memory RVA=0x3619930
+0042741D  call 00000000003108F0h
+00427422  lea rcx,[3619FE8h] ; memory RVA=0x3619FE8
+00427429  call 00000000003108F0h
+0042742E  lea rcx,[3618E90h] ; memory RVA=0x3618E90
+00427435  call 00000000003108F0h
+0042743A  lea rcx,[3616418h] ; memory RVA=0x3616418
+00427441  call 00000000003108F0h
+00427446  lea rcx,[361A1D8h] ; memory RVA=0x361A1D8
+0042744D  call 00000000003108F0h
+00427452  lea rcx,[361A2D0h] ; memory RVA=0x361A2D0
+00427459  call 00000000003108F0h
+0042745E  lea rcx,[3643F90h] ; memory RVA=0x3643F90
+00427465  call 00000000003108F0h
+0042746A  lea rcx,[36437D8h] ; memory RVA=0x36437D8
+00427471  call 00000000003108F0h
+00427476  mov byte ptr [36A0EAEh],1 ; memory RVA=0x36A0EAE
+0042747D  xorps xmm0,xmm0
+00427480  xor eax,eax
+00427482  movups [rsp+28h],xmm0
+00427487  mov [rsp+38h],rax
+0042748C  xor r14d,r14d
+0042748F  mov r12d,r14d
+00427492  mov rax,[35FE458h] ; memory RVA=0x35FE458
+00427499  test byte ptr [rax+133h],2
+004274A0  je short 00000000004274BAh
+004274A2  cmp [rax+0E0h],r12d
+004274A9  jne short 00000000004274BAh
+004274AB  mov rcx,rax
+004274AE  call 0000000000290F80h
+004274B3  mov rax,[35FE458h] ; memory RVA=0x35FE458
+004274BA  mov rax,[rax+0B8h]
+004274C1  mov rcx,[rax+70h]
+004274C5  test rcx,rcx
+004274C8  je 00000000004278DAh
+004274CE  mov r8,[366F248h] ; memory RVA=0x366F248
+004274D5  mov rdx,rdi
+004274D8  call 000000000159FDE0h
+004274DD  test al,al
+004274DF  jne 0000000000427664h
+004274E5  mov rcx,[3665DC8h] ; memory RVA=0x3665DC8
+004274EC  call 0000000000310A20h
+004274F1  mov rdi,rax
+004274F4  mov rdx,[369A520h] ; memory RVA=0x369A520
+004274FB  mov rcx,rax
+004274FE  call 00000000009E8C70h ; System.Void System.Collections.ObjectModel.KeyedCollection`2::.ctor() | System.Void System.Collections.Generic.Dictionary`2::.ctor() | System.Void UnityEngine.Rendering.VolumeParameter`1::.ctor()
+00427503  nop
+00427504  mov rax,[35FE458h] ; memory RVA=0x35FE458
+0042750B  test byte ptr [rax+133h],2
+00427512  je short 000000000042752Ch
+00427514  cmp dword ptr [rax+0E0h],0
+0042751B  jne short 000000000042752Ch
+0042751D  mov rcx,rax
+00427520  call 0000000000290F80h
+00427525  mov rax,[35FE458h] ; memory RVA=0x35FE458
+0042752C  mov rax,[rax+0B8h]
+00427533  mov rbx,[rax+70h]
+00427537  mov rcx,[36939F0h] ; memory RVA=0x36939F0
+0042753E  test byte ptr [rcx+133h],2
+00427545  je short 0000000000427555h
+00427547  cmp dword ptr [rcx+0E0h],0
+0042754E  jne short 0000000000427555h
+00427550  call 0000000000290F80h
+00427555  mov rcx,[361A128h] ; memory RVA=0x361A128
+0042755C  call 0000000000B20A00h ; !0 WuLin.GameFrameworks.GTSingleton`1::get_Instance()
+00427561  test rax,rax
+00427564  je 00000000004278E5h
+0042756A  xor r9d,r9d
+0042756D  mov r8,[rsp+0D0h]
+00427575  mov rdx,rdi
+00427578  mov rcx,rax
+0042757B  call 00000000012FF390h ; System.Collections.Generic.Dictionary`2<System.String, UnityEngine.Sprite> WuLin.GameFrameworks.ResourceManager::PreAtlasLoad(System.Collections.Generic.Dictionary`2<System.String, UnityEngine.Sprite>, System.String)
+00427580  test rbx,rbx
+00427583  je 00000000004278E0h
+00427589  mov r9,[366F438h] ; memory RVA=0x366F438
+00427590  mov r8,rax
+00427593  mov rdi,[rsp+0D0h]
+0042759B  mov rdx,rdi
+0042759E  mov rcx,rbx
+004275A1  call 00000000015B5F80h
+004275A6  nop
+004275A7  jmp 0000000000427664h
+004275AC  lea rcx,[363D8D8h] ; memory RVA=0x363D8D8 ; literal="\u5B9A\u4E49\u7684\u4EBA\u7269\u5F62\u8C61\u6709\u8BEF\uFF1A"
+004275B3  call 00000000003108F0h
+004275B8  mov rcx,rax
+004275BB  xor r8d,r8d
+004275BE  mov rdx,[rsp+0D0h]
+004275C6  call 0000000002306210h ; System.String System.String::Concat(System.String, System.String)
+004275CB  mov rbx,rax
+004275CE  lea rcx,[366EAD0h] ; memory RVA=0x366EAD0
+004275D5  call 00000000003108F0h
+004275DA  test byte ptr [rax+133h],2
+004275E1  je short 000000000042760Ch
+004275E3  lea rcx,[366EAD0h] ; memory RVA=0x366EAD0
+004275EA  call 00000000003108F0h
+004275EF  cmp dword ptr [rax+0E0h],0
+004275F6  jne short 000000000042760Ch
+004275F8  lea rcx,[366EAD0h] ; memory RVA=0x366EAD0
+004275FF  call 00000000003108F0h
+00427604  mov rcx,rax
+00427607  call 0000000000290F80h
+0042760C  xor edx,edx
+0042760E  mov rcx,rbx
+00427611  call 00000000013D0DE0h ; System.Void UnityEngine.Debug::LogError(System.Object)
+00427616  lea rcx,[36437D8h] ; memory RVA=0x36437D8
+0042761D  call 00000000003108F0h
+00427622  mov rcx,rax
+00427625  call 0000000000310A20h
+0042762A  mov rbx,rax
+0042762D  lea rcx,[3616418h] ; memory RVA=0x3616418
+00427634  call 00000000003108F0h
+00427639  mov rdx,rax
+0042763C  mov rcx,rbx
+0042763F  call 0000000001663CA0h ; System.Void System.Collections.Generic.List`1::.ctor() | System.Void Spine.ExposedList`1::.ctor()
+00427644  mov rax,rbx
+00427647  lea r11,[rsp+0A0h]
+0042764F  mov rbx,[r11+38h]
+00427653  mov rsi,[r11+40h]
+00427657  mov rsp,r11
+0042765A  pop r15
+0042765C  pop r14
+0042765E  pop r13
+00427660  pop r12
+00427662  pop rdi
+00427663  ret
+00427664  mov rcx,[36437D8h] ; memory RVA=0x36437D8
+0042766B  call 0000000000310A20h
+00427670  mov r13,rax
+00427673  mov rdx,[3616418h] ; memory RVA=0x3616418
+0042767A  mov rcx,rax
+0042767D  call 0000000001663CA0h ; System.Void System.Collections.Generic.List`1::.ctor() | System.Void Spine.ExposedList`1::.ctor()
+00427682  mov [rsp+20h],r13
+00427687  test rsi,rsi
+0042768A  je 00000000004278DAh
+00427690  mov r8,[3619930h] ; memory RVA=0x3619930
+00427697  mov rdx,rsi
+0042769A  lea rcx,[rsp+70h]
+0042769F  call 0000000001659B30h
+004276A4  movups xmm0,[rsp+70h]
+004276A9  movups [rsp+58h],xmm0
+004276AE  movsd xmm1,[rsp+80h]
+004276B7  movsd [rsp+68h],xmm1
+004276BD  nop [rax]
+004276C0  mov rdx,[35FCA50h] ; memory RVA=0x35FCA50
+004276C7  lea rcx,[rsp+58h]
+004276CC  call 0000000000471970h
+004276D1  test al,al
+004276D3  je 00000000004278ADh
+004276D9  mov r15,[rsp+68h]
+004276DE  mov rax,[35FE458h] ; memory RVA=0x35FE458
+004276E5  test byte ptr [rax+133h],2
+004276EC  je short 0000000000427706h
+004276EE  cmp dword ptr [rax+0E0h],0
+004276F5  jne short 0000000000427706h
+004276F7  mov rcx,rax
+004276FA  call 0000000000290F80h
+004276FF  mov rax,[35FE458h] ; memory RVA=0x35FE458
+00427706  mov rax,[rax+0B8h]
+0042770D  mov rcx,[rax+70h]
+00427711  test rcx,rcx
+00427714  je 0000000000427914h
+0042771A  mov r8,[366F340h] ; memory RVA=0x366F340
+00427721  mov rdx,rdi
+00427724  call 000000000258C590h
+00427729  mov rsi,rax
+0042772C  mov [rsp+48h],rax
+00427731  mov rcx,[3643F90h] ; memory RVA=0x3643F90
+00427738  call 0000000000310A20h
+0042773D  mov rbx,rax
+00427740  mov rdx,[3618E90h] ; memory RVA=0x3618E90
+00427747  mov rcx,rax
+0042774A  call 0000000001663CA0h ; System.Void System.Collections.Generic.List`1::.ctor() | System.Void Spine.ExposedList`1::.ctor()
+0042774F  mov [rsp+50h],rbx
+00427754  test rsi,rsi
+00427757  je 000000000042790Fh
+0042775D  mov rdx,[369ABB0h] ; memory RVA=0x369ABB0
+00427764  mov rcx,rsi
+00427767  call 00000000015A9E50h ; System.Collections.Generic.Dictionary`2+KeyCollection<!0, !1> System.Collections.Generic.Dictionary`2::get_Keys() | System.Collections.Generic.ICollection`1<!0> System.Collections.Generic.Dictionary`2::System.Collections.Generic.IDictionary<TKey,TValue>.get_Keys() | System.Collections.Generic.IEnumerable`1<!0> System.Collections.Generic.Dictionary`2::System.Collections.Generic.IReadOnlyDictionary<TKey,TValue>.get_Keys()
+0042776C  test rax,rax
+0042776F  je 000000000042790Ah
+00427775  mov r8,[35FA838h] ; memory RVA=0x35FA838
+0042777C  mov rdx,rax
+0042777F  lea rcx,[rsp+70h]
+00427784  call 00000000009D77D0h ; System.Collections.Generic.Dictionary`2+ValueCollection+Enumerator<!0, !1> System.Collections.Generic.Dictionary`2+ValueCollection::GetEnumerator()
+00427789  movups xmm0,[rsp+70h]
+0042778E  movups [rsp+28h],xmm0
+00427793  movsd xmm1,[rsp+80h]
+0042779C  movsd [rsp+38h],xmm1
+004277A2  mov rdx,[3671CA0h] ; memory RVA=0x3671CA0
+004277A9  lea rcx,[rsp+28h]
+004277AE  call 0000000000EB7160h
+004277B3  test al,al
+004277B5  je short 00000000004277F4h
+004277B7  mov rdi,[rsp+38h]
+004277BC  test rdi,rdi
+004277BF  je 00000000004278F0h
+004277C5  xor r8d,r8d
+004277C8  mov rdx,r15
+004277CB  mov rcx,rdi
+004277CE  call 0000000002306BF0h ; System.Boolean System.String::Contains(System.String)
+004277D3  test al,al
+004277D5  je short 00000000004277A2h
+004277D7  test rbx,rbx
+004277DA  je 00000000004278EBh
+004277E0  mov r8,[3619178h] ; memory RVA=0x3619178
+004277E7  mov rdx,rdi
+004277EA  mov rcx,rbx
+004277ED  call 0000000002645770h ; System.Void System.Collections.Generic.List`1::Add(!0)
+004277F2  jmp short 00000000004277A2h
+004277F4  jmp short 0000000000427810h
+004277F6  xor r14d,r14d
+004277F9  mov r13,[rsp+20h]
+004277FE  mov rsi,[rsp+48h]
+00427803  mov rbx,[rsp+50h]
+00427808  mov r12,[rsp+0E8h]
+00427810  mov rdx,[3671BA8h] ; memory RVA=0x3671BA8
+00427817  lea rcx,[rsp+28h]
+0042781C  call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) | System.Void AllIn1Shader::SetSceneDirty() | System.Void AllIn1Shader::MissingRenderer()
+00427821  test r12,r12
+00427824  jne 00000000004278F6h
+0042782A  test rbx,rbx
+0042782D  je 0000000000427905h
+00427833  mov rdx,[3619FE8h] ; memory RVA=0x3619FE8
+0042783A  mov rcx,rbx
+0042783D  call 000000000165E7A0h ; System.Void System.Collections.Generic.List`1::Sort()
+00427842  cmp dword ptr [rbx+18h],0
+00427846  mov rdi,[rsp+0D0h]
+0042784E  jle 00000000004276C0h
+00427854  cmp r14d,[rbx+18h]
+00427858  jge short 000000000042789Ah
+0042785A  mov r8,[361A2D0h] ; memory RVA=0x361A2D0
+00427861  mov edx,r14d
+00427864  mov rcx,rbx
+00427867  call 0000000000085BD0h
+0042786C  mov r8,[369AAC0h] ; memory RVA=0x369AAC0
+00427873  mov rdx,rax
+00427876  mov rcx,rsi
+00427879  call 000000000258C590h
+0042787E  test r13,r13
+00427881  je short 0000000000427900h
+00427883  mov r8,[3616508h] ; memory RVA=0x3616508
+0042788A  mov rdx,rax
+0042788D  mov rcx,r13
+00427890  call 0000000002645770h ; System.Void System.Collections.Generic.List`1::Add(!0)
+00427895  inc r14d
+00427898  jmp short 0000000000427854h
+0042789A  mov rdx,[35FC958h] ; memory RVA=0x35FC958
+004278A1  lea rcx,[rsp+58h]
+004278A6  call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) | System.Void AllIn1Shader::SetSceneDirty() | System.Void AllIn1Shader::MissingRenderer()
+004278AB  jmp short 00000000004278D2h
+004278AD  jmp short 00000000004278BCh
+004278AF  mov r13,[rsp+20h]
+004278B4  mov r12,[rsp+0E8h]
+004278BC  mov rdx,[35FC958h] ; memory RVA=0x35FC958
+004278C3  lea rcx,[rsp+58h]
+004278C8  call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) | System.Void AllIn1Shader::SetSceneDirty() | System.Void AllIn1Shader::MissingRenderer()
+004278CD  test r12,r12
+004278D0  jne short 000000000042791Ah
+004278D2  mov rax,r13
+004278D5  jmp 0000000000427647h
+004278DA  call 0000000000310A60h
+004278DF  nop
+004278E0  call 0000000000310A60h
+004278E5  call 0000000000310A60h
+004278EA  nop
+004278EB  call 0000000000310A60h
+004278F0  call 0000000000310A60h
+004278F5  nop
+004278F6  xor edx,edx
+004278F8  mov rcx,r12
+004278FB  call 0000000000310A30h
+00427900  call 0000000000310A60h
+00427905  call 0000000000310A60h
+0042790A  call 0000000000310A60h
+0042790F  call 0000000000310A60h
+00427914  call 0000000000310A60h
+00427919  nop
+0042791A  xor edx,edx
+0042791C  mov rcx,r12
+0042791F  call 0000000000310A30h
+

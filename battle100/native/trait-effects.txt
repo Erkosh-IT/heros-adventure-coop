@@ -1,0 +1,40 @@
+﻿RVA 3C2900 nearest=WuLin.GameItemPack WuLin.GameCharacterInstance::SetTraits(System.Collections.Generic.List`1<GameData.TraitData>, System.Boolean, System.Boolean)
+3C29EC lea rcx,[365FED8h] ; literal "\u7279\u5F81\u91CD\u7F6E"
+3C2A12 mov rdx,[365FED8h] ; literal "\u7279\u5F81\u91CD\u7F6E"
+3C2A19 call 0000000000DD6B60h ; System.Boolean WuLin.BuffLib::CheckClear(System.String, System.Boolean) aliases=1
+3C2A37 call 0000000001663CA0h ; System.Void System.Collections.Generic.List`1::.ctor() | System.Void Spine.ExposedList`1::.ctor() aliases=2
+3C2A54 call 0000000000701450h ; System.Void WuLin.GameItemPack::.ctor() aliases=1
+3C2AF4 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3C2B18 call 00000000006FD5D0h ; System.Boolean WuLin.GameItemPack::ChangeCurrency(WuLin.CurrencyType, System.Int64, System.Boolean) aliases=1
+3C2B61 call 0000000001CA82F0h ; System.Void System.ThrowHelper::ThrowArgumentOutOfRangeException() aliases=1
+3C2B80 call 00000000006FD1C0h ; System.Boolean WuLin.GameItemPack::AddItem(System.String, System.Int32, System.Boolean) aliases=1
+3C2B8F call 000000000128C280h ; System.Boolean System.String::IsNullOrEmpty(System.String) | System.Boolean System.Net.ValidationHelper::IsBlankString(System.String) aliases=2
+3C2BB5 call 00000000003A0E50h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(System.String, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1
+3C2BC0 call 000000000128C280h ; System.Boolean System.String::IsNullOrEmpty(System.String) | System.Boolean System.Net.ValidationHelper::IsBlankString(System.String) aliases=2
+3C2BDE call 00000000003BA7C0h ; WuLin.KungfuInstance WuLin.GameCharacterInstance::InstantLearnKungfu(System.String, System.Int32, System.Boolean) aliases=1
+3C2BE9 call 000000000128C280h ; System.Boolean System.String::IsNullOrEmpty(System.String) | System.Boolean System.Net.ValidationHelper::IsBlankString(System.String) aliases=2
+3C2C6F call 00000000006FBA00h ; System.Void WuLin.GameItemInstance::.ctor(System.String, System.Int32, System.Int32) aliases=1
+3C2C82 call 00000000006FBDA0h ; System.Boolean WuLin.GameItemInstance::get_IsValid() aliases=1
+3C2C9A call 00000000006FB660h ; System.Boolean WuLin.GameItemInstance::IsType(WuLin.ItemType) aliases=1
+3C2CBD call 00000000006FCB10h ; System.Boolean WuLin.GameItemPack::AddItem(WuLin.GameItemInstance, System.Boolean) aliases=1
+3C2CDB call 00000000003AE100h ; System.Boolean WuLin.GameCharacterInstance::EquipItem(WuLin.GameItemInstance, System.Boolean, System.Boolean, WuLin.GameItemPack) aliases=1
+3C2D43 call 0000000000700370h ; System.Void WuLin.GameItemPack::MergeInto(WuLin.GameItemPack, System.Boolean) aliases=1
+RVA 3C2DA0 nearest=System.Void WuLin.GameCharacterInstance::SetTraits(System.String[], System.Boolean, System.Boolean)
+3C2E31 call 0000000001663CA0h ; System.Void System.Collections.Generic.List`1::.ctor() | System.Void Spine.ExposedList`1::.ctor() aliases=2
+3C2EAE call 0000000002645770h ; System.Void System.Collections.Generic.List`1::Add(!0) aliases=1
+3C2EEE jmp near ptr 00000000003C2900h ; WuLin.GameItemPack WuLin.GameCharacterInstance::SetTraits(System.Collections.Generic.List`1<GameData.TraitData>, System.Boolean, System.Boolean) aliases=1
+RVA 3A14E0 nearest=System.Void WuLin.GameCharacterInstance::ApplyNpcBuff()
+3A1593 lea rcx,[368CC30h] ; literal "SLG\u96BE\u5EA6{0}"
+3A15D4 call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+3A1620 call 00000000008E3F20h ; System.Boolean WuLin.PlayerTeamManager::HasCharacterAsMember(WuLin.GameCharacterInstance, System.Boolean) aliases=1
+3A16D0 call 00000000003A0AD0h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(GameData.BuffData, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1
+3A1777 call 00000000003A0E50h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(System.String, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1
+3A177E call 000000000040DDA0h ; System.Int32 WuLin.GameManager::GetGameDiff() aliases=1
+3A17AC call 0000000000417740h ; WuLin.GameManager+CustomDiffDataSettings WuLin.GameManager::get_customDiffData() aliases=1
+3A17BF call 00000000005AED60h ; System.Collections.Generic.List`1<System.String> WuLin.GameManager+CustomDiffDataSettings::GetBuffsForNpc() aliases=1
+3A1830 call 00000000003A0E50h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(System.String, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1
+3A18AC call 0000000000B63E40h ; System.Int32 WuLin.Dlc1SlgManager::get_Diffcult() aliases=1
+3A18F1 call 0000000000B63E40h ; System.Int32 WuLin.Dlc1SlgManager::get_Diffcult() aliases=1
+3A1917 mov rcx,[368CC30h] ; literal "SLG\u96BE\u5EA6{0}"
+3A191E call 00000000023092E0h ; System.String System.String::Format(System.String, System.Object) aliases=1
+3A193E call 00000000003A0E50h ; WuLin.BuffInstance WuLin.GameCharacterInstance::ApplyBuff(System.String, WuLin.CharacterBuffSource, System.Int32, System.Decimal[]) aliases=1

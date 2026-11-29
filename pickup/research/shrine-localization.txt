@@ -1,0 +1,5 @@
+﻿ItemDataScriptObject pathID=701803223943738121 uidOffset=952923 Uid=23204 UName=还魂丹
+LocDataScriptObject pathID=-6606289925377486671
+112940000 | ItemName_还魂丹 | 还魂丹 | Revival pill
+93123332 | MapName_1301 | 破庙 | Dilapidated Temple
+93323408 | WMapName_1301 | 破庙 | Dilapidated Temple

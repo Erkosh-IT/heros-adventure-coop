@@ -1,0 +1,56 @@
+﻿RVA A24380 nearest=System.Void WuLin.BattleManager::OnBattleActorsActionRec(System.Object[])
+A2447C lea rcx,[363F9C8h] ; literal "\u5C4F\u853D\u6280\u80FD"
+A24488 lea rcx,[3637710h] ; literal "\u56DE\u5408\u5F00\u59CB"
+A24494 lea rcx,[3625818h] ; literal "BattleAction"
+A244A0 lea rcx,[366E358h] ; literal "\u884C\u52A8\u6B21\u6570"
+A244F3 call 00000000011723E0h ; System.Boolean WuLin.UiSingletonPrefab`1::IsShowing() aliases=1
+A24508 call 0000000000A18940h ; System.Collections.Generic.List`1<WuLin.BattleActor> WuLin.BattleManager::GetAllBattleActors(System.Boolean) aliases=1
+A2453C call 0000000001CA82F0h ; System.Void System.ThrowHelper::ThrowArgumentOutOfRangeException() aliases=1
+A24569 call 000000000165E1C0h ; System.Void System.Collections.Generic.List`1::RemoveAt(System.Int32) aliases=1
+A24585 call 0000000000A70810h ; System.Boolean WuLin.BattleActor::get_IsAlive() aliases=1
+A245E4 call 0000000001CA82F0h ; System.Void System.ThrowHelper::ThrowArgumentOutOfRangeException() aliases=1
+A245FC call 0000000000A6C0B0h ; System.Boolean WuLin.BattleActor::IsCoward() aliases=1
+A24646 call 0000000000A70870h ; System.Boolean WuLin.BattleActor::get_IsSitting() aliases=1
+A2466A call 0000000000A279A0h ; System.Boolean WuLin.BattleManager::TryStandFromSeat(WuLin.BattleActor) aliases=1
+A2468A call 0000000000A27590h ; System.Boolean WuLin.BattleManager::TryLeaveBathWater(WuLin.BattleActor) aliases=1
+A247AE call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) aliases=1757
+A247D6 call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) aliases=1757
+A247E9 call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) aliases=1757
+A2483E call 0000000000A18940h ; System.Collections.Generic.List`1<WuLin.BattleActor> WuLin.BattleManager::GetAllBattleActors(System.Boolean) aliases=1
+A248B7 call 0000000000A70950h ; System.Single WuLin.BattleActor::get_NextActionTime() aliases=1
+A248F3 call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) aliases=1757
+A24906 call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) aliases=1757
+A249AF call 00000000021554C0h ; System.Single UnityEngine.Time::get_deltaTime() aliases=1
+A249C7 call 000000000191EBA0h ; System.Single UnityEngine.Mathf::Min(System.Single, System.Single) aliases=1
+A24A78 call 000000000191E680h ; System.Int32 UnityEngine.Mathf::FloorToInt(System.Single) aliases=1
+A24A85 call 000000000191E680h ; System.Int32 UnityEngine.Mathf::FloorToInt(System.Single) aliases=1
+A24AE5 call 0000000000A6E370h ; System.Void WuLin.BattleActor::OnBattleTimeTick() aliases=1
+A24B0D call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) aliases=1757
+A24B20 call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) aliases=1757
+A24B7E call 0000000001CA82F0h ; System.Void System.ThrowHelper::ThrowArgumentOutOfRangeException() aliases=1
+A24C11 call 0000000001CA82F0h ; System.Void System.ThrowHelper::ThrowArgumentOutOfRangeException() aliases=1
+A24C2D call 0000000000A66E70h ; System.Boolean WuLin.BattleActor::ActionTick(System.Single) aliases=1
+A24C7D mov rcx,[3625818h] ; literal "BattleAction"
+A24C84 call 000000000040D1D0h ; System.Int32 WuLin.GameManager::GenerateUniqueInteger(System.String) aliases=1
+A24CA9 call 0000000000A68690h ; System.Void WuLin.BattleActor::CheckIsBetrayed() aliases=1
+A24D1F mov rdx,[366E358h] ; literal "\u884C\u52A8\u6B21\u6570"
+A24D29 call 000000000092D320h ; System.Void WuLin.BattleActor+BattleActorProp::ModifyTempProp(System.String, System.Decimal) aliases=1
+A24D40 call 0000000000A67060h ; System.Void WuLin.BattleActor::AddAllInternalKungfuExp() aliases=1
+A24D7A call 0000000000DD6CE0h ; System.Void WuLin.BuffLib::CheckDynamicModifier(WuLin.DynamicModifier+DynamicModifierActiveStage, WuLin.GameCharacterInstance) aliases=1
+A24D91 call 0000000000A6F8D0h ; System.Void WuLin.BattleActor::TriggerAdditionActionEffect() aliases=1
+A24DBB mov rdx,[363F9C8h] ; literal "\u5C4F\u853D\u6280\u80FD"
+A24DC2 call 0000000000A6A970h ; System.Int32 WuLin.BattleActor::GetInstanceProp(System.String) aliases=1
+A24DEB mov rdx,[3637710h] ; literal "\u56DE\u5408\u5F00\u59CB"
+A24DF2 call 00000000003A0F10h ; System.Void WuLin.GameCharacterInstance::ApplyClearBuffTag(System.String) aliases=1
+A24E0B call 0000000000819960h ; System.Void WuLin.StateMachine.ActiveActorStateMachineData::.ctor() aliases=1
+A24E2D call 0000000000A6B590h ; System.Void WuLin.BattleActor::InitActorStateMachineData(WuLin.StateMachine.ActiveActorStateMachineData) aliases=1
+A24E51 call 00000000004373D0h ; System.Void WuLin.StateMachine.StateMachineInstance::SetData(WuLin.StateMachine.StateMachineDataTypes, WuLin.StateMachine.StateMachineData) aliases=1
+A24E68 call 0000000000A6D9A0h ; System.Void WuLin.BattleActor::OnActorIsReady() aliases=1
+A24EC5 call 0000000000A6E750h ; System.Void WuLin.BattleActor::OnOtherActorIsReady() aliases=1
+A24EE4 call 000000000038D030h ; System.Void AllIn1Shader::SaveMaterial() | System.Void AllIn1Shader::DoSaving(System.String) aliases=1757
+RVA A18940 nearest=System.Collections.Generic.List`1<WuLin.BattleActor> WuLin.BattleManager::GetAllBattleActors(System.Boolean)
+A189BF call 00000000013B1B50h ; System.Void System.Collections.Generic.HashSet`1::.ctor() aliases=1
+A189D6 call 0000000000A17490h ; System.Collections.Generic.List`1<WuLin.BattleActor> WuLin.BattleManager::GetActorByTeam(WuLin.BattleTeamEnum, WuLin.BattleActor, System.Boolean) aliases=1
+A18A09 call 0000000000A17490h ; System.Collections.Generic.List`1<WuLin.BattleActor> WuLin.BattleManager::GetActorByTeam(WuLin.BattleTeamEnum, WuLin.BattleActor, System.Boolean) aliases=1
+A18A33 call 0000000000A17490h ; System.Collections.Generic.List`1<WuLin.BattleActor> WuLin.BattleManager::GetActorByTeam(WuLin.BattleTeamEnum, WuLin.BattleActor, System.Boolean) aliases=1
+A18A5D call 0000000000A17490h ; System.Collections.Generic.List`1<WuLin.BattleActor> WuLin.BattleManager::GetActorByTeam(WuLin.BattleTeamEnum, WuLin.BattleActor, System.Boolean) aliases=1

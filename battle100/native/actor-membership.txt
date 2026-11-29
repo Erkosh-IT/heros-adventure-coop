@@ -1,0 +1,19 @@
+﻿RVA 8E3F20 nearest=System.Boolean WuLin.PlayerTeamManager::HasCharacterAsMember(WuLin.GameCharacterInstance, System.Boolean)
+8E3F2F cmp byte ptr [36A4EA3h],0
+8E3F82 cmp dword ptr [rbx+94h],0
+8E3F9F cmp dword ptr [rcx+0E0h],0
+8E3FAF call 0000000000417460h ; System.Boolean WuLin.GameManager::get_IsSlgMode() aliases=1
+8E3FB8 mov edx,[rbx+94h]
+8E3FD7 jmp near ptr 00000000008E40A0h ; System.Boolean WuLin.PlayerTeamManager::HasCharacter(System.Int32, System.Boolean) aliases=1
+8E3FEC cmp dword ptr [rcx+0E0h],0
+8E4014 call 0000000000B641A0h ; WuLin.Dlc1FactionInstance WuLin.Dlc1SlgManager::get_PlayerFactionInstance() aliases=1
+8E402E cmp dword ptr [rcx+0E0h],0
+8E4052 call 0000000000B641A0h ; WuLin.Dlc1FactionInstance WuLin.Dlc1SlgManager::get_PlayerFactionInstance() aliases=1
+8E406C mov edx,[rbx+94h]
+RVA 3C5DF0 nearest=System.Boolean WuLin.GameCharacterInstance::get_IsMainCharacter()
+3C5DF6 cmp byte ptr [36A0B46h],0
+3C5E3D cmp dword ptr [rcx+0E0h],0
+3C5E6B cmp dword ptr [rcx+0E0h],0
+3C5E92 call 00000000008E3BC0h ; WuLin.GameCharacterInstance WuLin.PlayerTeamManager::GetTeamMemberByIndex(System.Int32) aliases=1
+3C5E97 cmp rax,rbx
+3C5E9A sete al
