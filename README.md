@@ -1,8 +1,8 @@
-# Hero's Adventure Co-op
+# Hero's Adventure Co-op 1.0.0
 
 ## How to install
 
-1. Download **HerosAdventureCoop-v42.zip** from [Releases](https://github.com/Erkosh-IT/heros-adventure-coop/releases). This is an experimental Windows x64 mod for the tested game build **2026.07.13**; other builds are unverified.
+1. Download **HerosAdventureCoop-1.0.0.zip** from [Releases](https://github.com/Erkosh-IT/heros-adventure-coop/releases). This is an experimental Windows x64 mod for the tested game build **2026.07.13**; other builds are unverified.
 2. Back up your saves. Install **BepInEx 6 IL2CPP x64, build 6.0.0-be.793**, in the game folder next to `Wulin.exe`. The mod download does not include BepInEx or the game.
 3. With the game closed, copy the archive's `BepInEx` folder into your game folder. When updating, replace all four mod DLLs together; keep your existing configuration and saves.
 4. Start the game once, then close it to generate configuration files. Both players must use the same game build and mod release.
