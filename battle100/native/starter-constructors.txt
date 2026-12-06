@@ -1,7 +1,0 @@
-﻿RVA 6FBBD0 nearest=System.Void WuLin.GameItemInstance::.ctor(System.Int32, System.Int32, System.Int32)
-6FBCBF call 00000000010F3600h ; GameData.ItemData GameData.ItemDataScriptObject::GetData(System.Int32) aliases=1
-6FBCE6 call 0000000000BD37E0h ; WuLin.ItemModifyData WuLin.ItemModifyData::CreateForgeModify(GameData.ItemData, System.Int32) aliases=1
-RVA 6FBB50 nearest=System.Void WuLin.GameItemInstance::.ctor(GameData.ItemData, System.Int32, System.Int32)
-6FBBA1 call 0000000000BD37E0h ; WuLin.ItemModifyData WuLin.ItemModifyData::CreateForgeModify(GameData.ItemData, System.Int32) aliases=1
-RVA DF7D10 nearest=System.Void WuLin.KungfuInstance::.ctor(System.Int32, System.Int32)
-RVA 6A8520 nearest=System.Void WuLin.TeamMemberState::.ctor()

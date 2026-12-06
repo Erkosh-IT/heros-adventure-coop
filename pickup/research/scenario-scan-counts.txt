@@ -1,6 +1,0 @@
-﻿type=16 inspected=1676 relevant=0
-type=26 inspected=1128 relevant=0
-type=33 inspected=3200 relevant=40
-type=35 inspected=111 relevant=0
-type=38 inspected=72 relevant=0
-type=65 inspected=222 relevant=0

@@ -1,9 +1,0 @@
-# Native candidates for the first shared battle
-
-The pinned TheLastGame metadata exposes `StoryManager.StartBattleEvent(FightNode)` on the story side. The native battle terminates through a candidate observation point, `BattleManager.BattleComplete(BattleFinishResult, BattleFinishCondition)`. The finish condition carries a check type, target, team and actor. `StoryManager.OnCommonBattleEnd(object[])` is another candidate observation point. Metadata does not establish the payload contract, execution order, frequency, or ownership of a reward. [Signatures, RVAs and native fields](progression-metadata.json)
-
-For the first cooperative battle, trace those points during one disposable native encounter. Identify both participating characters, actual enemy identities, the selected encounter and a single stable terminal outcome. Record whether the stock battle itself has already delivered combat loot before defining participation rewards.
-
-For later quest work, the local story manager exposes `FindTalkToNpcCondition`, `IsTimeOut`, `IsFailed`, `IsComplated` and `IsChoiceTurnOff`. The saved graph records state, notes, disabled choices and timing. Observe the two players' own active graph instances before an encounter and again after its ordinary native completion. A status query alone cannot prove eligibility for a particular objective. `StoryComplated(string)` and `CheckConditonTalkNpc(int)` are dispatch candidates with unverified downstream effects. Invoking either on receipt of a movement or dialogue message could advance personal state.
-
-Before implementing shared quest credit, test matching eligible objectives, a different eligible objective on the same opponent, and an ineligible opposing-sect helper in both roles. Each earned objective/reward needs a durable personal entitlement under the single encounter outcome. This research invokes no gameplay methods. [Reproducible metadata inspection](Inspect-Progression.ps1)

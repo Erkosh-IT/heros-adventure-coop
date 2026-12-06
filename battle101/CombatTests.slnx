@@ -1,5 +1,0 @@
-<Solution>
-  <Folder Name="/Recorded panel/"><Project Path="tests/PanelTests.csproj" /></Folder>
-  <Folder Name="/Presenter/"><Project Path="ui/tests/PanelTests.csproj" /></Folder>
-  <Project Path="actions/tests/CombatChoiceTests.csproj" />
-</Solution>

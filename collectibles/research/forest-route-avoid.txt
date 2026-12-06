@@ -1,1 +1,0 @@
-﻿Origin=3,8 building=6 target=34,5 AvoidStarterBerryArea=True reachable=48 BFSpath=0

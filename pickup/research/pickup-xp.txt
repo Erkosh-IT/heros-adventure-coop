@@ -1,8 +1,0 @@
-﻿ItemData.Uid=23204 Rarity=2 rarityValueOffset=953043
-ItemRarityDataScriptObject pathID=-5655202683122601975
-GameData.ItemRarityData.AbilityExpForPickUp metadata offset=0x40
-Rarity=0 namedFieldOffset=559 AbilityExpForPickUp=5
-Rarity=1 namedFieldOffset=1113 AbilityExpForPickUp=25
-Rarity=2 namedFieldOffset=1667 AbilityExpForPickUp=150
-Rarity=3 namedFieldOffset=2221 AbilityExpForPickUp=500
-Rarity=4 namedFieldOffset=2775 AbilityExpForPickUp=800

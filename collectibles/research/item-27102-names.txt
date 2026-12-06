@@ -1,5 +1,0 @@
-﻿ItemDataScriptObject pathID=701803223943738121 uidOffset=1209914 Uid=27102 UName=蜘蛛
-LocDataScriptObject pathID=-6606289925377486671
-113034566 | ItemName_蜘蛛 | 蜘蛛 | Spider
-93124208 | MapName_1400 | 迷踪林 | Lost Forest
-93324288 | WMapName_1400 | 迷踪林 | Lost Forest

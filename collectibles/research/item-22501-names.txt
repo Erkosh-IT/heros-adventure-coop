@@ -1,5 +1,0 @@
-﻿ItemDataScriptObject pathID=701803223943738121 uidOffset=917489 Uid=22501 UName=小浆果
-LocDataScriptObject pathID=-6606289925377486671
-112927807 | ItemName_小浆果 | 小浆果 | Small berries
-93124208 | MapName_1400 | 迷踪林 | Lost Forest
-93324288 | WMapName_1400 | 迷踪林 | Lost Forest

@@ -1,7 +1,0 @@
-# Only disposable dotnet test output. Product inputs, DLL archives and manifests stay searchable.
-/tests/obj/
-/tests/bin/Release/
-/ui/tests/obj/
-/ui/tests/bin/Release/
-/actions/tests/obj/
-/actions/tests/bin/Release/

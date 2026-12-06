@@ -1,9 +1,0 @@
-# Single-claim shrine pickup
-
-The target is building 11 at (2,2,0) on map 1301. Its only hidden entry is item 23204, quantity two. The stock free-search branch checks the picked flag, grants the real pack and then marks the native building record. The normal grant can also award the recipient exploration experience. The other client must use the native map-only operation. [Serialized target](research/README.md) · [Native call sites and effects](research/native.md)
-
-An irreversible pickup needs two distinct facts in the protocol. A Host reservation names the only actor authorized to execute the stock search. Completion requires that actor's readback of both a two-pill increase and the changed map record. Only then can the other process mark its own copy empty. Retried reports and snapshots must retain the same winning actor. A reservation alone cannot count as a successful collection.
-
-Each client should persist an intent before invoking the native reward and a receipt after verification. A restarted process can acknowledge a previously verified grant without invoking it again. If a process stops between the native write and its receipt, or loads a conflicting save, recovery must report that ambiguity and avoid issuing a second grant. A temporary loss of UDP connectivity is insufficient to transfer a reservation to another actor. Start separate test campaigns with distinct pairing tokens and fresh disposable saves.
-
-The real test oracle reads the party bag's count for item 23204 and the current map's existing building record independently on each process. The winner must gain exactly two, the other bag must retain its starting count, and both `HiddenItemsPicked` values must be true after reconciliation. Separate checkpoints are necessary to let each actor win once. [Observer source](qa/observer/ShrineObserver.cs)
